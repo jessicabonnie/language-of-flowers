@@ -29,6 +29,8 @@ Two strands:
 - `tools/check_links.py`: verifies every URL in the given markdown files. Run it with `uv run python tools/check_links.py research/*.md`.
   - Internet Archive and HathiTrust are checked through their official metadata APIs.
   - The Biodiversity Heritage Library (BHL) is Cloudflare-blocked, so its links are reported as `NEEDS_BROWSER`.
+  - Results go in `research/link-check.tsv`.
+- `tools/make_browser_prompt.py`: regenerates `research/manual-link-check-prompt.md` from `link-check.tsv`, listing every unverified link with its context, grouped by site.
 - `app/`, `kb/`: planned. See the repo layout and milestones (M0–M6) in `research/app-architecture.md`.
 
 ## Conventions
@@ -41,6 +43,5 @@ Two strands:
 ## Status (2026-12-11)
 - Research agents produced the `research/*.md` files. Next steps:
   1. Merge the four catalogue files into a single `research/catalogue.md` (or YAML/CSV for the knowledge base), following the convention above.
-  2. Re-run `tools/check_links.py` on all of them.
-  3. Refresh `manual-link-check-prompt.md` with every `NEEDS_BROWSER` URL.
+  2. Paste the results of the Claude Desktop browser check back into the catalogue.
 - No app code yet. Start at milestone M0/M1 in `research/app-architecture.md`.

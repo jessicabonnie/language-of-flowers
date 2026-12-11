@@ -1,0 +1,934 @@
+status	url	detail	files
+NEEDS_BROWSER	http://bdh-rd.bne.es/viewer.vm?id=0000097859&page=1	HTTP 403	origins-and-continental.md
+NEEDS_BROWSER	http://bdh-rd.bne.es/viewer.vm?id=0000207081&page=1	HTTP 403	origins-and-continental.md
+NEEDS_BROWSER	http://digital.slub-dresden.de/id323575498	HTTP 403	origins-and-continental.md
+NEEDS_BROWSER	https://bibliotecadigital.museodelprado.es/pradobib/es/bib/10453.do	HTTP 403	origins-and-continental.md
+NEEDS_BROWSER	https://biodiversitylibrary.org/bibliography/58619	BHL blocks automated requests (Cloudflare)	american-books.md
+NEEDS_BROWSER	https://biodiversitylibrary.org/item/281647	BHL blocks automated requests (Cloudflare)	american-books.md
+NEEDS_BROWSER	https://biodiversitylibrary.org/item/290157	BHL blocks automated requests (Cloudflare)	american-books.md
+NEEDS_BROWSER	https://bvpb.mcu.es/es/consulta/registro.do?id=577730	HTTP 429	origins-and-continental.md
+NEEDS_BROWSER	https://collections.mfa.org/objects/168146/language-of-flowers	HTTP 403	ephemera-periodicals-and-bibliographies.md
+NEEDS_BROWSER	https://collections.mfa.org/objects/250546/language-of-flowers	HTTP 403	ephemera-periodicals-and-bibliographies.md
+NEEDS_BROWSER	https://digital.library.cornell.edu/catalog/flow2655837	HTTP 403	british-books.md
+NEEDS_BROWSER	https://digital.library.cornell.edu/collections/flowers	HTTP 403	ephemera-periodicals-and-bibliographies.md
+NEEDS_BROWSER	https://digitalcollections.nypl.org/about	HTTP 403	image-data-sources.md
+NEEDS_BROWSER	https://digitalcollections.nypl.org/collections/les-roses	HTTP 403	ephemera-periodicals-and-bibliographies.md
+NEEDS_BROWSER	https://doi.org/10.5962/bhl.title.132582	BHL blocks automated requests (Cloudflare)	origins-and-continental.md
+NEEDS_BROWSER	https://doi.org/10.5962/bhl.title.156603	BHL blocks automated requests (Cloudflare)	origins-and-continental.md
+NEEDS_BROWSER	https://doi.org/10.5962/bhl.title.158519	BHL blocks automated requests (Cloudflare)	origins-and-continental.md
+NEEDS_BROWSER	https://doi.org/10.5962/bhl.title.158576	BHL blocks automated requests (Cloudflare)	origins-and-continental.md
+NEEDS_BROWSER	https://doi.org/10.5962/bhl.title.158679	BHL blocks automated requests (Cloudflare)	origins-and-continental.md
+NEEDS_BROWSER	https://doi.org/10.5962/bhl.title.159885	BHL blocks automated requests (Cloudflare)	origins-and-continental.md
+NEEDS_BROWSER	https://doi.org/10.5962/bhl.title.160013	BHL blocks automated requests (Cloudflare)	origins-and-continental.md
+NEEDS_BROWSER	https://doi.org/10.5962/bhl.title.160078	BHL blocks automated requests (Cloudflare)	origins-and-continental.md
+NEEDS_BROWSER	https://doi.org/10.5962/bhl.title.160083	BHL blocks automated requests (Cloudflare)	origins-and-continental.md
+NEEDS_BROWSER	https://doi.org/10.5962/bhl.title.160093	BHL blocks automated requests (Cloudflare)	origins-and-continental.md
+NEEDS_BROWSER	https://doi.org/10.5962/bhl.title.160101	BHL blocks automated requests (Cloudflare)	origins-and-continental.md
+NEEDS_BROWSER	https://doi.org/10.5962/bhl.title.160189	BHL blocks automated requests (Cloudflare)	origins-and-continental.md
+NEEDS_BROWSER	https://doi.org/10.5962/bhl.title.160192	BHL blocks automated requests (Cloudflare)	origins-and-continental.md
+NEEDS_BROWSER	https://doi.org/10.5962/bhl.title.160197	BHL blocks automated requests (Cloudflare)	origins-and-continental.md
+NEEDS_BROWSER	https://doi.org/10.5962/bhl.title.160198	BHL blocks automated requests (Cloudflare)	origins-and-continental.md
+NEEDS_BROWSER	https://doi.org/10.5962/bhl.title.160234	BHL blocks automated requests (Cloudflare)	origins-and-continental.md
+NEEDS_BROWSER	https://doi.org/10.5962/bhl.title.160235	BHL blocks automated requests (Cloudflare)	origins-and-continental.md
+NEEDS_BROWSER	https://doi.org/10.5962/bhl.title.160240	BHL blocks automated requests (Cloudflare)	origins-and-continental.md
+NEEDS_BROWSER	https://doi.org/10.5962/bhl.title.160241	BHL blocks automated requests (Cloudflare)	origins-and-continental.md
+NEEDS_BROWSER	https://doi.org/10.5962/bhl.title.160246	BHL blocks automated requests (Cloudflare)	origins-and-continental.md
+NEEDS_BROWSER	https://doi.org/10.5962/bhl.title.160284	BHL blocks automated requests (Cloudflare)	origins-and-continental.md
+NEEDS_BROWSER	https://doi.org/10.5962/bhl.title.169281	BHL blocks automated requests (Cloudflare)	origins-and-continental.md
+NEEDS_BROWSER	https://doi.org/10.5962/bhl.title.169353	BHL blocks automated requests (Cloudflare)	origins-and-continental.md
+NEEDS_BROWSER	https://doi.org/10.5962/bhl.title.169399	BHL blocks automated requests (Cloudflare)	origins-and-continental.md
+NEEDS_BROWSER	https://doi.org/10.5962/bhl.title.82440	BHL blocks automated requests (Cloudflare)	origins-and-continental.md
+NEEDS_BROWSER	https://extension.wvu.edu/files/d/09ceadb3-6814-4c2d-9e66-2a8816a84956/wlg-700-foral-design-bloom-room-digital.pdf	HTTP 403	bouquet-composition.md
+NEEDS_BROWSER	https://gallica.bnf.fr/ark:/12148/bpt6k1057786n	HTTP 403	origins-and-continental.md
+NEEDS_BROWSER	https://gallica.bnf.fr/ark:/12148/bpt6k1057788g	HTTP 403	origins-and-continental.md
+NEEDS_BROWSER	https://gallica.bnf.fr/ark:/12148/bpt6k1156052c	HTTP 403	origins-and-continental.md
+NEEDS_BROWSER	https://gallica.bnf.fr/ark:/12148/bpt6k11817433	HTTP 403	origins-and-continental.md
+NEEDS_BROWSER	https://gallica.bnf.fr/ark:/12148/bpt6k1266012c	HTTP 403	origins-and-continental.md
+NEEDS_BROWSER	https://gallica.bnf.fr/ark:/12148/bpt6k1269029k	HTTP 403	origins-and-continental.md
+NEEDS_BROWSER	https://gallica.bnf.fr/ark:/12148/bpt6k1417919s	HTTP 403	origins-and-continental.md
+NEEDS_BROWSER	https://gallica.bnf.fr/ark:/12148/bpt6k1421724t	HTTP 403	origins-and-continental.md
+NEEDS_BROWSER	https://gallica.bnf.fr/ark:/12148/bpt6k14217257	HTTP 403	origins-and-continental.md
+NEEDS_BROWSER	https://gallica.bnf.fr/ark:/12148/bpt6k147592g	HTTP 403	origins-and-continental.md
+NEEDS_BROWSER	https://gallica.bnf.fr/ark:/12148/bpt6k1518992g	HTTP 403	origins-and-continental.md
+NEEDS_BROWSER	https://gallica.bnf.fr/ark:/12148/bpt6k3044347c	HTTP 403	origins-and-continental.md
+NEEDS_BROWSER	https://gallica.bnf.fr/ark:/12148/bpt6k30444328	HTTP 403	origins-and-continental.md
+NEEDS_BROWSER	https://gallica.bnf.fr/ark:/12148/bpt6k316834h	HTTP 403	origins-and-continental.md
+NEEDS_BROWSER	https://gallica.bnf.fr/ark:/12148/bpt6k4223242s	HTTP 403	origins-and-continental.md
+NEEDS_BROWSER	https://gallica.bnf.fr/ark:/12148/bpt6k4223341q	HTTP 403	origins-and-continental.md
+NEEDS_BROWSER	https://gallica.bnf.fr/ark:/12148/bpt6k5401105p	HTTP 403	origins-and-continental.md
+NEEDS_BROWSER	https://gallica.bnf.fr/ark:/12148/bpt6k5542548g	HTTP 403	origins-and-continental.md
+NEEDS_BROWSER	https://gallica.bnf.fr/ark:/12148/bpt6k5543797z	HTTP 403	origins-and-continental.md
+NEEDS_BROWSER	https://gallica.bnf.fr/ark:/12148/bpt6k55638313	HTTP 403	origins-and-continental.md
+NEEDS_BROWSER	https://gallica.bnf.fr/ark:/12148/bpt6k5686575z	HTTP 403	origins-and-continental.md
+NEEDS_BROWSER	https://gallica.bnf.fr/ark:/12148/bpt6k5814056t	HTTP 403	origins-and-continental.md
+NEEDS_BROWSER	https://gallica.bnf.fr/ark:/12148/bpt6k61021272	HTTP 403	origins-and-continental.md
+NEEDS_BROWSER	https://gallica.bnf.fr/ark:/12148/bpt6k6503127b	HTTP 403	origins-and-continental.md
+NEEDS_BROWSER	https://gallica.bnf.fr/ark:/12148/bpt6k6506566r	HTTP 403	origins-and-continental.md
+NEEDS_BROWSER	https://gallica.bnf.fr/ark:/12148/bpt6k8838755	HTTP 403	origins-and-continental.md
+NEEDS_BROWSER	https://gallica.bnf.fr/ark:/12148/bpt6k883877x	HTTP 403	origins-and-continental.md
+NEEDS_BROWSER	https://gallica.bnf.fr/ark:/12148/bpt6k883879p	HTTP 403	origins-and-continental.md
+NEEDS_BROWSER	https://gallica.bnf.fr/ark:/12148/bpt6k937429t	HTTP 403	origins-and-continental.md
+NEEDS_BROWSER	https://gallica.bnf.fr/ark:/12148/bpt6k96028635	HTTP 403	origins-and-continental.md
+NEEDS_BROWSER	https://gallica.bnf.fr/ark:/12148/bpt6k9613321p	HTTP 403	origins-and-continental.md
+NEEDS_BROWSER	https://gallica.bnf.fr/ark:/12148/bpt6k9685401t	HTTP 403	origins-and-continental.md
+NEEDS_BROWSER	https://gallica.bnf.fr/ark:/12148/bpt6k97628669	HTTP 403	origins-and-continental.md
+NEEDS_BROWSER	https://gallica.bnf.fr/ark:/12148/bpt6k9762957p	HTTP 403	origins-and-continental.md
+NEEDS_BROWSER	https://gallica.bnf.fr/ark:/12148/bpt6k9799129m	HTTP 403	origins-and-continental.md
+NEEDS_BROWSER	https://gardens.si.edu/exhibitions/current-exhibitions/floral-fashions-from-bouquets-to-buttonholes	HTTP 403	ephemera-periodicals-and-bibliographies.md
+NEEDS_BROWSER	https://powo.science.kew.org/about	HTTP 403	image-data-sources.md
+NEEDS_BROWSER	https://www.biodiversitylibrary.org/bibliography/13215	BHL blocks automated requests (Cloudflare)	ephemera-periodicals-and-bibliographies.md
+NEEDS_BROWSER	https://www.biodiversitylibrary.org/bibliography/160099	BHL blocks automated requests (Cloudflare)	british-books.md
+NEEDS_BROWSER	https://www.biodiversitylibrary.org/bibliography/18389	BHL blocks automated requests (Cloudflare)	american-books.md
+NEEDS_BROWSER	https://www.biodiversitylibrary.org/bibliography/217214	BHL blocks automated requests (Cloudflare)	ephemera-periodicals-and-bibliographies.md
+NEEDS_BROWSER	https://www.biodiversitylibrary.org/bibliography/706	BHL blocks automated requests (Cloudflare)	image-data-sources.md
+NEEDS_BROWSER	https://www.biodiversitylibrary.org/browse/collection/109	BHL blocks automated requests (Cloudflare)	ephemera-periodicals-and-bibliographies.md
+NEEDS_BROWSER	https://www.biodiversitylibrary.org/item/265193	BHL blocks automated requests (Cloudflare)	british-books.md
+NEEDS_BROWSER	https://www.biodiversitylibrary.org/item/269444	BHL blocks automated requests (Cloudflare)	british-books.md
+NEEDS_BROWSER	https://www.biodiversitylibrary.org/item/281561	BHL blocks automated requests (Cloudflare)	british-books.md
+NEEDS_BROWSER	https://www.biodiversitylibrary.org/item/290153	BHL blocks automated requests (Cloudflare)	british-books.md
+NEEDS_BROWSER	https://www.biodiversitylibrary.org/item/290158	BHL blocks automated requests (Cloudflare)	british-books.md
+NEEDS_BROWSER	https://www.biodiversitylibrary.org/subject/Flower+language	BHL blocks automated requests (Cloudflare)	american-books.md,british-books.md,ephemera-periodicals-and-bibliographies.md
+NEEDS_BROWSER	https://www.c82.net/redoute/about	HTTP 403	image-data-sources.md
+NEEDS_BROWSER	https://www.europeana.eu/en/search?query=%22language%20of%20flowers%22%20OR%20%22langage%20des%20fleurs%22%20OR%20Blumensprache	HTTP 403	ephemera-periodicals-and-bibliographies.md
+NEEDS_BROWSER	https://www.europeana.eu/item/1542/IMA00035992	HTTP 403	ephemera-periodicals-and-bibliographies.md
+NEEDS_BROWSER	https://www.europeana.eu/item/2022717/bnesearch_detalle_bdh0000164750	HTTP 403	ephemera-periodicals-and-bibliographies.md
+NEEDS_BROWSER	https://www.europeana.eu/item/2059210/data_sounds_http___imslp_org_wiki_The_Language_of_Flowers__Set_1__Cowen__Frederic_Hymen	HTTP 403	ephemera-periodicals-and-bibliographies.md
+NEEDS_BROWSER	https://www.europeana.eu/item/9200522/ark__12148_btv1b9074944r	HTTP 403	ephemera-periodicals-and-bibliographies.md
+NEEDS_BROWSER	https://www.inaturalist.org/posts/30692-tech-tip-tuesday-understanding-licensing	HTTP 403	image-data-sources.md
+NEEDS_BROWSER	https://www.loc.gov/item/2023790784/	HTTP 403	ephemera-periodicals-and-bibliographies.md
+NEEDS_BROWSER	https://www.loc.gov/search/?q=%22language+of+flowers%22&fa=original-format:notated+music	HTTP 403	ephemera-periodicals-and-bibliographies.md
+NEEDS_BROWSER	https://www.metmuseum.org/art/collection/search/351163	HTTP 429	ephemera-periodicals-and-bibliographies.md
+NEEDS_BROWSER	https://www.metmuseum.org/art/collection/search/423338	HTTP 429	ephemera-periodicals-and-bibliographies.md
+NEEDS_BROWSER	https://www.metmuseum.org/art/collection/search/785710	HTTP 429	ephemera-periodicals-and-bibliographies.md
+NEEDS_BROWSER	https://www.metmuseum.org/art/collection/search/789557	HTTP 429	ephemera-periodicals-and-bibliographies.md
+NEEDS_BROWSER	https://www.metmuseum.org/art/collection/search/895589	HTTP 429	ephemera-periodicals-and-bibliographies.md
+NEEDS_BROWSER	https://www.metmuseum.org/essays/rose-floriography-valentine	HTTP 429	ephemera-periodicals-and-bibliographies.md
+NEEDS_BROWSER	https://www.si.edu/openaccess	HTTP 403	image-data-sources.md
+NEEDS_BROWSER	https://www.si.edu/openaccess/devtools	HTTP 403	image-data-sources.md
+ERROR	http://data.onb.ac.at/ABO/%2BZ136762308	URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>	origins-and-continental.md
+ERROR	http://data.onb.ac.at/ABO/%2BZ256300402	URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>	origins-and-continental.md
+ERROR	http://data.onb.ac.at/ABO/%2BZ45402608	URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>	origins-and-continental.md
+ERROR	https://data.fitzmuseum.cam.ac.uk/id/object/214234	URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'data.fitzmuseum.	ephemera-periodicals-and-bibliographies.md
+ERROR	https://data.fitzmuseum.cam.ac.uk/id/object/214259	URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'data.fitzmuseum.	ephemera-periodicals-and-bibliographies.md
+ERROR	https://mandadb.hu/tetel/158631/	URLError: <urlopen error timed out>	origins-and-continental.md
+ERROR	https://mandadb.hu/tetel/434545/Magyar_viragnyelv_1869	URLError: <urlopen error timed out>	origins-and-continental.md
+ERROR	https://ota.bodleian.ox.ac.uk/repository/xmlui/handle/20.500.12024/A02823	URLError: <urlopen error timed out>	ephemera-periodicals-and-bibliographies.md
+OK	http://atena.beic.it/webclient/DeliveryManager?pid=6147022&custom_att_2=simple_viewer	Voyages en Europe, Asie et Afrique. 2 (-> https://preserver.beic.it/delivery/DeliveryManagerServlet?dps_pid=IE6187296)	origins-and-continental.md
+OK	http://books.google.com/books/ucm?vid=UCM5324719243&printsec=frontcover	Nouveau langage des fleurs: avec la nomenclature des sentiments dont chaque ... - Pierre Zaccone - Google Books (-> https://books.google.com/books/ucm?vid=UCM5324719243&printsec=frontcover&hl=en)	origins-and-continental.md
+OK	http://data.onb.ac.at/ABO/%2BZ158563406	ÖNB Viewer (-> https://viewer.onb.ac.at/ABO_+Z158563406)	origins-and-continental.md
+OK	http://data.onb.ac.at/ABO/%2BZ16327490X	ÖNB Viewer (-> https://viewer.onb.ac.at/ABO_+Z16327490X)	origins-and-continental.md
+OK	http://data.onb.ac.at/ABO/%2BZ176606001	ÖNB Viewer (-> https://viewer.onb.ac.at/ABO_+Z176606001)	origins-and-continental.md
+OK	http://data.onb.ac.at/ABO/%2BZ177332905	reachable via curl (Python request failed)	origins-and-continental.md
+OK	http://data.onb.ac.at/ABO/%2BZ206170506	ÖNB Viewer (-> https://viewer.onb.ac.at/ABO_+Z206170506)	origins-and-continental.md
+OK	http://data.onb.ac.at/ABO/%2BZ218181507	ÖNB Viewer (-> https://viewer.onb.ac.at/ABO_+Z218181507)	origins-and-continental.md
+OK	http://data.onb.ac.at/ABO/%2BZ220656508	ÖNB Viewer (-> https://viewer.onb.ac.at/ABO_+Z220656508)	origins-and-continental.md
+OK	http://data.onb.ac.at/ABO/%2BZ228589703	reachable via curl (Python request failed)	origins-and-continental.md
+OK	http://data.onb.ac.at/ABO/%2BZ255496404	reachable via curl (Python request failed)	origins-and-continental.md
+OK	http://data.onb.ac.at/ABO/%2BZ257279500	reachable via curl (Python request failed)	origins-and-continental.md
+OK	http://data.onb.ac.at/ABO/%2BZ258136307	reachable via curl (Python request failed)	origins-and-continental.md
+OK	http://data.onb.ac.at/ABO/%2BZ297701209	reachable via curl (Python request failed)	origins-and-continental.md
+OK	http://data.onb.ac.at/ABO/%2BZ95565704	reachable via curl (Python request failed)	origins-and-continental.md
+OK	http://data.onb.ac.at/ABO/%2BZ97778806	ÖNB Viewer (-> https://viewer.onb.ac.at/ABO_+Z97778806)	origins-and-continental.md
+OK	http://digital.staatsbibliothek-berlin.de/dms/werkansicht/?PPN=PPN1858443172	 (-> https://digital.staatsbibliothek-berlin.de/werkansicht/?PPN=PPN1858443172)	origins-and-continental.md
+OK	http://diglib.hab.de/drucke/wa-12839/start.htm	reachable via curl (Python request failed)	origins-and-continental.md
+OK	http://fbc.pionier.net.pl/id/oai:jbc.bj.uj.edu.pl:275319	to jest strona testowa (-> https://fbc.pionier.net.pl/id/oai:jbc.bj.uj.edu.pl:275319)	origins-and-continental.md
+OK	http://fbc.pionier.net.pl/id/oai:www.dbc.wroc.pl:21043	to jest strona testowa (-> https://fbc.pionier.net.pl/id/oai:www.dbc.wroc.pl:21043)	origins-and-continental.md
+OK	http://fbc.pionier.net.pl/id/oai:www.wbc.poznan.pl:114885	to jest strona testowa (-> https://fbc.pionier.net.pl/id/oai:www.wbc.poznan.pl:114885)	origins-and-continental.md
+OK	http://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10467563-6	'lettres de milady montague, pendant ses voyages en europe, asie & en afrique : contenant entre autres relations curieuses, des détails sur la religio (-> https://www.digitale-sammlungen.de/en/view/bsb10467563)	origins-and-continental.md
+OK	http://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10576031-9	'le secretaire turc : contenant l'art d'exprimer ses pensées sans se voir, sans se parler et sans s'écrire ...' - Viewer | MDZ (-> https://www.digitale-sammlungen.de/en/view/bsb10576031)	origins-and-continental.md
+OK	http://polona.pl/item/18447836/	Język kwiatów : zabawa towarzyska dla dorosłych osób, S. K. S | Polona (-> https://polona.pl/item/18447836/)	origins-and-continental.md
+OK	http://polona.pl/item/33516569/	Kwiaty czyli Wykład znaczeń blisko tysiąca roślin krajowych i zagranicznych w języku polskim, łacińskim i niemieckim spisanych, Ney, Karol (1809-1850) (-> https://polona.pl/item/33516569/)	origins-and-continental.md
+OK	http://purl.pt/13929	Diccionario da linguagem das flores: ornado com estampas coloridas, Lisboa, 1868 - Biblioteca Nacional Digital (-> https://purl.pt/13929)	origins-and-continental.md
+OK	http://web.archive.org/web/20250828160034/https://www.rhs.org.uk/about-us/pdfs/publications/lindley-library-occasional-papers/volume-ten.pdf	Wayback Machine	ephemera-periodicals-and-bibliographies.md
+OK	http://www.literarycalligraphy.com/books/history.html	Chapter Excerpts - History of The Language of Flowers Book (-> https://www.literarycalligraphy.com/books/history.html)	ephemera-periodicals-and-bibliographies.md
+OK	http://www.manuscriptorium.com/apps/index.php?direct=record&pid=NKCR__-NKCR__50_G_000042_34WEU13-cs	Manuscriptorium (-> https://www.manuscriptorium.com/hub/catalog/default/detail/single/manuscriptorium%7CNKCR__-NKCR__50_G_000042_34WEU13-cs?lang=cs)	origins-and-continental.md
+OK	https://about.worldfloraonline.org/faqs	About the World Flora Online	image-data-sources.md
+OK	https://ai.meta.com/blog/segment-anything-model-3	SAM 3.1: Faster and More Accessible Real-Time Video Detection and Tracking With Multiplexing and Global Reasoning	bouquet-composition.md
+OK	https://aimultiple.com/text-to-image-models	AIM-T2I: Text-to-Image Model Leaderboard	bouquet-composition.md
+OK	https://americanantiquarian.org/node/12906	Valentines | American Antiquarian Society (-> https://www.americanantiquarian.org/valentines)	ephemera-periodicals-and-bibliographies.md
+OK	https://api.gbif.org/v1/occurrence/search		image-data-sources.md
+OK	https://api.inaturalist.org/v1/observations		image-data-sources.md
+OK	https://apps.apple.com/us/app/draw-things-offline-ai-art/id6444050820	‎Draw Things: Offline AI Art App - App Store	bouquet-composition.md
+OK	https://archive.org/details/10753122bsb	Emblems and poetry of flowers | 1853 | 	british-books.md
+OK	https://archive.org/details/61731090R.nlm.nih.gov	Beauties of flora, and outlines of botany : with a language of flowers : a perennial offering | 1848 | New York : Edward Kearney	american-books.md
+OK	https://archive.org/details/BQwA_language-and-poetry-of-flowers-by-anon-milner-and-company-ltd.-london	Language And Poetry Of Flowers By Anon Milner And Company Ltd., London |  | 	british-books.md
+OK	https://archive.org/details/CAT73363364	The songs of the seasons, and wild flowers of the months or, the British wild flowers familiarly described und | 1851 | Milner & Sowerby, Cheapside	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/FloraAndPomonasFete1838	Flora And Pomonas Fete 1838 | 1838 | 	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/McGillLibrary-rbsc_language-flowers_QK84G791884-21087	Language of flowers | 1884 | London, G. Routledge and Sons	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/TheRomanceOfNature	The Romance of Nature | 1836 | Charles Tilt; London	british-books.md
+OK	https://archive.org/details/abeyceydairedef00dela	Abécédaire de flore, ou Langage des fleurs, méthode nouvelle de figurer avec des fleurs les lettres, les sy | 1811 | Paris, de l'imprimerie de P. Didot l'Ainé	ephemera-periodicals-and-bibliographies.md,origins-and-continental.md
+OK	https://archive.org/details/acd2738.0001.003.umich.edu	Prang's chromo. A journal of popular art | 1868 | Boston [L. Prang & co.]	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/acd2738.0001.004.umich.edu	Prang's chromo. A journal of popular art | 1868 | Boston [L. Prang & co.]	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/adelamotrayest00lamo	A.de La Motraye's travels through Europe, Asia, and into part of Africa;... : containing a great variety of ge | 1723 | London : Printed for the author	origins-and-continental.md
+OK	https://archive.org/details/adelamotrayestra00la	A.de La Motraye's travels through Europe, Asia, and into part of Africa;... : containing a great variety of ge | 1723 | London : Printed for the author	origins-and-continental.md
+OK	https://archive.org/details/adelamotrayestra00lam	A.de La Motraye's travels through Europe, Asia, and into part of Africa;... : containing a great variety of ge | 1723 | London : Printed for the author	origins-and-continental.md
+OK	https://archive.org/details/adelamotrayestra00lamo	A. de La Motraye's Travels through Europe, Asia, and into part of Africa; containing a great variety of geogra | 1730 | London, Printed, and sold by Mr. Round [etc.]	origins-and-continental.md
+OK	https://archive.org/details/adelamotrayestra02lamo	A. de La Motraye's Travels through Europe, Asia, and into part of Africa; containing a great variety of geogra | 1730 | London, Printed, and sold by Mr. Round [etc.]	origins-and-continental.md
+OK	https://archive.org/details/americanwildflow00embu	American wild flowers in their native haunts | 1845 | G.S. Appleton	american-books.md
+OK	https://archive.org/details/artisticlanguag00	The artistic language of flowers | 1890 | London ; Glasgow ; New York : George Routledge & S	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/b21781461	The folk-lore of plants | 1889 | London : Chatto & Windus	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/b22017069	Les fleurs animées | 1847 | Paris : Gabriel de Gonet	origins-and-continental.md
+OK	https://archive.org/details/b24856745	Plant lore, legends, and lyrics : Embracing the myths, traditions, superstitions, and folk-lore of the plant k | 1884 | London : S. Low, Marston, Searle, and Rivington	british-books.md
+OK	https://archive.org/details/b24876185_0001	Flowers and flower lore | 1884 | London : W.S. Sonnenschein and co.	british-books.md
+OK	https://archive.org/details/b24876185_0002	Flowers and flower lore | 1884 | London : W.S. Sonnenschein and co.	british-books.md
+OK	https://archive.org/details/b30457464_0001	A. de La Motraye's Travels through Europe, Asia, and into part of Africa ... Containing a great variety of geo | 1723 | London : Printed for the author, E. Symon, etc.	origins-and-continental.md
+OK	https://archive.org/details/b30477669	The ladies handbook of the language of flowers & precious stones | 1890 | [London] : [Mazawattee Ceylon Tea Co.]	british-books.md
+OK	https://archive.org/details/b30477815	The language of flowers & boudoir calendar 1887 | 1886 | [St. Helens, Lancashire] : [Thomas Beecham]	british-books.md
+OK	https://archive.org/details/b30477827	Boudoir calendar and language of flowers 1886 | 1885 | London : W.V. Wright & Co.	british-books.md
+OK	https://archive.org/details/b3303011x_0001	La botanique historique et littéraire ... suivie d'une nouvelle intitulée: Les fleurs, ou les artistes | 1810 | Paris : Maradan	origins-and-continental.md
+OK	https://archive.org/details/b3303011x_0002	La botanique historique et littéraire ... suivie d'une nouvelle intitulée: Les fleurs, ou les artistes | 1810 | Paris : Maradan	origins-and-continental.md
+OK	https://archive.org/details/b33289098	La botanique historique et littéraire contenant tous les traits, toutes les anecdotes et les superstitions rel | 1810 | Paris : Chez Maradan	origins-and-continental.md
+OK	https://archive.org/details/bibl_0024_1898_DR	IL LINGUAGGIO DEI FIORI | 1898 | 	origins-and-continental.md
+OK	https://archive.org/details/bibleflowersand00unkngoog	Bible flowers and flower lore | 1885 | 	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/biblelanguagefl00bram	The Bible language of flowers | 1880 | London ; New York : M. Ward & co., ltd.	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/biggleberrybooks130	The language of flowers [microform] : with illustrative poetry : to which is now first added, the calendar of  | 1839 | Philadelphia : Lea & Blanchard	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/bim_early-english-books-1641-1700_a-new-voyage-to-the-leva_dumont-jean-baron-de-c_1696	A new voyage to the Levant: ...  1696 | 1696 | 	origins-and-continental.md
+OK	https://archive.org/details/bim_early-english-books-1641-1700_a-new-voyage-to-the-leva_dumont-jean-baron-de-c_1696_0	A new voyage to the Levant: ...  1696 | 1696 | 	origins-and-continental.md
+OK	https://archive.org/details/bim_eighteenth-century_a-de-la-motrayes-trave_la-mottraye-aubry-de_1723_1	A. de la Motraye's travels through Europe, Asia, and into part of Africa; with proper cutts and maps. Containi | 1723 | 	origins-and-continental.md
+OK	https://archive.org/details/bim_eighteenth-century_a-de-la-motrayes-trave_la-mottraye-aubry-de_1723_2	A. de la Motraye's travels through Europe, Asia, and into part of Africa; with proper cutts and maps. Containi | 1723 | 	origins-and-continental.md
+OK	https://archive.org/details/bim_eighteenth-century_letters-of-the-right-ho_montagu-mary-wortley-l_1768	[Letters of the Right Honourable Lady M-y W-y Me. Part 3. French] Lettres de Milady Worthley Montague, écrites | 1768 | 	origins-and-continental.md
+OK	https://archive.org/details/bim_eighteenth-century_letters-of-the-right-hon_montagu-mary-wortley-l_1763	Letters of the Right Honourable Lady M---y W---y M----e: written, during her travels in Europe, Asia and Afric | 1763 | 	origins-and-continental.md
+OK	https://archive.org/details/bim_eighteenth-century_letters-of-the-right-hon_montagu-mary-wortley-l_1763_1	Letters of the Right Honourable Lady M--y W---y M----e: written, during her travels in Europe, Asia and Africa | 1763 | 	origins-and-continental.md
+OK	https://archive.org/details/bnf-bpt6k1057786n	Les fleurs animées. [Suivi de Botanique des dames et Horticulture des dames. Partie 1 / par J.-J. Grandville ; | 1847 | G. de Gonet (Paris)	origins-and-continental.md
+OK	https://archive.org/details/bnf-bpt6k1057788g	Les fleurs animées. [Suivi de Botanique des dames et Horticulture des dames. Partie 2 / par J.-J. Grandville ; | 1847 | G. de Gonet (Paris)	origins-and-continental.md
+OK	https://archive.org/details/bookflowers00halegoog	The Book of Flowers | 1836 | Saunders and Otley	american-books.md
+OK	https://archive.org/details/bouquet00muss	The Bouquet : containing the poetry and language of flowers. | 1845 | Boston : Benjamin B. Mussey	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/bouquetcontainin00bost	The bouquet: containing the poetry and language of flowers | 1846 | Boston : Benjamin B. Mussey	american-books.md
+OK	https://archive.org/details/bouquetdessouve00hens	Le bouquet des souvenirs; a wreath of friendship. | 1840 | London : Robert Tyas, 8, Paternoster Row	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/bouquetdusentim00goye	Le bouquet du sentiment, ou allégorie des plantes et des couleurs | 1816 | Châlon-sur-Saône : Chez J. B. Goyet	ephemera-periodicals-and-bibliographies.md,origins-and-continental.md
+OK	https://archive.org/details/bouquetpoetictre00wals	The bouquet : a poetic treasury of flowers, their classics and vocabulary | 1897 | [Lincoln, Neb.] : G.H. Walser	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/bub_gb_1yowAAAAYAAJ	Fundgruben des Orients | 1809 | Wien, Gedruckt bey A. Schmid	origins-and-continental.md
+OK	https://archive.org/details/bub_gb_5OneZ0cfD_QC	Il linguaggio dei fiori loro valore simbolico ed impiego loro per l'espressione dei propri pensieri preceduto  | 1864 | tip. C. Coen	origins-and-continental.md
+OK	https://archive.org/details/bub_gb_LrFEAAAAcAAJ	Fundgruben des Orients | 1818 | Schmid	origins-and-continental.md
+OK	https://archive.org/details/bub_gb_N_FcAAAAcAAJ	Voyages du Sr. A. de Motraye en Europe, Asie et Afrique : où l'on trouve une grande variété de recherches g | 1727 | La Haye	origins-and-continental.md
+OK	https://archive.org/details/bub_gb_RkNKAAAAIAAJ	West-östlicher Divan | 1820 | Wien, C. Armbruster	origins-and-continental.md
+OK	https://archive.org/details/bub_gb_Ur5V3_4BSLMC	Nouveau language des fleurs avec la nomenclature des sentiments dont chaque fleur est le symbole et leur emplo | 1856 | L. Hachette	origins-and-continental.md
+OK	https://archive.org/details/bub_gb_biswAAAAYAAJ	Fundgruben des Orients | 1809 | Wien, Gedruckt bey A. Schmid	origins-and-continental.md
+OK	https://archive.org/details/bub_gb_c5W9KD8ps7kC	Voyages de Mr. Du Mont, en France, en Italie, en Allemagne, a Malthe, et en Turquie. Contenant les recherches  | 1699 | 	origins-and-continental.md
+OK	https://archive.org/details/bub_gb_dvBcAAAAcAAJ	Voyages du Sr. A. de Motraye en Europe, Asie et Afrique : où l'on trouve une grande variété de recherches g | 1727 | La Haye	origins-and-continental.md
+OK	https://archive.org/details/bub_gb_f6xYAAAAcAAJ	Der Blumensprache neueste Deutung in poetischer und prosaischer Form Mit 22 Blumensträussen, einer Farben und  | 1872 | Ernst	origins-and-continental.md
+OK	https://archive.org/details/bub_gb_kuRYAAAAcAAJ	Selam, oder die Sprache der Blumen | 1832 | Wien : Lechner	origins-and-continental.md
+OK	https://archive.org/details/bub_gb_oigwAAAAYAAJ	Fundgruben des Orients | 1809 | Wien, Gedruckt bey A. Schmid	ephemera-periodicals-and-bibliographies.md,origins-and-continental.md
+OK	https://archive.org/details/bub_gb_x-NIAAAAcAAJ	Brief- und Geschäftschule für alle Stände : Enthaltend: Regeln und Muster zur Abfassung von Briefen, Vorste | 1839 | Berlin : Hayn	origins-and-continental.md
+OK	https://archive.org/details/burnettsfloralh00jose	Burnett's floral hand-book and ladies calendar : containing a complete and reliable dictionary of The Language | 1870 | Boston, Mass. : Burnett	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/burnettsfloralh00josea	Burnett's floral handbook and ladies' calendar for 1866 | 1865 | Boston : Joseph Burnett	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/cihm_05126	Le Guide des amoureux et des gens du monde [microforme] : l'amour, la cour, le marriage... : avec un système c | 1898 | [Montréal : C.O. Beauchemin	origins-and-continental.md
+OK	https://archive.org/details/cihm_95159	Un souvenir pour 1844 : l'emblème des couleurs, des fleurs, des plantes et des arbres [microforme] : suivi de  | 1844 | [Trois-Rivières, Québec? : s.n.]	origins-and-continental.md
+OK	https://archive.org/details/circleseasonsan00forsgoog	Circle of the seasons, and perpetual key to the calendar and almanack [by T.I.M. Forster.]. | 1828 | 	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/colouredlanguag00burk	The coloured language of flowers | 1886 | London ; New York : George Routledge & Sons, Limit	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/colouredlanguage00burk	The coloured language of flowers | 1886 | London : New York : G. Routledge	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/cu31924000455174	Flowers and flower lore | 1884 | London, W. S. Sonnenschein	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/cu31924000576425	Cyclopedia of practical floriculture | 1884 | New York : T. MacCoun	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/cu31924013564798	The language of flowers, in verse, and other poems | 1888 | Totnes [Eng.] Printed at the "Times" and "Western 	british-books.md
+OK	https://archive.org/details/cu31924031251923	The lady's oracle : an elegant pastime for social parties and the family circle  | 1860 | Philadelphia : H.C. Peck & T. Bliss	american-books.md
+OK	https://archive.org/details/cu31924062766666	Plant lore, legends, and lyrics. Embracing the myths, traditions, superstitions, and folk-lore of the plant ki | 1892 | London, Sampson, Low, Marston	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/cu31924067841738	The language of flowers; or flora symbolica. Including floral poetry, original and selected. With original ill | 1887 | London. New York. Frederick Warne and co.	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/cu31924067844120	The language of flowers: or, Floral emblems of thoughts, feelings, and sentiments .. | 1869 | London, New York, G. Routledge and sons	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/cu31924067884076	The language and poetry of flowers, and poetic handbook of wedding anniversary pieces, album verses, and valen | 1878 | New York, Hurst & co	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/cu31924067884126	The language of flowers | 1865 | Boston : De Vries, Ibarra	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/cu31924067946966	The language of flowers | 1874 | Boston : Lee and Shepard, Pub. ; New York : Lee, S	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/cu31924067948996	The poetry of flowers and flowers of poetry; to which are added, a simple treatise on botany, with familiar ex | 1851 | New York, J.C. Riker	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/cu31924067949028	Plant lore, legends, and lyrics; Embracing the myths, traditions, superstitions, and folk-lore of the plant ki | 1884 | London, S. Low, Marston, Searle, and Rivington	british-books.md
+OK	https://archive.org/details/cu31924068941578	Floral poetry and the language of flowers | 1877 | London, Marcus Ward & Co.	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/cu31924073984118	The floral kingdom : its history, sentiment and poetry : A dictionary of more than three hundred plants, with  | 1877 | Chicago : M. Warren	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/cu31924073984175	The Rural wreath : or, Life among the flowers | 1860 | Boston : Thayer and Eldridge	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/cu31924074071253	The language of flowers : The floral offering ; a token of affection and esteem ; comprising the language and  | 1851 | Philadelphia : H.C. Peck & T. Bliss	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/cu31924074089206	Flora's lexicon : an interpretation of the language and sentiment of flowers : with an outline of botany, and  | 1857 | Boston : Phillips, Sampson, and Co.	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/cu31924074089271	The lady's book of flowers and poetry; to which are added a botanical introduction, a complete floral dictiona | 1868 | Philadelphia, Claxton, Remsen & Haffelfinger	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/cu31924074093760	The Artistic language of flowers | 1888 | London ; New York : G. Routledge & sons ; Leipzig,	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/cu31924074094412	Flower lore; the teachings of flowers, historical, legendary, poetical & symbolical | 1879 | Belfast, McCaw, Stevenson & Orr	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/cultureofflowers0000good	The culture of flowers | 1993 | Cambridge ; New York : Cambridge University Press	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/cupidsbasket00	Cupid's basket : or, The language and poetry of flowers. Elegantly illustrated | 1800 | New York : G. A. Leavitt	american-books.md
+OK	https://archive.org/details/cupidsbasket00a	Cupid's basket : or, The language and poetry of flowers | 1867 | New York : GEO. A. Leavitt	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/cyclopediaofprac00turn	Cyclopedia of practical floriculture | 1884 | New York, T. MacCoun	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/dli.bengal.10689.5110	The Moral Of Flowers - 3rd ed. | 1836 | Longman, Rees, Orme, Brown, Green and Longman, Lon	british-books.md
+OK	https://archive.org/details/dropsfromfloras00grif	Drops from Flora's cup : or, the poetry of flowers: with a floral vocabulary | 1846 | Boston, Hill & Brodhead	american-books.md
+OK	https://archive.org/details/emblemsandpoetr00unkngoog	Emblems and Poetry of Flowers ... | 1864 | T. Nelson and Sons	british-books.md
+OK	https://archive.org/details/fleursembleymat00lene	les Fleurs emblématiques : etiennes des anniversaires contenant le langage allégorique des fleurs, l'art de  | 1832 | Paris : Mme Leneveux	ephemera-periodicals-and-bibliographies.md,origins-and-continental.md
+OK	https://archive.org/details/fleursnaturelle00lach	Les Fleurs naturelles : traité sur l'art de composer les couronnes, les parures, les bouquets, etc., de tous  | 1847 | Paris : Chez L'Auteur, Marchand Fleuriste	ephemera-periodicals-and-bibliographies.md,origins-and-continental.md
+OK	https://archive.org/details/floradomesticaor00kent	Flora domestica, or, The portable flower-garden : with directions for the treatment of plants in pots and illu | 1823 | London : Taylor and Hessey	british-books.md
+OK	https://archive.org/details/floradomesticaor00kentrich	Flora domestica, or, The portable flower-garden : with directions for the treatment of plants in pots and illu | 1831 | London : Printed for Whittaker, Treacher	british-books.md
+OK	https://archive.org/details/florahistoricaor01phil	Flora historica : or, The three seasons of the British parterre historically and botanically treated : with ob | 1829 | London : E. Lloyd & son	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/florahistoricaor02phil	Flora historica, or, The three seasons of the British parterre historically and botanically treated : with obs | 1824 | London : Printed for E. Lloyd and Son ...	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/floralapostlesor00amba	The floral apostles : or, what the flowers say to thinking man, derived largely from the utterances of some of | 1900 | Milwaukee : M. H. Wiltzius	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/floralbiograph00char	Floral biography : or, Chapters on flowers | 1840 | New York : M. W. Dodd	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/floralemblems00phi	Floral emblems | 1825 | London : Printed for Saunders and Otley ...	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/floralemblems00phil	Floral emblems | 1825 | London, Saunders and Otley	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/floralemblems00phil_0	Floral emblems | 1825 | London : Printed for Saunders and Otley ...	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/floralemblems00phila	Floral emblems : or a guide to the language of flowers | 1831 | London : Saunders and Otley	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/floralemblems00philgoog	Floral emblems | 1825 | 	british-books.md
+OK	https://archive.org/details/floralemblems00philrich	Floral emblems | 1825 | London : Saunders and Otley	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/floralemblemsorm00coxe	Floral emblems; or, Moral sketches from flowers | 1845 | Cincinnati, H. W. Derby & Co.; New York, D. Applet	american-books.md
+OK	https://archive.org/details/floralforgetmen00	The Floral forget me not; A gift for all seasons | 1854 | Philadelphia H. F. Anners	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/floralfortunete00mayo	The floral fortune-teller : a game for the season of flowers | 1847 | Boston : Published by A. Tompkins	american-books.md
+OK	https://archive.org/details/floralfortunete00mayoa	The floral fortune-teller; a game for the season of flowers | 1855 | Boston, A. Tompkins	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/floralgift00chau	The floral gift, : from nature and the heart | 1847 | Worcester : Published by Jonathan Grout, Jr. 201 M	american-books.md
+OK	https://archive.org/details/floralgift00chaua	The floral gift; from nature and the heart | 1846 | Worcester, J. Grout	american-books.md
+OK	https://archive.org/details/floralgift00chaub	The floral gift; from nature and the heart | 1850 | New York, Leavitt & Co.	american-books.md
+OK	https://archive.org/details/floralkeepsakewi00keesrich	The Floral keepsake : with thirty engravings elegantly colored from nature | [185-?] | New-York : Leavitt & Allen	american-books.md
+OK	https://archive.org/details/floralkingdom00turn	The floral kingdom : its history, sentiment and poetry : A dictionary of more than three hundred plants, with  | 1877 | Chicago : M. Warren	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/floraloffering00dumo	The floral offering : a token of affection and esteem; comprising the language and poetry of flowers. With col | 1858 | Philadelphia : H.C. Peck & Theo. Bliss ;	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/floraloffering00osgo	The floral offering, a token of friendship. | 1847 | Philadelphia : Carey and Hart	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/floralofferingge00newyiala	The floral offering and gems of beauty : richly embellished | [188-?] | New York : Burdick, Reed & Roberts	american-books.md
+OK	https://archive.org/details/floralofferingto00dumo	The Floral Offering, a token of affection and esteem, comprising the language and poetry of flowers. | 1853 | Philadelphia: H. C. Peck	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/floralpoetrylan00sjh	Floral poetry and the language of flowers | 1877 | London, Marcus Ward & Co.	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/floralsouvenir00hoop	Floral souvenir : a perennial gift, with a complete floral dictionary | 1841 | Chambersburg, PA : Shryock, Reed & Co.	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/floralsymbolismo00haig	The floral symbolism of the great masters | 1913 | New York : Dutton & Co.	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/floraltelegraph00marr	The floral telegraph; or Affection's signals | 1850 | London : Saunders and Otley	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/floralyear00dinn	The floral year; embellished with bouquets of flowers drawn and colored from nature. Each flower illustrated w | 1848 | Boston, B.B. Mussey	american-books.md
+OK	https://archive.org/details/floraofsacrednat00dowl	The flora of the sacred nativity. An attempt at collecting the legends and ancient dedications of plants conne | 1900 | London : Kegan Paul, Trench, Trübner & co., ltd.	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/florasalbum00adam	Flora's album : containing the language of flowers poetically expressed | 1848 | New-York : Leavitt, Trow & Co.	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/florasdial00hans	Flora's dial : containing a flower dedicated to each day in the year, and an appropriate poetic sentiment for  | 1850 | Boston : Benjamin B. Mussey & Co., No. 29 Cornhill	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/florasdial00hans_0	Flora's dial: | 1851 | Manchester, N. H., W. H. Fisk	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/florasdial00hansa	Flora's dial : containing a flower dedicated to each day in the year and an appropriate poetic sentiment for e | 1846 | Lowell, Mass. : Jonathan Allen ; Boston, Mass. : B	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/florasdialcontai00hans	Flora's dial : containing a flower dedicated to each day in the year, and an appropriate poetic sentiment for  | 1856 | Boston : G.W. Cottrell	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/florasdictionary00wirtrich	Flora's dictionary | 1832 | Baltimore : Published by Fielding Lucas Jr.	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/florasfancyfete00perk	Flora's fancy fete : or, Floral characteristics, a poem illustrative of the language and sentiment of flowers | 1839 | Brighton : W.H. Mason	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/florasgem00phil	Flora's gem; or, The Bouquet, for all seasons. Beautifully embellished | 1846 | New York, Nafis & Cornish	american-books.md
+OK	https://archive.org/details/florasgemorbouqu00philrich	Flora's gem; or, The bouquet, for all seasons | 1848 | New York, Lamport, Blakeman & Law	american-books.md
+OK	https://archive.org/details/florasinterpret00halegoog	Flora's Interpreter: Or, The American Book of Flowers and Sentiments | 1838 | Marsh, Capen & Lyon	american-books.md
+OK	https://archive.org/details/florasinterpret01halegoog	Flora's interpreter ; and, Fortuna flora | 1851 | Benjamin B. Mussey Co.	american-books.md
+OK	https://archive.org/details/florasinterpret02halegoog	Flora's Interpreter and Fortuna Flora | 1852 | B.B. Mussey and Co.	american-books.md
+OK	https://archive.org/details/florasinterpret03halegoog	Flora's Interpreter, Or The American Book of Flowers and Sentiments | 1832 | Marsh, Capen and Lyon	american-books.md
+OK	https://archive.org/details/florasinterprete00hale	Flora's interpreter and Fortuna flora | 1856 | Boston : Sanborn, Carter, and Bazin	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/florasinterprete00haleiala	Flora's interpreter, and fortuna flora | 1856 [c1848] | Boston : Sanborn, Carter and Bazin	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/florasinterprete1832hale	Flora's interpreter, or The American book of flowers and sentiments | 1832 | Boston : Marsh, Capen and Lyon	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/floraslexiconan00esligoog	Flora's Lexicon: An Interpretation of the Language and Sentiment of Flowers ... | 1861 | Crosby, Nichols, Lee& company	american-books.md
+OK	https://archive.org/details/floraslexiconan00wategoog	Flora's Lexicon: An Interpretation of the Language and Sentiment of Flowers | 1839 | Hooker and Claxton	american-books.md
+OK	https://archive.org/details/floraslexiconint00wate	Flora's lexicon : an interpretation of the language and sentiment of flowers : with an outline of botany and a | 1840 | Philadelphia : H. Hooker	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/floraslexiconint00waterich	Flora's lexicon; an interpretation of the language and sentiment of flowers; with an outline of botany, and a  | 1855 | Boston, Phillips, Sampson	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/floraspocketdic00	Flora's pocket dictionary : a lexicon of the language and sentiment of flowers | 1870 | Philadelphia : Porter andCoates	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/floraspocketdic00a	Flora's pocket dictionary : a lexicon of the language and sentiment of flowers | 1870 | Philadelphia : Porter and Coates	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/florasymbolica00ingr	Flora symbolica; or, The language and sentiment of flowers. Including floral poetry, original and selected | 1869 | London, Frederick Warne and co. New York. Scribner	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/florasymbolicaor00ingr	Flora symbolica; or, The language and sentiment of flowers. Including floral poetry, original and selected | 1869 | London : F. W. Warne and co.	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/floredesdames00jacqa	Flore des dames : nouveau langage des fleurs | 1841 | Paris : B. Neuhaus, P. J. Loss	ephemera-periodicals-and-bibliographies.md,origins-and-continental.md
+OK	https://archive.org/details/floredesdamesou00host	Flore des dames, ou, Nouveau langage des fleurs : précédee d'un cours élémentaire de botanique | 1840 | Paris : B. Neuhaus : J. Loss	ephemera-periodicals-and-bibliographies.md,origins-and-continental.md
+OK	https://archive.org/details/flowerpeople00lady	The flower people : a token of friendship | 1846 | Hartford : H. T. Wells	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/flowers00free	Flowers : their use and beauty, language and sentiment | 1857 | London : Darton and co.	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/flowersandflowe00friegoog	Flowers and flower-lore | 1884 | 	british-books.md
+OK	https://archive.org/details/flowersandflowe01friegoog	Flowers and Flower Lore | 1884 | W.S. Sonnenschein and co .	british-books.md
+OK	https://archive.org/details/flowersandflowe02friegoog	Flowers and flower lore v.1 | 1884 | W.S. Sonnenschein & Co.	british-books.md
+OK	https://archive.org/details/flowersandflowe03friegoog	Flowers and flower-lore | 1884 | 	british-books.md
+OK	https://archive.org/details/flowersandheral00tyasgoog	Flowers and Heraldry: Or, Floral Emblems and Heraldic Figures, Combined to Express Pure ... | 1851 | S. J. Machen	british-books.md
+OK	https://archive.org/details/flowersandheral01tyasgoog	Flowers and heraldry; or, Floral emblems and heraldic figures | 1851 | Houlston & Stoneman	british-books.md
+OK	https://archive.org/details/flowersandheral02tyasgoog	Flowers and Heraldry: Or, Floral Emblems and Heraldic Figures, Combined to ... | 1851 | Houlston & Stoneman ; [etc., etc.]	british-books.md
+OK	https://archive.org/details/flowersandtheir00pratgoog	Flowers and their associations | 1840 | C. Knight	british-books.md
+OK	https://archive.org/details/flowersangelsalp0000loys	Flowers, the angels' alphabet : the language and poetry of flowers with an American floral dictionary and twen | 2001 | Moneta, VA : CSL Press	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/flowersflowerlor00frie	Flowers and flower lore | 1886 | London, S. Sonnenschein, Le Bas & Lowrey	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/flowersheraldryo00tyas	Flowers and heraldry; or, Floral emblems and heraldic figures, combined to express pure sentiments, kind feeli | 1851 | London, Houlston & Stoneman; [etc., etc.]	british-books.md
+OK	https://archive.org/details/flowerspersonif00gimbgoog	The flowers personified: being a translation of Grandville's "Les Fleurs animées." | 1849 | New York, R. Martin	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/flowerstheirembl00lily	Flowers and their emblems | 1872 | Plymouth : Luke	british-books.md
+OK	https://archive.org/details/flowerstheirlan00	Flowers, their language, poetry, and sentiment, with choicest extracts from poets : a dictionary of the sentim | 1870 | Philadelphia : Porter & Coates	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/flowerstheirmora00adam	Flowers : their moral, language, and poetry | 1845 | London : H. G. Clarke	british-books.md
+OK	https://archive.org/details/flowervase00mayo	The flower vase : containing the language of flowers and their poetic sentiments | 1848 | Lowell : Merrill and Heywood	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/friendshipsoffe03ritcgoog	Friendship's Offering, and Winter's Wreath.: And Winter's Wreath: a Christmas and New Year's Present | 1839 | Smith, Elder [etc.]	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/gb2bCdaZ7KvDsC	The language of flowers : The floral offering ; a token of affection and esteem ; comprising the language and  | 1851 | Philadelphia : H.C. Peck & T. Bliss	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/goldenwheeldream00font	The golden wheel dream-book and fortune-teller : being the most complete work on fortune-telling and interpret | 1862 | New York: : Dick & Fitzgerald	american-books.md
+OK	https://archive.org/details/goldenwheeldream00font2	The golden wheel dream-book and fortune-teller : being the most complete work on fortune-telling and interpret | 1862 | New York: : Dick & Fitzgerald	american-books.md
+OK	https://archive.org/details/gri_33125012606964	The moral of flowers | 1833 | London : Longman, Rees, Orme, Brown, Green & Longm	british-books.md
+OK	https://archive.org/details/handbooklanguag00	The hand-book of the language & sentiment of flowers : containing the name of every flower to which a sentimen | 1847 | Philadelphia : Henry F. Anners ; Baltimore : H. Co	american-books.md,british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/handbooklanguag00tyas	The hand-book of the language and sentiment of flowers : containing the name of every flowr to which a sentime | 1845 | London : Houlston and Stoneman	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/handbooksentime00	The Hand book of the sentiment and poetry of flowers | 1845 | Boston : Saxton and Kelt ; New York : Saxton and M	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/herballorgeneral00gera	The herball, or, Generall historie of plantes | 1636 | London : Printed by Adam Islip, Joice Norton and R	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/herballorgeneral00gera_0	The herball, or, Generall historie of plantes | 1597 | Imprinted at London : By [Edm. Bollifant for Bonha	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/historyprinciple00hulmrich	The history, principles and practice of symbolism in Christian art | 1892 | London, S. Sonnenschein; New York, Macmillan	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/illustratedbotan00newmrich	Illustrated botany, containing a floral dictionary and a glossary of scientific terms | 1850 | New York, Fowlers and Wells	american-books.md
+OK	https://archive.org/details/illustratedflor00adam	The illustrated floral text book : being a birthday book of flowers and their language, with selections from t | 1885 | New York : Thomas Whittaker	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/illustratedlang00burk	The illustrated language of flowers | 1858 | London : New York : G. Routledge & Co.	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/illustratedlang00burka	The illustrated language of flowers | 1867 | London ; New York : G. Routledge and Sons	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/illustratedlang00burkgoog	The illustrated language of flowers | 1856 | 	british-books.md
+OK	https://archive.org/details/in.ernet.dli.2015.220784	The Language Of Flowers | 1839 | 	british-books.md
+OK	https://archive.org/details/in.ernet.dli.2015.222786	The Language Of Flowers Or Flora Symbolica | 1887 | 	british-books.md
+OK	https://archive.org/details/in.ernet.dli.2015.46064	The Moral Of Flowers  Ed. 3 | 1836 | 	british-books.md
+OK	https://archive.org/details/india.history.resource.100433	Tableau General de l’Empire Othoman, divise en deux parties don’t l’une comprend la Legislation Mahometane l’A | 1787 | L’Imprimerie de Monsieur (Paris)	origins-and-continental.md
+OK	https://archive.org/details/india.history.resource.100435	Tableau General de l’Empire Othoman, divise en deux parties don’t l’une comprend la Legislation Mahometane l’A | 1790 | L’Imprimerie de Monsieur (Paris)	origins-and-continental.md
+OK	https://archive.org/details/jbc.bj.uj.edu.pl.NDIGSTDR034033	Épitre Au Roi Le Langage Des Fleurs Et Deux Poëmes Héroiques | 1774-05-21 | 	origins-and-continental.md
+OK	https://archive.org/details/labotaniquehisto01genl	La botanique historique et litteraire : suivie d'une nouvelle intitulee: Les fleurs, ou les artistes | 1810 | Paris : Maradan	origins-and-continental.md
+OK	https://archive.org/details/labotaniquehisto02genl	La botanique historique et litteraire : suivie d'une nouvelle intitulee: Les fleurs, ou les artistes | 1810 | Paris : Maradan	origins-and-continental.md
+OK	https://archive.org/details/ladiesfloralcab12mass	The ladies' floral cabinet | 1872 | New York, N.Y. : Henry T. Williams	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/ladiesfloralcale00wood	The ladies' floral calender, and household receipt book | 1868 | Lawrence, Kan., B. W. Woodward	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/ladiesvasewildf00miss	The ladies' vase of wild flowers: a collection of gems from the best authors. | 1848 | Auburn, N.Y. : J. C. Derby and Company ; Buffalo :	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/ladysbookflower00hoop	The lady's book of flowers and poetry; to which are added, a botanical introduction, a complete floral diction | 1845 | New York : J.C. Riker	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/ladysbookflower00hoopa	The lady's book of flowers and poetry; to which are added, a botanical introduction, a complete floral diction | 1842 | New York, J.C. Riker	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/ladysbookflower00hoopb	The lady's book of flowers and poetry; to which are added a botanical introduction, a complete floral dictiona | 1868 | Philadelphia, Claxton, Remsen & Haffelfinger	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/ladysbookflower00hoopgoog	The Lady's Book of Flowers and Poetry: To which are Added a Botanical ... | 1860 | Derby & Jackson	american-books.md
+OK	https://archive.org/details/ladysbookflower00unkngoog	The lady's book of flowers and poetry; to which are added, a botanical introduction, a complete floral diction | 1842 | New York, J. C. Riker	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/ladysbookofflowe00hoop	The lady's book of flowers and poetry: to which are added a botanical introduction, a complete floral dictiona | 1846 | New York : J.C. Riker	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/ladysoracleelega00dumo	The lady's oracle: an elegant pastime for social parties and the family circle | 1852 | Philadelphia, H. C. Pek & T. Bliss	american-books.md
+OK	https://archive.org/details/ladysoracleelega00dumoiala	The lady's oracle; an elegant pastime for social parties and the family circle | 1851 | Philadelphia : H. C. Peck & T. Bliss	american-books.md
+OK	https://archive.org/details/lamythologiedesp01degu	La mythologie des plantes; ou, Les légendes du règne végétal | 1879 | Paris, C. Reinwald	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/lamythologiedesp02degu	La mythologie des plantes; ou, Les légendes du règne végétal | 1879 | Paris, C. Reinwald	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/langagedefloreo00tron	Langage de flore, ou, Nouvelle manière de communiquer ses pensées, sans se voir, sans se parler, sans s'écr | 1821 | Paris : Leroux, Impr.	ephemera-periodicals-and-bibliographies.md,origins-and-continental.md
+OK	https://archive.org/details/langagedesfleur00duru	Langage des fleurs, ou, Histoires morales | 1830 | [France : s.n.]	ephemera-periodicals-and-bibliographies.md,origins-and-continental.md
+OK	https://archive.org/details/langagedesfleur00lato	Le langage des fleurs | 1800 | Paris : s.n.	ephemera-periodicals-and-bibliographies.md,origins-and-continental.md
+OK	https://archive.org/details/langagedesfleur00latoa	Le langage des fleurs | 1840 | Paris : Garnier	ephemera-periodicals-and-bibliographies.md,origins-and-continental.md
+OK	https://archive.org/details/langagedesfleur00latob	Le langage des fleurs | 1854 | Paris : Garnier	ephemera-periodicals-and-bibliographies.md,origins-and-continental.md
+OK	https://archive.org/details/langagedesfleur00latoc	Le langage des fleurs | 1856 | Paris : Garnier	ephemera-periodicals-and-bibliographies.md,origins-and-continental.md
+OK	https://archive.org/details/langagedesfleur00mart	Le langage des fleurs | 1830 | Bruxelles : L. Hauman	ephemera-periodicals-and-bibliographies.md,origins-and-continental.md
+OK	https://archive.org/details/langagedesfleur00marta	Le langage des fleurs | 1842 | Bruxelles : Sociétè Typographique Belge, Adolphe W	ephemera-periodicals-and-bibliographies.md,origins-and-continental.md
+OK	https://archive.org/details/langagedesfleur00martb	Le langage des fleurs | 1848 | Bruxelles : C.W. Froment, Libraire-éditeur	ephemera-periodicals-and-bibliographies.md,origins-and-continental.md
+OK	https://archive.org/details/langageembleyma00rb	Le langage emblématique des fleurs d'aprés leurs propriétés naturelles, leur historique, la consécration  | 1852 | Paris : Victor Lecou, Libraire Éditeur	ephemera-periodicals-and-bibliographies.md,origins-and-continental.md
+OK	https://archive.org/details/languageflora00embu	The Language of flora | 1854 | New York : Riker, Thorne, & co.	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languageflowers00	The Language of flowers | 1862 | Halifax : Milner and Sowerby	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languageflowers00a	The Language of flowers : an alphabet of floral emblems | 1846 | London : T. Nelson	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languageflowers00adam	The language of flowers, poetically expressed : being a complete Flora's album | 1852 | New York : Leavitt & Allen	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languageflowers00b	The Language of flowers birthday book | 1800 | New York : Dodge Pub.	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languageflowers00c	The Language of flowers : adapted from the Language and sentiment of flowers | 1800 | London : F. Warne	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languageflowers00cortgoog	The language of flowers [by L. Cortambert. Transl.]. | 1835 | 	british-books.md
+OK	https://archive.org/details/languageflowers00d	The language of flowers : including floral poetry | 1800 | London : Frederick Warne and Co.	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languageflowers00dumo	The language of flowers : The floral offering ; a token of affection and esteem ; comprising the language and  | 1851 | Philadelphia : H.C. Peck & T. Bliss	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languageflowers00dumogoog	The Language of Flowers: The Floral Offering: a Token of Affection and Esteem; Comprising the ... | 1852 | H. C. Peck & T. Bliss	american-books.md
+OK	https://archive.org/details/languageflowers00e	The language of flowers : including floral poetry | 1878 | London ; New York : Frederick Warne and Co.	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languageflowers00f	The language of flowers; with a complete vocabulary, and a new selection of quotations from the English poets, | 1877 | London, Ward, Lock and Tyler	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languageflowers00g	The Language of flowers : an alphabet of floral emblems | 1876 | London ; New York : T. Nelson and sons, Paternoste	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languageflowers00gran	The Language of flowers birthday book : a book for recording the birthdays of friends, in which is embodied a  | 1895 | London : H.J. Drane	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languageflowers00gree	Language of flowers | 1884 | London : George Routledge and Sons	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languageflowers00h	The Language of flowers | 1852 | Halifax : Milner and Sowerby	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languageflowers00i	The Language of flowers | 1800 | London : Ernest Nister ; New York :E. P. Dutton & 	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languageflowers00ildr	The language of flowers | 1865 | Boston : De Vries, Ibarra	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languageflowers00ildra	The language of flowers | 1874 | Boston : Lee and Shepard, Pub. ; New York : Lee, S	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languageflowers00ingr	The language of flowers; or flora symbolica. Including floral poetry, original and selected. With original ill | 1887 | London ; New York : Frederick Warne and co.	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languageflowers00j	The Language of flowers : an alphabet of floral emblems | 1858 | London ; New York : T. Nelson and sons, Paternoste	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languageflowers00k	The Language of flowers : an alphabet of floral emblems | 1858 | London ; New York : T. Nelson and sons, Paternoste	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languageflowers00l	The language of flowers : including floral poetry | 1884 | New York : R. Worthington	american-books.md,british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languageflowers00m	The language of flowers | 1890 | London : Ernest Nister ; New York : E.P. Dutton & 	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languageflowers00martgoog	The Language of Flowers: With Illustrative Poetry; to which are Now Added the Calendar of ... | 1848 | Lea & Blanchard	american-books.md
+OK	https://archive.org/details/languageflowers00n	The language of flowers | 1868 | London : Frederick Warne & Co.	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languageflowers00o	The language of flowers : a complete alphabet of floral emblems | 1875 | New York : Dick & Fitzgerald	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languageflowers00p	The language of flowers : an explanation of the ideas and sentiments conveyed by the various members of the fl | 1878 | London : Ward, Lock, & Tyler	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languageflowers00q	The language of flowers : or, alphabet of floral emblems. From the last London edition ; to which is added, th | 1836 | Philadelphia : Thomas T. Ash---Chestnut St.	american-books.md,british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languageflowers00r	The language of flowers and floral poesy : a book for all seasons | 1881 | New York : John W. Lovell	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languageflowers00reid	The Language of Flowers : being a lexicon of the sentiments assigned to flowers, plants, fruits, and roots. | 1847 | Glasgow : John Morrison, Bridge-Street	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languageflowers00s	The language of flowers, with illustrative poetry | 1841 | London : Saunders & Otley	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languageflowers00seel	The language of flowers and floral conversation : also floral decorations | 1893 | Springfield, Ohio : Mast, Crowell & Kirkpatrick	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languageflowers00seela	The language of flowers and floral conversation | 1887 | Springfield, O. : C. A. Reeser	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languageflowers00seelb	The language of flowers and floral conversation | 1875 | Rochester : [publisher not identified]	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languageflowers00shob	The Language of flowers : with illustrative poetry, to which is now first added The calendar of flowers ; revi | 1836 | Philadelphia : Carey, Lea & Blanchard	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languageflowers00shoba	The language of flowers, with illustrative poetry; to which are now added the calendar of flowers and the dial | 1840 | London : Saunders & Otley	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languageflowers00shobb	The language of flowers with illustrative poetry : to which is now first added the calendar of flowers | 1843 | Philadelphia : Lea and Blanchard	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languageflowers00tyasgoog	The language of flowers; or, Floral emblems of thoughts, feelings and sentiments | 1869 | George Routledge	british-books.md
+OK	https://archive.org/details/languageflowers01cortgoog	The language of flowers [by L. Cortambert. Transl.]. | 1834 | 	british-books.md
+OK	https://archive.org/details/languageofflower00adam	The Language of flowers : poetically expressed : being a complete Flora's album | 1847 | New York : Leavitt & Allen	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languageofflower00gree	Language of flowers | [190-] | London ; New York : F. Warne	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languageofflower00gree_202506	Language of Flowers | 1880 | 	british-books.md
+OK	https://archive.org/details/languageofflower00hurs	The "Language of flowers" birthday book | 1906 | London : Bosworth & Co	british-books.md
+OK	https://archive.org/details/languageofflower00lond	The Language of flowers : an alphabet of floral emblems | 1857 | London ; New York : T. Nelson and Sons	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languageofflower00prat	The language of flowers : The associations of flowers, popular tales of flowers | 1800 | London : Simpkin, Marshall, Hamilton, Kent	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languageofflower00tyas	The language of flowers, or, Floral emblems of thoughts, feelings, and sentiments | 1869 | London ; New York : G. Routledge	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languageofflower00unse	The language of flowers: with illustrative poetry, to which is now first added, the calendar of flowers ... Re | 1839 | Philadelphia: Lea	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languageofflower00unse_0	The Language of flowers, with illustrative poetry; to which are now added The calendar of flowers and The dial | 1838 | London, Saunders & Otley	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languageofflower31591gut	Language of Flowers |  | 	british-books.md
+OK	https://archive.org/details/languagepoetryf00	Language and poetry of flowers | 1871 | London : Milner and co.	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languagepoetryf00a	The Language and poetry of flowers | 1860 | London : G. Routledge and sons	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languagepoetryf00adam	The language and poetry of flowers | 1870 | Philadelphia : Claxton Remsen & Haffelfinger	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languagepoetryf00adama	The language and poetry of flowers | 1859 | New York : Derby & Jackson	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languagepoetryf00b	The Language and poetry of flowers : with beautiful illustrations in oil colors | 1876 | New York : World Pub. House	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languagepoetryf00c	The Language and poetry of flowers : with floral illuminations printed in colours and gold | 1881 | London : Marcus Ward & Co.	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languagepoetryf00d	The Language and poetry of flowers | 1800 | London : J. Smith	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languagepoetryf00e	The Language and poetry of flowers : with floral illuminations printed in colours and gold | 1885 | London : Marcus Ward & Co.	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languagepoetryf00f	The language and poetry of flowers | 1856 | London : Milner and Sowerby	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languagepoetryf00g	The language and poetry of flowers : with beautiful illustrations in oil colors | 1875 | New York : World Publishing House	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languagepoetryf00h	The Language and poetry of flowers : with floral illuminations printed in colours and gold | 1884 | London : Marcus Ward & Co.	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languagepoetryf00i	The Language and poetry of flowers : with beautiful illustrations | 1867 | New York : Geo. A. Leavitt, Publisher	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languagepoetryf00j	The language and poetry of flowers : with the art of flirtation | 1884 | New York : Hurst & Co., Publishers	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languagepoetryf00kirt	Language and poetry of flowers | 1884 | Chicago ; New York : Belford, Clarke & Co.	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languagepoetryof00adamiala	The language and poetry of flowers | 1858, [c1853] | New York : Derby & Jackson	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languagepoetryof00adamrich	The language and poetry of flowers | 1864 | Philadelphia : J.B.Lippincott	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languagesentime00vale	The language and sentiment of flowers : with floral records and selected poetry and original illustrations pri | 1867 | London : Frederick Warne and Co. ; New York : Scri	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/languagesentimen00londrich	The language and sentiment of flowers | [1866?] | London, F. Warne; N. Y., Scribner, Welford and Arm	british-books.md
+OK	https://archive.org/details/lelangagedesfle00latogoog	Le langage des fleurs | 1830 | Audot	origins-and-continental.md
+OK	https://archive.org/details/lelangagedesfleu00cort	Le langage des fleurs | 1850 | Paris : Garnier freres	ephemera-periodicals-and-bibliographies.md,origins-and-continental.md
+OK	https://archive.org/details/lenguajedelasfl00	El Lenguaje de las flores y el de las frutas : con algunos emblemas de las piedras y los colores | 1882 | Nueva York : D. Appleton Y Compañia 1,3 Y 5 Bond S	american-books.md,ephemera-periodicals-and-bibliographies.md,origins-and-continental.md
+OK	https://archive.org/details/lenguajedelasfl00jazm	El lenguaje de las flores y el de las frutas, con algunos emblemas de las piedras y los colores | 1882 | Barcelona, M. Saurí	ephemera-periodicals-and-bibliographies.md,origins-and-continental.md
+OK	https://archive.org/details/lesfleursanime01gran	Les fleurs animées | 1867 | Paris : Garnier	origins-and-continental.md
+OK	https://archive.org/details/lesfleursanime02gran	Les fleurs animées | 1867 | Paris : Garnier	origins-and-continental.md
+OK	https://archive.org/details/lesfleursanimees00gran	Les fleurs animees | 1847 | Paris, Gabriel de Gonet	origins-and-continental.md
+OK	https://archive.org/details/lesfleursanimes00delogoog	Les fleurs animées | 1847 | Gabriel de Gonet	origins-and-continental.md
+OK	https://archive.org/details/lesfleursanimes01delogoog	Les fleurs animées | 1847 | Gabriel de Gonet	origins-and-continental.md
+OK	https://archive.org/details/lettersladymwmo00montgoog	The letters of lady M.W. Montagu during the embassy to Constantinople, 1716-18 | 1825 | 	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/lettersofrightho01montiala	Letters of the right honourable Lady M--y W-----y M------e : written during her travels in Europe, Asia, and A | 1784 | London : Printed for T. Cadell [etc.]	origins-and-continental.md
+OK	https://archive.org/details/lettersrighthon01montgoog	Letters of the Right Honourable Lady M---y W----y M-----e : Written during her travels in Europe, Asia and Afr | 1763 | London : Printed for T. Becket and P.A. De Hondt	origins-and-continental.md
+OK	https://archive.org/details/lettressophiesu00martgoog	Lettres a Sophie sur la physique, la chimie et l'histoire naturelle | 1818 | Paris : Nicolle	origins-and-continental.md
+OK	https://archive.org/details/lettressophiesu01martgoog	Lettres à Sophie sur la physique, la chimie et l'histoire naturelle | 1820 | Paris, Nicolle	origins-and-continental.md
+OK	https://archive.org/details/lexiconladiesna00cart	Lexicon of ladies' names : with their floral emblems : containing one hundred and sixty-two names, with their  | 1860 | Boston : G.W. Cotrell	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/lexiconofladiesn00cart	Lexicon of ladies names : with their floral emblems : | 1865 | Boston : G. W. Cotrell	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/loverslanguagef00	The Lover's language of flowers : expressive of the sentiments of the heart ; with floral poetry, letters, &c. | 1800 | London : W. Nicholson & sons	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/miniaturelangua00burk	The miniature language of flowers | 1865 | London : George Routledge and Sons, Broadway, Ludg	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/mobot31753000437357	Flora's dictionary /by Mrs. E.W. Wirt. | 1855 | Baltimore : Lucas brothers,	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/mobot31753000460664	The Language of flowers. | 1834 | New-York : printed by Osborn & Buckingham,	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/mobot31753000629425	Les fleurs animees /par J.?J. Grandville ; introductions par Alph. Karr ; texte par Taxile Delord. | 1840 | Paris : Gabriel de Gonet, E?diteur,	origins-and-continental.md
+OK	https://archive.org/details/mobot31753000629433	Les fleurs animees /par J.?J. Grandville ; introductions par Alph. Karr ; texte par Taxile Delord. | 1840 | Paris : Gabriel de Gonet, E?diteur,	origins-and-continental.md
+OK	https://archive.org/details/mobot31753000635232	El lenguaje de las flores y el de las frutas :con algunos emblemas de las piedras y los colores. | 1889 | Paris : Bouret,	ephemera-periodicals-and-bibliographies.md,origins-and-continental.md
+OK	https://archive.org/details/mobot31753002182290	Bartonia;proceedings of the Philadelphia botanical club ... | 1908 | Philadelphia, Philadelphia Botanical Club, Academy	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/moralflowers00hey	The moral of flowers : or, thoughts gathered from the field and the garden | 1849 | London : Longman, Brown, Green, & Longmans	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/moralflowers00heyr	The moral of flowers | 1836 | London : Longman, Rees, Orme, Brown, Green & Longm	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/moralflowersort00heygoog	The moral of flowers: or, thoughts gathered from the field and the garden | 1849 | Longman, Brown, Green, &amp; Longmans, 1849	british-books.md
+OK	https://archive.org/details/moralflowerspoe00heygoog	The moral of flowers [poems by R. Hey]. | 1833 | 	british-books.md
+OK	https://archive.org/details/motraye-travels	A. De La Motraye's Travels Through Europe, Asia, And Into Parts Of Africa | 1723 | 	origins-and-continental.md
+OK	https://archive.org/details/musicalmiscellan41edit	Musical Miscellany | [late 19th c.] | Burns	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/mythslegendsoffl00skin	Myths and legends of flowers, trees, fruits, and plants : in all ages and in all climes | 1911 | Philadelphia : J.B. Lippincott Co.	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/nouveaulangaged00mart	Nouveau langage des fleurs, ou, Parterre de flore : contenant le symbole et le langage des fleurs, leur histoi | 1832 | Bruxelles : Chez Th. Lejeune, Imprim.-Lithog., Lib	ephemera-periodicals-and-bibliographies.md,origins-and-continental.md
+OK	https://archive.org/details/nouveaulangaged00zacc	Nouveau langage des fleurs : avec la nomenclature des sentiments dont chaque fleur est le symbole, et leur emp | 1853 | Paris : V. Lecou	ephemera-periodicals-and-bibliographies.md,origins-and-continental.md
+OK	https://archive.org/details/nouveaulangagede00mart	Nouveau langage des fleurs, ou, Parterre de flore : contenant le symbole et le langage des fleurs, leur histoi | 1832 | Bruxelles : Chez Th. Lejeune ...	ephemera-periodicals-and-bibliographies.md,origins-and-continental.md
+OK	https://archive.org/details/nuovolinguaggio00	Il Nuovo linguaggio de'fiori pel gentil sesso col dizionario delle piante, loro emblemi e significati la botan | 1864 | Milano : Fratelli Ferrario	ephemera-periodicals-and-bibliographies.md,origins-and-continental.md
+OK	https://archive.org/details/orientaltextboo00adam	Oriental text book and language of flowers | 1850 | London : Dean & Son	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/orientaltextboo00adama	Oriental text book and language of flowers | 1851 | London : Dean & Son ...	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/orientaltextboo00adamgoog	Oriental text book and language of flowers |  | Dean &amp; Son	british-books.md
+OK	https://archive.org/details/parterredeflore00boui	Parterre de flore | 1817 | Paris : Chez Marcilly	ephemera-periodicals-and-bibliographies.md,origins-and-continental.md
+OK	https://archive.org/details/per_sunbury-american_sunbury-american_1851-04-12_1	Sunbury American. - 1851-04-12, 1 edition | 1851-04-12 | Sunbury American.	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/perennialcalenda00londuoft	Perennial Calendar and Companion to the Almanack illustrating the events of every day in the year as connected | 1824 | London	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/petersonsmagazi00unkngoog	Peterson's magazine | 1848 | [Philadelphia] : [C.J. Peterson]	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/plantloreandgard00ellauoft	The plant-lore and garden-craft of Shakespeare | [1896] | London E. Arnold	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/plantlorelegends00folk	Plant lore, legends, and lyrics. Embracing the myths, traditions, superstitions, and folk-lore of the plant ki | 1884 | London, S. Low, Marston, Searle, and Rivington	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/plantlorelegends44638gut	Plant Lore, Legends, and Lyrics |  | Project Gutenberg	british-books.md
+OK	https://archive.org/details/plantloreshakes00ellauoft	The plant-lore & garden-craft of Shakespeare  | 1884 | London : W. Satchell and co. [etc.]	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/poeticallanguag00mill	The poetical language of flowers : or, The pilgrimage of love | 1848 | New York : J.C. Riker	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/poeticallanguag00milla	The poetical language of flowers : or, The pilgrimage of love | 1855 | London : D. Bogue	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/poeticallanguag00millb	The poetical language of flowers : or, The pilgrimage of love | 1862 | London : Griffin, Gohnn, and co.	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/poeticallanguag00millc	The poetical language of flowers, or, The pilgrimage of love | 1861 | London : Griffin, Bohn, and Company	british-books.md
+OK	https://archive.org/details/poeticallanguag00milld	The poetical language of flowers, or, The pilgrimage of love | 1868 | London : Charles Griffin and Company	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/poeticallanguag00millgoog	The poetical language of flowers; or The pilgrimage of love | 1855 | Griffin, Gohnn, and co.	british-books.md
+OK	https://archive.org/details/poetryflowersan00osgogoog	The Poetry of Flowers and Flowers of Poetry: To which are Added a Simple Treatise on Botany ... | 1863 | J. B. Lippincott	american-books.md
+OK	https://archive.org/details/poetryflowersan00unkngoog	The poetry of flowers and flowers of poetry, to which are added, a simple ... | 1863 | J.B. Lippincott &amp; Co., 1863	american-books.md
+OK	https://archive.org/details/poetryflowersfl00osgo	The poetry of flowers and flowers of poetry: to which are added, a simple treatise on botany, with familiar ex | 1841 | New York, J.C. Riker	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/poetryflowersfl00osgoa	The poetry of flowers and flowers of poetry; to which are added, a simple treatise on botany, with familiar ex | 1849 | New York, J.C. Riker	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/poetryflowersfl00osgob	The poetry of flowers and flowers of poetry : to which are added, a simple treatise on botany, with familiar e | 1858 | New York : Derby & Jackson	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/poetryflowerswi00	The poetry of flowers. With colored plates. | 1909 | Tokyo : The Nakanishi-ya	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/poetryofflowers00kirt	Poetry of the flowers | 1800 | New York : T.Y.Crowell	american-books.md
+OK	https://archive.org/details/poetryofflowersf00osgo	The poetry of flowers and flowers of poetry; | 1858 | New York, Derby & Jackson	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/pub_englishwomans-domestic-magazine	The Englishwoman's Domestic Magazine 1852-1879 | 1852-1879 | S.O. Beeton	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/pub_godeys-magazine	Godey's Magazine | 1830-1898 | Louis Antoine Godey	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/pub_grahams-illustrated-magazine	Graham's Illustrated Magazine | 1826-1858 | Watson & Co.	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/pub_ladies-garland-and-family-wrcidents-history-poetry-music	Ladies' Garland and Family Wreath Embracing Tales, Sketches, Incidents, History, Poetry, Music | 1837-1850 | J. Van Court	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/pub_ladies-repository-a-monthly-periodical-devoted-to	Ladies Repository: A Monthly Periodical, Devoted to Literature, Art, and Religion 1841-1876 | 1841-1876 | J. F. Wright and L. Swormstedt, for the Methodist 	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/rcin.org.pl.WA248_271494_F-2982_kwiaty_o_235313	Język kwiatów : zabawa towarzyska dla dorosłych osób | 1876 | nakład i własność drukarni C. Przybylskiego;(druk 	origins-and-continental.md
+OK	https://archive.org/details/rcin.org.pl.WA248_38200_XVIII-2-596_barbier-epitre_o_19108	Épitre Au Roi Le Langage Des Fleurs Et Deux Poëmes Héroiques | 7 IX 1774 | [ s.n.]	origins-and-continental.md
+OK	https://archive.org/details/romancenature00mere	The romance of nature : or The flower-seasons illustrated | 1839 | London, C. Tilt	british-books.md
+OK	https://archive.org/details/romancenature00unkngoog	The romance of nature; | 1836 | London, C. Tilt	british-books.md
+OK	https://archive.org/details/romancenatureor00unkngoog	The romance of nature; or, The flower-seasons illustrated |  | 	british-books.md
+OK	https://archive.org/details/romancenaturepo00mill	The romance of nature; or, The poetical language of flowers | 1840 | New York (N.Y.) : J.C. Riker	american-books.md,british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/ruralwreath00gree	The Rural wreath : or, Life among the flowers | 1860 | Boston : Thayer and Eldridge	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/ruralwreathorli00greegoog	The rural wreath; or, Life among the flowers | 1857 | Boston, Wentworth & co.	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/ruralwreathorlif00greerich	The Rural wreath, or, Life among the flowers | 1853 | Boston : Dayton and Wentworth	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/sentimentflower00	The Sentiment of flowers; or language of flora with twelve coloured plates | 1837 | London : Charles Tilt, Fleet Street ; Edinburgh : 	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/sentimentflower00tyas	The sentiment of flowers; or, Language of flora. | 1841 | London, R. Tyas, 8, Paternoster Row.	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/sentimentflower00tyasgoog	The Sentiment of Flowers: Or, Language of Flora. Embracing an Account of Nearly Three Hundred ... | 1840 | Lea & Blanchard	american-books.md,british-books.md
+OK	https://archive.org/details/sentimentflower01tyasgoog	The sentiment of flowers; or, Language of flora, by R. Tyas | 1842 | 	american-books.md,british-books.md
+OK	https://archive.org/details/sentimentofflowe00tyas	The sentiment of flowers; or, Language of flora | 1869 | London, Houlston and Wright	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/shakspereflorgui00grinuoft	The Shakspere flora : a guide to all the principal passages in which mention is made of trees, plants, flowers | 1883 | Manchester : Palmer & Howe	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/shaksperesgarden0000beis	Shakspere's garden; or, The plants and flowers named in his works described and defined | 1970 | New York, AMS Press	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/sim_american-ladies-magazine_american-ladies-magazin_1836-11_9_11	American Ladies' Magazine  1836-11: Vol 9 Iss 11 | 1836-11 | Open Court Publishing Co	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/sim_american-literary-gazette-and-publishers-circular_1856-09-20_2_38	American Publishers' Circular and  Literary Gazette  1856-09-20: Vol 2 Iss 38 | 1856-09-20 | Open Court Publishing Co	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/sim_athenaeum-uk_1848-01-22_1056	The Athenaeum  1848-01-22: Iss 1056 | 1848-01-22 | New Statesman Ltd	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/sim_chambers-edinburgh-journal_1835-10-17_4_194	Chambers' Edinburgh Journal  1835-10-17: Vol 4 Iss 194 | 1835-10-17 | W And R Chambers Ltd	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/sim_chambers-edinburgh-journal_1853-09-17_20_507	Chambers' Edinburgh Journal  1853-09-17: Vol 20 Iss 507 | 1853-09-17 | W And R Chambers Ltd	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/sim_englishwomans-domestic-magazine_1879-10_27	The Englishwoman's Domestic Magazine 1879-10: Vol 27 | 1879-10 | Out-of-copyright	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/sim_godeys-magazine_1851_42_contents	Godey's Lady's Book  1851: Vol 42 Table of Contents | 1851 | Open Court Publishing Co	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/sim_godeys-magazine_1857-08_55_2	Godey's Lady's Book  1857-08: Vol 55 Iss 2 | 1857-08 | Open Court Publishing Co	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/sim_godeys-magazine_1857-11_55_5	Godey's Lady's Book  1857-11: Vol 55 Iss 5 | 1857-11 | Open Court Publishing Co	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/sim_godeys-magazine_1868-04_76_454	Godey's Lady's Book And Magazine  1868-04: Vol 76 Iss 454 | 1868-04 | Open Court Publishing Co	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/sim_godeys-magazine_1868-05_76_455	Godey's Lady's Book And Magazine  1868-05: Vol 76 Iss 455 | 1868-05 | Open Court Publishing Co	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/sim_godeys-magazine_1868-07_77_457	Godey's Lady's Book And Magazine  1868-07: Vol 77 Iss 457 | 1868-07 | Open Court Publishing Co	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/sim_godeys-magazine_1868-08_77_458	Godey's Lady's Book And Magazine  1868-08: Vol 77 Iss 458 | 1868-08 | Open Court Publishing Co	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/sim_godeys-magazine_1868-09_77_459	Godey's Lady's Book And Magazine  1868-09: Vol 77 Iss 459 | 1868-09 | Open Court Publishing Co	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/sim_godeys-magazine_1868-10_77_460	Godey's Lady's Book And Magazine  1868-10: Vol 77 Iss 460 | 1868-10 | Open Court Publishing Co	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/sim_grahams-illustrated-magazine_atkinsons-casket_1831-02_6_2	Atkinson's Casket  1831-02: Vol 6 Iss 2 | 1831-02 | Open Court Publishing Co	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/sim_grahams-illustrated-magazine_the-casket_1827-04_2_4	The Casket  1827-04: Vol 2 Iss 4 | 1827-04 | Open Court Publishing Co	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/sim_grahams-illustrated-magazine_the-casket_1827_2_index	The Casket  1827: Vol 2 Index | 1827 | Open Court Publishing Co	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/sim_ladies-garland-and-family-wrcidents-history-poetry-music_1837-06-03_1_4	The Ladies' Garland  1837-06-03: Vol 1 Iss 4 | 1837-06-03 | Open Court Publishing Co	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/sim_ladies-garland-and-family-wrcidents-history-poetry-music_1837-12_1_11	The Ladies' Garland  1837-12: Vol 1 Iss 11 | 1837-12 | Open Court Publishing Co	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/sim_ladies-garland-and-family-wrcidents-history-poetry-music_1845-07_9_1	The Ladies' Garland  1845-07: Vol 9 Iss 1 | 1845-07 | Open Court Publishing Co	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/sim_leslies-weekly_1869-02-13_27_698	Frank Leslie's Illustrated Newspaper  1869-02-13: Vol 27 Iss 698 | 1869-02-13 | Out-of-copyright	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/sim_literary-emporium-a-compendium-of-religious-literary_1846_3-4	The Literary Emporium; A Compendium of Religious, Literary and Philosophical Knowledge  1846: Vol 3-4 | 1846 | Open Court Publishing Co	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/sim_metropolitan-magazine_september-december-1837_20_contents	The Metropolitan  September-December 1837: Vol 20 Table of Contents | September-December 1837 | Open Court Publishing Co	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/sim_mirror-monthly-magazine_1847_2_index	The Mirror of Literature, Amusement, and Instruction  1847: Vol 2 Index | 1847 | Open Court Publishing Co	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/sim_new-yorker_1840_9_index	The New Yorker  1840: Vol 9 Index | 1840 | Out-of-copyright	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/sim_presbyterian_the-presbyterian_1835-12-31_5_53	The Presbyterian  1835-12-31: Vol 5 Iss 53 | 1835-12-31 | Presbyterian, The	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/sim_publishers-weekly_1875-05-29_7_22	The Publishers' Weekly  1875-05-29: Vol 7 Iss 22 | 1875-05-29 | PWxyz, LLC	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/sim_review-of-reviews-uk_1890-08_2_8	The Review of Reviews  1890-08: Vol 2 Iss 8 | 1890-08 | Hulton Educational Publications Ltd	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/sim_saturday-evening-post_1827-06-09_6_306	The Saturday Evening Post  1827-06-09: Vol 6 Iss 306 | 1827-06-09 | 	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/sim_saturday-evening-post_1828-03-08_7_345	The Saturday Evening Post  1828-03-08: Vol 7 Iss 345 | 1828-03-08 | 	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/sim_youths-companion_1847-11-25_21_30	The Youth's Companion  1847-11-25: Vol 21 Iss 30 | 1847-11-25 | Open Court Publishing Co	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/spiritwoodsbyau00heygoog	The spirit of the woods, by the author of 'The moral of flowers'. | 1837 | 	british-books.md
+OK	https://archive.org/details/symbolorumetemb00came	Symbolorum et emblematum centuriae tres : I. Ex herbis & stirpibus. II. Ex animalibus quadrupedibus. III. Ex v | 1605 | [Leipzig] : Typis Voegelinanis	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/symbolorumetembl131came	Symbolorum et emblematum ... centuria una [-quatuor] | 1654 | Frankfort : J. Ammon	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/tableaugnral01mour	Tableau général de l'Empire othoman, divisé en deux parties, dont l'une comprend la législation mahométane; l' | 1788 | Paris Imprimerie de monsieur [Firmin Didot]	origins-and-continental.md
+OK	https://archive.org/details/tableaugnral04mour	Tableau général de l'Empire othoman, divisé en deux parties, dont l'une comprend la législation mahométane; l' | 1788 | Paris Imprimerie de monsieur [Firmin Didot]	origins-and-continental.md
+OK	https://archive.org/details/tableaugnraldele02mour	Tableau général de l'Empire othoman, divisé en deux parties, dont l'une comprend la législation mahométane; l' | 1788 | Paris Imprimerie de monsieur [Firmin Didot]	origins-and-continental.md
+OK	https://archive.org/details/toasttowomanthro00whit	A toast to woman, through the language of flowers | 1917 | [Los Angeles, Woods printing co.	american-books.md
+OK	https://archive.org/details/traiteydulangag00magn	Traité du langage symbolique, emblématique et religieux des fleurs | 1855 | Paris : A. Touzet ; Lyon : Ballay et Conchon	ephemera-periodicals-and-bibliographies.md,origins-and-continental.md
+OK	https://archive.org/details/tussiemussiesvic00lauf	Tussie-mussies : the Victorian art of expressing yourself in the language of flowers | 1993 | New York : Workman Pub.	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/vaseofflowers00anna	Vase of flowers. | 1851 | Boston: : J. Buffum, 11 Cornhill.	ephemera-periodicals-and-bibliographies.md
+OK	https://archive.org/details/voiceflowers00Sigo	The voice of flowers | 1846 | Hartford, H.S. Parsons & Company	american-books.md
+OK	https://archive.org/details/voiceofflowers00sigorich	The voice of flowers | 1846 | Hartford : H.S. Parsons	american-books.md
+OK	https://archive.org/details/voixdesfleurs00jura	La voix des fleurs : comprenant l'origine des emblèmes donnés aux plantes ... | 1800 | Paris : Aug. Boyer et Cie.	ephemera-periodicals-and-bibliographies.md,origins-and-continental.md
+OK	https://archive.org/details/voyagesdemrdumon01dumo	Voyages de Mr. du Mont en France, en Italie, en Allemagne, à Malthe, et en Turquie : contenant les recherches | 1699 | A la Haye : Chez Etienne Foulque & François l'Hon	origins-and-continental.md
+OK	https://archive.org/details/voyagesdemrdumon02dumo	Voyages de Mr. du Mont en France, en Italie, en Allemagne, à Malthe, et en Turquie : contenant les recherches  | 1699 | A la Haye : Chez Etienne Foulque & François l'Hono	origins-and-continental.md
+OK	https://archive.org/details/voyagesdemrdumon03dumo	Voyages de Mr. du Mont en France, en Italie, en Allemagne, à Malthe, et en Turquie : contenant les recherches  | 1699 | A la Haye : Chez Etienne Foulque & François l'Hono	origins-and-continental.md
+OK	https://archive.org/details/voyagesdemrdumon04dumo	Voyages de Mr. du Mont en France, en Italie, en Allemagne, à Malthe, et en Turquie : contenant les recherches | 1699 | A la Haye : Chez Etienne Foulque & François l'Hon	origins-and-continental.md
+OK	https://artificialanalysis.ai/image/leaderboard/text-to-image/open-weights	AA-Image-T2I v2.1 Open Weights Leaderboard - Top AI Image Models | Artificial Analysis	bouquet-composition.md
+OK	https://artsandculture.google.com/story/DQXBY7DfLX9RIg	The Language of Flowers — Google Arts & Culture	ephemera-periodicals-and-bibliographies.md
+OK	https://arxiv.org/abs/2301.07093	[2301.07093] GLIGEN: Open-Set Grounded Text-to-Image Generation	bouquet-composition.md
+OK	https://arxiv.org/abs/2305.13655	[2305.13655] LLM-grounded Diffusion: Enhancing Prompt Understanding of Text-to-Image Diffusion Models with Large Language Models	bouquet-composition.md
+OK	https://arxiv.org/abs/2305.15393	[2305.15393] LayoutGPT: Compositional Visual Planning and Generation with Large Language Models	bouquet-composition.md
+OK	https://arxiv.org/abs/2404.01291	[2404.01291] Evaluating Text-to-Visual Generation with Image-to-Text Generation	bouquet-composition.md
+OK	https://arxiv.org/abs/2411.02395	[2411.02395] Training-free Regional Prompting for Diffusion Transformers	bouquet-composition.md
+OK	https://arxiv.org/abs/2412.03859	[2412.03859] CreatiLayout: Siamese Multimodal Diffusion Transformer for Creative Layout-to-Image Generation	bouquet-composition.md
+OK	https://arxiv.org/abs/2501.05131	[2501.05131] 3DIS-FLUX: simple and efficient multi-instance generation with DiT rendering	bouquet-composition.md
+OK	https://arxiv.org/abs/2505.23883	[2505.23883] BioCLIP 2: Emergent Properties from Scaling Hierarchical Contrastive Learning	image-data-sources.md
+OK	https://arxiv.org/abs/2506.01923	[2506.01923] TaxaDiffusion: Progressively Trained Diffusion Model for Fine-Grained Species Generation	image-data-sources.md
+OK	https://arxiv.org/abs/2509.17602	[2509.17602] Overview of PlantCLEF 2025: Multi-Species Plant Identification in Vegetation Quadrat Images	image-data-sources.md
+OK	https://arxiv.org/abs/2511.22699	[2511.22699] Z-Image: An Efficient Image Generation Foundation Model with Single-Stream Diffusion Transformer	image-data-sources.md
+OK	https://arxiv.org/abs/2603.26128	[2603.26128] TaxaAdapter: Scaling Fine-grained Species Image Generation to the Tree of Life	image-data-sources.md
+OK	https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t0201xz5x	The language of flowers; with a complete vocabulary, and a new selection of quotations from the English poets, | 1877 | 1/1 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t03z6243q	The poetical language of flowers : or, The pilgrimage of love | 1855 | 1/1 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t08x1509c	The language of flowers : including floral poetry | 1878 | 2/2 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t0rr9cw95	The Language of flowers : adapted from the Language and sentiment of flowers | 1800 | 1/1 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t11p5tt1b	The Bible language of flowers | 1880 | 1/1 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t13n9xg2c	The hand-book of the language and sentiment of flowers :  containing the name of every flowr to which a sentim | 1845 | 1/1 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t1pg9g56f	The Language of flowers : an alphabet of floral emblems | 1858 | 3/3 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t1zd5ns5c	The moral of flowers : or, thoughts gathered from the field and the garden | 1849 | 1/1 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t25b7nc6p	The Language of flowers : an alphabet of floral emblems | 1846 | 1/1 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t26b4zb9k	Floral emblems : or a guide to the language of flowers | 1831 | 1/1 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t2995zq23	Floral poetry and the language of flowers | 1877 | 2/2 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t2d873g4x	The Language and poetry of flowers | 1860 | 1/1 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t3812vs0v	The floral telegraph; or Affection's signals | 1850 | 1/1 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t3hx93x48	The Language of flowers | 1852 | 1/1 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t4rk27s8d	The Language of flowers : with illustrative poetry, to which is now first added The calendar of flowers ; revi | 1836 | 1/1 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t4vh63v8d	The language of flowers; or flora symbolica. Including floral poetry, original and selected. With original ill | 1887 | 1/1 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t4wj0bk26	Oriental text book and language of flowers | 1851 | 1/1 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t50g47f7m	Flower lore; the teachings of flowers, historical, legendary, poetical & symbolical | 1879 | 3/3 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t55d9cd06	The language of flowers, in verse, and other poems | 1888 | 1/1 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t55f6m94w	The poetical language of flowers : or, The pilgrimage of love | 1862 | 1/1 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t5gb9wd9v	The Language and poetry of flowers | 1800 | 1/1 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t5kb10116	The Garland of the year, or, The months: their poetry and flowers : with twelve chromographs of flowers, one f | 1873 | 1/1 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t5p92144c	The language of flowers : including floral poetry | 1878 | 2/2 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t5q89343b	The Language of flowers | 1800 | 1/1 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t61555731	Floral poetry and the language of flowers | 1877 | 2/2 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t6162b809	The Language of flowers : an alphabet of floral emblems | 1876 | 1/1 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t6b35nn8q	The Language of flowers : an alphabet of floral emblems | 1858 | 3/3 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t6q03p246	The romance of nature : or The flower-seasons illustrated | 1839 | 1/1 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t6xx24g95	Flora symbolica; or, The language and sentiment of flowers. Including floral poetry, original and selected | 1869 | 3/3 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t77t5h07n	The Language and poetry of flowers : with floral illuminations printed in colours and gold | 1885 | 1/1 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t7wm92t8v	The Language and poetry of flowers : with floral illuminations   printed in colours and gold | 1881 | 1/1 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t7xm5vq3d	Flora poetica : or, poetry on flowers | 1834 | 1/1 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t8md6n84c	The poetical language of flowers : or, The pilgrimage of love | 1848 | 1/1 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t8w95r836	The Artistic language of flowers | 1888 | 2/2 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t8x99zz4z	The Lover's language of flowers : expressive of the sentiments of the heart ; with floral poetry, letters, &c. | 1800 | 1/1 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t9j46jt7n	The language of flowers, with illustrative poetry; to which are now added the calendar of flowers and the dial | 1840 | 1/1 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t9x113w08	The Language of flowers | 1862 | 1/1 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=gri.ark:/13960/t6d277t7j	Floral emblems | 1825 | 4/4 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=gri.ark:/13960/t9m336h9k	The language of flowers : an alphabet of floral emblems | 1857 | 2/2 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=hvd.32044018919183	The sentiment of flowers : or, Language of flora. Embracing an account of nearly three hundred different flowe | 1840 | 1/1 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=mdp.39015011690974	The romance of nature | 1836 | 1/1 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=mdp.39015045822890	Flora symbolica; or, The language and sentiment of flowers. Including floral poetry, original and selected | 1869 | 3/3 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=nyp.33433010841041	Floral emblems | 1825 | 4/4 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=nyp.33433076036551	Emblems and poetry of flowers ... | 1864 | 1/1 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=nyp.33433088075977	Flower lore; the teachings of flowers, historical, legendary, poetical & symbolical | 1879 | 3/3 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=osu.32435068614197	The Artistic language of flowers | 1888 | 2/2 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=osu.32435068644145	The language of flowers : an alphabet of floral emblems | 1857 | 2/2 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=osu.32435068644194	The Language of flowers : an alphabet of floral emblems | 1858 | 3/3 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=uc2.ark:/13960/t1dj6sv7p	Flora symbolica; or, The language and sentiment of flowers. Including floral poetry, original and selected | 1869 | 3/3 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=uc2.ark:/13960/t3gx4763t	Floral emblems | 1825 | 4/4 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=uc2.ark:/13960/t7pn90b49	The language and sentiment of flowers | 1866 | 1/1 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=uga1.32108003248013	Flowers | 1850 | 1/1 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=uga1.32108048960010	The language and sentiment of flowers : with floral records and selected poetry and original illustrations pri | 1867 | 1/1 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=uiuo.ark:/13960/t7fr0j94x	Floral emblems | 1825 | 4/4 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=wu.89017615311	Flower lore; the teachings of flowers, historical, legendary, poetical & symbolical | 1879 | 3/3 items full view (US)	british-books.md
+OK	https://babel.hathitrust.org/cgi/pt?id=wu.89092544444	Flowers and heraldry; or, Floral emblems and heraldic figures, combined to express pure sentiments, kind feeli | 1851 | 1/1 items full view (US)	british-books.md
+OK	https://bfl.ai/announcements/flux-2	FLUX.2: Frontier Visual Intelligence | Black Forest Labs (-> https://bfl.ai/blog/flux-2)	bouquet-composition.md
+OK	https://bfl.ai/announcements/flux-3-image-klein	FLUX 3 Image Klein: open weights, 5.6B parameters | Black Forest Labs (-> https://bfl.ai/blog/flux-3-image-klein)	bouquet-composition.md
+OK	https://bfl.ai/blog/flux2-klein-towards-interactive-visual-intelligence	FLUX.2 [klein]: Towards Interactive Visual Intelligence | Black Forest Labs	app-architecture.md,image-data-sources.md
+OK	https://bfl.ai/legal/non-commercial-license-terms	FLUX [dev] Non-Commercial License v2.0 | Black Forest Labs	image-data-sources.md
+OK	https://bibliotecadigital.jcyl.es/es/consulta/registro.do?id=7075	Biblioteca Digital de Castilla y León >                                      El correo del amor : nuevos modelos para escribir cartas...	origins-and-continental.md
+OK	https://blog.biodiversitylibrary.org/2012/03/flickr-bhls-unexpected-success-story/	Flickr: BHL’s Unexpected Success Story – Biodiversity Heritage Library	image-data-sources.md
+OK	https://blog.biodiversitylibrary.org/2019/03/language-of-flowers.html	Language of Flowers: 19th Century Literary Genre Offered Opportunities for Women Writers of Natural History – Biodiversity Heritage Library (-> https://blog.biodiversitylibrary.org/2019/03/language-of-flowers)	ephemera-periodicals-and-bibliographies.md
+OK	https://blog.biodiversitylibrary.org/2020/11/frances-sargent-osgood-language-of-flowers	Frances Sargent Osgood and the Language of Flowers: A 19th Century Literary Genre of Floriography and Floral Poetry – Biodiversity Heritage Library	american-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://blog.biodiversitylibrary.org/tag/language-of-flowers	Language of flowers – Biodiversity Heritage Library	ephemera-periodicals-and-bibliographies.md
+OK	https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/	Gemma 4: Our most capable open models to date	app-architecture.md
+OK	https://blog.lib.uiowa.edu/speccoll/2025/02/19/language-of-flowers-speaks-volumes/	Language of flowers speaks volumes – News & Announcements	ephemera-periodicals-and-bibliographies.md
+OK	https://blogs.bodleian.ox.ac.uk/jjcoll/2017/02/14/the-language-of-flowers-in-valentine-cards/	The language of flowers in valentine cards – John Johnson Collection: now and then	ephemera-periodicals-and-bibliographies.md
+OK	https://books.google.com/books?id=0GG8PVrUT4MC	Flora's Dictionary - Elizabeth Washington Wirt - Google Books	american-books.md
+OK	https://books.google.com/books?id=2bCdaZ7KvDsC	The Language of Flowers: The Floral Offering: a Token of Affection and ... - Henrietta Dumont - Google Books	american-books.md
+OK	https://books.google.com/books?id=8KJWAAAAcAAJ	Flora's Dictionary. [A treatise on the language of flowers. With a series of ... - Google Books	american-books.md
+OK	https://books.google.com/books?id=dlBhAAAAIAAJ	Flora's Dictionary - Elizabeth Washington Wirt - Google Books	american-books.md
+OK	https://books.google.com/books?id=dtxEAQAAMAAJ	Flora's Dictionary - Elizabeth Washington Wirt - Google Books	american-books.md
+OK	https://catalog.hathitrust.org/Record/001693629	The language of flowers. The floral offering: a token of affection and esteem; comprising the language and poe | 1852 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/001999752	Plant lore, legends, and lyries. Embracing the myths, traditions, superstitions, and folk-lore of the plant ki | 1884 | 3/3 items full view (US)	ephemera-periodicals-and-bibliographies.md
+OK	https://catalog.hathitrust.org/Record/001999763	Flora's lexicon: an interpretation of the language and sentiment of flowers: with an outline of botany, and a  | 1861 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/001999777	Flora's dictionary | 1837 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/006292563	Flora's dictionary | 1832 | 2/2 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/007029697	The language, sentiment, and poetry of flowers | 1912 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/007357332	Flora's lexicon; an interpretation of the language and sentiment of flowers; with an outline of botany, and a  | 1855 | 2/2 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/007460588	The floral kingdom, its history, sentiment and poetry. A dictionary of more than three hundred plants, with th | 1877 | 3/3 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/007680241	Flora's interpreter, and fortuna flora | 1856 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/008164004	The Lady's book of flowers and poetry : to which are added a botanical introduction, a complete floral diction | 1852 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/008399868	The poetry of flowers and flowers of poetry: to which are added, a simple treatise on botany, with familiar ex | 1841 | 3/3 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/008594798	The language of flowers. The floral offering: a token of affection as esteem; comprising the language and poet | 1863 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/008594801	Flora's lexicon: an interpretation of the language and sentiment of flowers: with an outline of botany, and a  | 1839 | 2/2 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/008594802	Flora's lexicon : an interpretation of the language and sentiment of flowers : with an outline of botany, and  | 1840 | 2/2 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/008594803	Flora's lexicon : an interpretation of the language and sentiment of flowers : with an outline of botany, and  | 1842 | 2/2 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/008594804	Flora's lexicon : an interpretation of the language and sentiment of flowers : with an outline of botany, and  | 1850 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/008594812	Flora's interpreter, or The American book of flowers and sentiments | 1832 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/008594815	Flora's interpreter, and Fortuna flora | 1849 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/008594818	The language of flowers | 1874 | 3/3 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/008594845	The sentiments of flowers in rhyme; or, The poetry of flowers learned by mnemotechnic rules | 1848 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/008594847	The poetry of flowers and flowers of poetry; to which are added, a simple treatise on botany, with familiar ex | 1846 | 2/2 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/008594848	The poetry of flowers and flowers of poetry; to which are added, a simple treatise on botany, with familiar ex | 1859 | 2/2 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/008594870	Floral emblems | 1825 | 4/4 items full view (US)	british-books.md
+OK	https://catalog.hathitrust.org/Record/008612564	The lady's book of flowers and poetry : to which are added a botanical introduction, a complete floral diction | 1860 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/008653972	The lady's book of flowers and poetry; to which are added, a botanical introduction, a complete floral diction | 1842 | 2/2 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/008924781	The lady's book of flowers and poetry: to which are added a botanical introduction, a complete floral dictiona | 1846 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/008967465	The flower vase; containing the language of flowers, and their poetic sentiments | 1850 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/008969799	The garland of flora | 1829 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/008976050	Flora's interpreter, and Fortuna flora | 1848 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/008976051	Flora's interpreter : and Fortuna flora | 1853 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/008976052	Flora's lexicon: an interpretation of the language and sentiment of flowers: with an outline of botany, and a  | 1854 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/009010277	The Rural wreath, or, Life among the flowers | 1853 | 3/3 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/009083415	Messages of flowers; or, their floral code and dictionary, embracing mythological stories and some floral fact | 1917 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/009175632	The language and poetry of flowers : with a vocabulary | 1800 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/009581945	The bouquet : a poetic treasury of flowers, their classics and vocabulary | 1897 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/009717382	Flora's interpreter : or, The American book of flowers and sentiments | 1833 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/009730915	Flora's interpreter, or, The American book of flowers and sentiments | 1838 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/009737181	Flora's interpreter : or, The American book of flowers and sentiments | 1836 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/010668421	Cyclopedia of practical floriculture | 1884 | 3/3 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/010668715	The Language of flowers : poetically expressed : being a complete Flora's album | 1847 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/011531286	The language of flowers. The floral offering: a token of affection and esteem; comprising the language and poe | 1851 | 3/3 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/011552785	The poetry of flowers and flowers of poetry; to which are added, a simple treatise on botany, with familiar ex | 1848 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/011602866	Flora's interpreter and Fortuna Flora | 1852 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/011614654	The rural wreath; or, Life among the flowers | 1855 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/011619668	Flora's interpreter : or, The American book of flowers and sentiments | 1840 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/011619690	Flora's interpreter, and fortuna flora | 1856 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/011619965	Flora's interpreter, or The American book of flowers and sentiments | 1848 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/011624981	The poetry of flowers and flowers of poetry, to which are added, a simple treatise on botany with familiar exa | 1863 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/011629003	Flora's interpreter : or, The American book of flowers and sentiments | 1847 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/011693124	Flora's lexicon : an interpretation of the language and sentiment of flowers : with an outline of botany : and | 1852 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/011693125	Flowers, their language, poetry, and sentiment, with choicest extracts from poets, a dictionary of the sentime | 1871 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/100111719	Floral forget me not. A gift for all seasons | 1800 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/100218018	Flowers, their language, poetry, and sentiment | 1870 | 2/2 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/100219026	The poetry of flowers and flowers of poetry: to which are added, a simple treatise on botany, with familiar ex | 1854 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/100593707	Flora's dictionary | 1833 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/100594022	Fables of Flora | 1844 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/100626166	The floral apostles : or, what the flowers say to thinking man, derived largely from the utterances of some of | 1900 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/100766165	The language of flowers | 1865 | 2/2 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/100766171	The language and poetry of flowers, and poetic handbook of wedding anniversary pieces, album verses, and valen | 1878 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/100767166	The poetry of flowers and flowers of poetry; to which are added, a simple treatise on botany, with familiar ex | 1851 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/100768093	The Rural wreath : or, Life among the flowers | 1860 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/100768186	The lady's book of flowers and poetry; to which are added a botanical introduction, a complete floral dictiona | 1868 | 2/2 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/100768187	Flora's lexicon : an interpretation of the language and sentiment of flowers : with an outline of botany, and  | 1857 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/100862471	Flora's interpreter : or, The American book of flowers and sentiments | 1833 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/100892224	The flower vase; containing the language of flowers and their poetic sentiments | 1853 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/101794464	The rural wreath; or, Life among the flowers | 1857 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/101806129	The flower vase; containing the language of flowers and their poetic sentiments | 1844 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/101835053	The language of flowers | 1800 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/102194298	The lady's book of flowers and poetry : to which are added, a botanical introduction, a complete floral dictio | 1858 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/102292375	Flora's interpreter, and Fortuna flora | 1850 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/102420187	Story of the wild flowers for young people with flower alphabet | 1914 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/102683182	The poetry of flowers and flowers of poetry : to which are added, a simple treatise on botany, with familiar e | 1858 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/102689442	The Floral wreath : an offering of friendship | 1851 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/102723801	The bouquet; containing the language of flowers and their poetic sentiments | 1844 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/102727753	Flora's interpreter, or The American book of flowers and sentiments | 1839 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/102824511	Language and poetry of flowers | 1884 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/102824522	The poetry of flowers and flowers of poetry; to which are added, a simple treatise on botany, with familiar ex | 1849 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/102824533	The flower people : a token of friendship | 1846 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/102824542	Burnett's floral hand-book and ladies calendar : containing a complete and reliable dictionary of The Language | 1870 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/102824544	Flora's dial : containing a flower dedicated to each day in the year and an appropriate poetic sentiment for e | 1846 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/102824545	The floral fortune-teller; a game for the season of flowers | 1855 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/102824551	The Language and poetry of flowers : with beautiful illustrations in oil colors | 1876 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/102824555	Flora's pocket dictionary : a lexicon of the language and sentiment of flowers | 1870 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/102824556	The Language of flowers birthday book | 1800 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/102824565	The Language of flora | 1854 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/102825166	The Floral forget me not; A gift for all seasons | 1854 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/102876759	The language and sentiment of flowers : with floral records and selected poetry and original illustrations pri | 1867 | 1/1 items full view (US)	british-books.md
+OK	https://catalog.hathitrust.org/Record/103483010	Fables of flora | 1844 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/103493261	The language of flowers. The floral offering: a token of affection and esteem; comprising the language and poe | 1853 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/103527531	The floral offering : a token of affection and esteem : comprising the language and poetry of flowers : with c | 1855 | 1/1 items full view (US)	american-books.md
+OK	https://catalog.hathitrust.org/Record/103577671	The bouquet: containing the poetry and language of flowers | 1845 | 1/1 items full view (US)	american-books.md
+OK	https://cdk.lib.cas.cz/search/handle/uuid:98b67853-ff43-463e-8f99-079925ebb58a	Česká digitální knihovna (-> https://ceskadigitalniknihovna.cz/uuid/uuid:98b67853-ff43-463e-8f99-079925ebb58a)	origins-and-continental.md
+OK	https://collections.banq.qc.ca/document/s/t/p2Yua3WdHKVYVNrNgDoapw	Problème technique | BAnQ | Bibliothèque et Archives nationales du Québec (-> https://indispo.banq.qc.ca/securitypage.html?_event_transid=e5c0b342c6ee953dc8a82c3333e84b19acb68f986fce1266ea1770d6eeab4d6e)	origins-and-continental.md
+OK	https://collections.rhs.org.uk/terms-of-use	Terms of use | Terms-of-use | RHS Digital Collections	image-data-sources.md
+OK	https://collections.vam.ac.uk/item/O1025288/valentine-cheret-jules	Greeting Card | Cheret, Jules | V&A Explore The Collections	ephemera-periodicals-and-bibliographies.md
+OK	https://collections.vam.ac.uk/item/O114163/	Greeting Card | Unknown | V&A Explore The Collections	ephemera-periodicals-and-bibliographies.md
+OK	https://collections.vam.ac.uk/item/O114170/	Greeting Card | Unknown | V&A Explore The Collections	ephemera-periodicals-and-bibliographies.md
+OK	https://collections.vam.ac.uk/item/O115305/	Brooch | George Coker | V&A Explore The Collections	ephemera-periodicals-and-bibliographies.md
+OK	https://collections.vam.ac.uk/item/O154556/	Original illustration for The Language of Flowers | Greenaway, Kate | V&A Explore The Collections	ephemera-periodicals-and-bibliographies.md
+OK	https://collections.vam.ac.uk/item/O320154/	Fan Brisé | Unknown | V&A Explore The Collections	ephemera-periodicals-and-bibliographies.md
+OK	https://collections.vam.ac.uk/item/O589216/	Rimmel's Almanack of the Language of Flowers | Eugène Rimmel | V&A Explore The Collections	ephemera-periodicals-and-bibliographies.md
+OK	https://collections.vam.ac.uk/item/O828063/	Mellin's Food Ltd. 'Language of Flowers' | Unknown | V&A Explore The Collections	ephemera-periodicals-and-bibliographies.md
+OK	https://collections.vam.ac.uk/search/?q=%22language%20of%20flowers%22	Search Results | V&A Explore the Collections	ephemera-periodicals-and-bibliographies.md
+OK	https://cornellbotanicgardens.org/verdant-views-written-in-petals	Verdant Views: Written in Petals | Cornell Botanic Gardens	ephemera-periodicals-and-bibliographies.md
+OK	https://data-blog.gbif.org/post/gbif-occurrence-license-processing/	GBIF occurrence license processing - GBIF Data Blog	image-data-sources.md
+OK	https://dev-discuss.pytorch.org/t/pytorch-macos-x86-builds-deprecation-starting-january-2024/1690	PyTorch macOS x86 builds deprecation starting January 2024 - Release Announcements - PyTorch Developer Mailing List	app-architecture.md
+OK	https://digi.ub.uni-heidelberg.de/diglit/karr1867bd1	Making sure you're not a bot!	origins-and-continental.md
+OK	https://digital.iai.spk-berlin.de/viewer/ppnresolver?id=836464907	Lenguaje de las flores, de las frutas, de tarjetas, del pañuelo, del abanico, del guante, de las cintas, del bastón y del cigarro - Ibero-Amerikanisch (-> https://digital.iai.spk-berlin.de/viewer/image/836464907/)	origins-and-continental.md
+OK	https://digitalcollections.nypl.org/collections/publishers-proofs-of-the-publications-of-l-prang-co-and-scrapbooks-of-colored		ephemera-periodicals-and-bibliographies.md
+OK	https://digitalcollections.nypl.org/items/510d47db-bc62-a3d9-e040-e00a18064a99		ephemera-periodicals-and-bibliographies.md
+OK	https://digitalcollections.nypl.org/items/510d47db-bc92-a3d9-e040-e00a18064a99		ephemera-periodicals-and-bibliographies.md
+OK	https://digitalcollections.nypl.org/items/510d47db-c0a2-a3d9-e040-e00a18064a99		ephemera-periodicals-and-bibliographies.md
+OK	https://digitalcollections.nypl.org/items/510d47e3-43d1-a3d9-e040-e00a18064a99		ephemera-periodicals-and-bibliographies.md
+OK	https://digitalcommons.conncoll.edu/sheetmusic/346	"Language of Flowers" by Joseph Lanner	ephemera-periodicals-and-bibliographies.md
+OK	https://digitalcommonwealth.org/collections/commonwealth:k643b116n	Louis Prang & Company Chromolithographs - Digital Commonwealth (-> https://www.digitalcommonwealth.org/collections/commonwealth:k643b116n)	ephemera-periodicals-and-bibliographies.md
+OK	https://docs.bfl.ai/flux_2/flux2_klein_training_example	FLUX.2 [klein] Style Training - Black Forest Labs	image-data-sources.md
+OK	https://docs.comfy.org/development/comfyui-server/comms_routes	ComfyUI Server Routes (HTTP and WebSocket API) - ComfyUI	app-architecture.md
+OK	https://docs.comfy.org/installation/desktop/macos	Install Comfy Desktop - ComfyUI (-> https://docs.comfy.org/installation/desktop/install#install-comfy-desktop-for-your-os)	app-architecture.md
+OK	https://docs.ollama.com/capabilities/structured-outputs	Structured Outputs - Ollama	app-architecture.md,bouquet-composition.md
+OK	https://docs.ollama.com/macos	macOS - Ollama	app-architecture.md
+OK	https://docs.wellcomecollection.org/collections-information/lQ0fMyP8xr8hWWJiQkfl/enquiries/images-and-copyright/copyright-images	Copyright - images | Enquiries | Collections Information	image-data-sources.md
+OK	https://dp.la/search?q=%22language%20of%20flowers%22		ephemera-periodicals-and-bibliographies.md
+OK	https://drawthings.ai/downloads/	Downloads	bouquet-composition.md
+OK	https://dspace.spbu.ru/handle/11701/44417	DSpace	origins-and-continental.md
+OK	https://emblems.hum.uu.nl/	Emblem Project Utrecht - Home Page	ephemera-periodicals-and-bibliographies.md
+OK	https://en.wikipedia.org/wiki/Floral_design	Floral design - Wikipedia	bouquet-composition.md
+OK	https://en.wikipedia.org/wiki/Language_of_flowers	Language of flowers - Wikipedia	bouquet-composition.md,ephemera-periodicals-and-bibliographies.md
+OK	https://en.wikipedia.org/wiki/Nosegay	Nosegay - Wikipedia	bouquet-composition.md
+OK	https://en.wikisource.org/wiki/Collier%27s_Cyclopedia_of_Commercial_and_Social_Information	Collier's Cyclopedia of Commercial and Social Information - Wikisource, the free online library	ephemera-periodicals-and-bibliographies.md
+OK	https://en.wikisource.org/wiki/The_Encyclopedia_Americana_(1920)/Flowers,_Symbolism_of	The Encyclopedia Americana (1920)/Flowers, Symbolism of - Wikisource, the free online library	ephemera-periodicals-and-bibliographies.md
+OK	https://en.wikisource.org/wiki/Windsor_Magazine/Volume_29/The_Language_of_Flowers	Windsor Magazine/Volume 29/The Language of Flowers - Wikisource, the free online library	ephemera-periodicals-and-bibliographies.md
+OK	https://exhibitions.library.vanderbilt.edu/grandville/section/les-fleurs	Les Fleurs | Fables & Fantasies: The Illustrations of J.J. Grandville	ephemera-periodicals-and-bibliographies.md
+OK	https://exhibits.library.cornell.edu/written-in-petals	Written in Petals - Online exhibitions across Cornell University Library	ephemera-periodicals-and-bibliographies.md
+OK	https://exhibits.library.cornell.edu/written-in-petals/	Written in Petals - Online exhibitions across Cornell University Library	british-books.md
+OK	https://exhibits.library.cornell.edu/written-in-petals/about/bibliography	Bibliography | Written in Petals - Online exhibitions across Cornell University Library	ephemera-periodicals-and-bibliographies.md
+OK	https://exhibits.library.cornell.edu/written-in-petals/feature/flora-s-dictionary-e-w-wirt	Flora’s Dictionary - E.W. Wirt | Written in Petals - Online exhibitions across Cornell University Library	american-books.md
+OK	https://gardens.si.edu/wp-content/uploads/2020/05/SIGardens_HistBloom_Language_of_Flowers.pdf		ephemera-periodicals-and-bibliographies.md
+OK	https://gist.github.com/xeoncross/a84b2ebcf48f13d4f9cb2f87fba0407b	Draw Things - Image generation on MacOS · GitHub	app-architecture.md
+OK	https://github.com/Imageomics/bioclip-2	GitHub - Imageomics/bioclip-2: Repository for the BioCLIP 2 model project. [NeurIPS'25 Spotlight] BioCLIP 2 is a biological foundation model trained o	bouquet-composition.md
+OK	https://github.com/QwenLM/Qwen-Image	GitHub - QwenLM/Qwen-Image: Qwen-Image is a powerful image generation foundation model capable of complex text rendering and precise image editing. · 	image-data-sources.md
+OK	https://github.com/antonioo-c/Regional-Prompting-FLUX	GitHub - instantX-research/Regional-Prompting-FLUX: Training-free Regional Prompting for Diffusion Transformers 🔥 · GitHub (-> https://github.com/instantX-research/Regional-Prompting-FLUX)	bouquet-composition.md
+OK	https://github.com/asg017/sqlite-vec	GitHub - asg017/sqlite-vec: A vector search SQLite extension that runs anywhere! · GitHub	app-architecture.md
+OK	https://github.com/filipstrand/mflux	GitHub - mflux-community/mflux: Apple MLX native implementations of state-of-the-art generative image & video models · GitHub (-> https://github.com/mflux-community/mflux)	app-architecture.md,bouquet-composition.md,image-data-sources.md
+OK	https://github.com/frank-xwang/InstanceDiffusion	GitHub - frank-xwang/InstanceDiffusion: [CVPR 2024] Code release for "InstanceDiffusion: Instance-level Control for Image Generation" · GitHub	bouquet-composition.md
+OK	https://github.com/grainnewrigley/victorian-flower-language-ml	GitHub - grainnewrigley/victorian-flower-language-ml: A machine learning programme that takes an input and returns a bouquet of flowers based off of t	ephemera-periodicals-and-bibliographies.md
+OK	https://github.com/inaturalist/inaturalist-open-data	GitHub - inaturalist/inaturalist-open-data: Documentation for iNaturalist Open Data · GitHub	image-data-sources.md
+OK	https://github.com/limuloo/MIGC	GitHub - limuloo/MIGC: [CVPR 2024 Highlight] MIGC and [TPAMI 2024] MIGC++ (Official Implementation) · GitHub	bouquet-composition.md
+OK	https://github.com/visipedia/inat_comp/tree/master/2021	inat_comp/2021 at master · visipedia/inat_comp · GitHub	image-data-sources.md
+OK	https://guides.library.illinois.edu/BHL/flickr	BHL Images on Flickr - Introduction to the Biodiversity Heritage Library - LibGuides at University of Illinois at Urbana-Champaign	image-data-sources.md
+OK	https://help.inaturalist.org/en/support/solutions/articles/151000169936	What is the Data Quality Assessment (DQA) and how do observations qualify to become "Research Grade"? : iNaturalist Help	image-data-sources.md
+OK	https://help.inaturalist.org/en/support/solutions/articles/151000173511	How do licenses work on iNaturalist? Should I change my licenses? : iNaturalist Help	image-data-sources.md
+OK	https://huggingface.co/FireRedTeam/InstanceAssemble	FireRedTeam/InstanceAssemble · Hugging Face	bouquet-composition.md
+OK	https://huggingface.co/Qwen/Qwen-Image-Edit-2509	Qwen/Qwen-Image-Edit-2509 · Hugging Face	bouquet-composition.md
+OK	https://huggingface.co/Tongyi-MAI/Z-Image-Turbo	Tongyi-MAI/Z-Image-Turbo · Hugging Face	app-architecture.md
+OK	https://huggingface.co/ar9av/FLUX.2-klein-4B-mflux-4bit	ar9av/FLUX.2-klein-4B-mflux-4bit · Hugging Face	app-architecture.md
+OK	https://huggingface.co/black-forest-labs/FLUX.2-klein-base-4B	black-forest-labs/FLUX.2-klein-base-4B · Hugging Face	app-architecture.md,bouquet-composition.md
+OK	https://huggingface.co/blog/kelseye/training-strategies-of-z-image-turbo	Training strategies of Z-Image-Turbo	image-data-sources.md
+OK	https://huggingface.co/collections/mlx-community/qwen3-vl	Qwen3-VL - a mlx-community Collection	bouquet-composition.md
+OK	https://huggingface.co/imageomics/bioclip-2	imageomics/bioclip-2 · Hugging Face	bouquet-composition.md
+OK	https://huggingface.co/lmstudio-community/Qwen3-VL-8B-Instruct-MLX-8bit	lmstudio-community/Qwen3-VL-8B-Instruct-MLX-8bit · Hugging Face	bouquet-composition.md
+OK	https://huggingface.co/mlx-community/Qwen-Image-2512-8bit	mlx-community/Qwen-Image-2512-8bit · Hugging Face	app-architecture.md
+OK	https://imago.regione.emilia-romagna.it/opac/resource/IMA00035992	Imago - Catalogo collettivo digitale della Regione Emilia-Romagna | Langage des fleurs : Bluet Délicatesse	ephemera-periodicals-and-bibliographies.md
+OK	https://infinigen.org/	Home | Infinigen	bouquet-composition.md
+OK	https://levysheetmusic.mse.jhu.edu/	Home | Levy Music Collection	ephemera-periodicals-and-bibliographies.md
+OK	https://my.plantnet.org/doc/references/using-images	Using images - Pl@ntNet API for developers	image-data-sources.md
+OK	https://my.plantnet.org/pricing	Pricing and conditions - Pl@ntNet API for developers	image-data-sources.md
+OK	https://my.plantnet.org/terms_of_use	General Terms, Conditions and Access policy of Pl@ntNet API - Pl@ntNet API for developers	image-data-sources.md
+OK	https://ncfs-journal.org/node/1770	French Flower Books of the Early Nineteenth Century | ncfs (-> https://ncfs-journal.org/seaton-beverly-g/french-flower-books-early-nineteenth-century)	ephemera-periodicals-and-bibliographies.md
+OK	https://ollama.com/blog	Blog · Ollama	app-architecture.md
+OK	https://omeka.drew.edu/exhibits/show/floriography-language-flowers	Floriography: The Language of Flowers · Drew University Library Special Collections	ephemera-periodicals-and-bibliographies.md
+OK	https://onlinebooks.library.upenn.edu/webbin/book/browse?type=lcsubc&key=Flower%20language	Browse subject: Flower language | The Online Books Page	ephemera-periodicals-and-bibliographies.md
+OK	https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp66734	Flora's Dictionary, by E. W. Wirt | The Online Books Page	american-books.md
+OK	https://plants.usda.gov/assets/docs/ConditionsofImageandDataUse.pdf	USDA Plants Database (-> https://plants.sc.egov.usda.gov:443/assets/docs/ConditionsofImageandDataUse.pdf)	image-data-sources.md
+OK	https://publicdomainreview.org/collection/the-language-of-flowers-an-alphabet-of-floral-emblems-1857/	The Language of Flowers: An Alphabet of Floral Emblems (1857) — The Public Domain Review	ephemera-periodicals-and-bibliographies.md
+OK	https://publicdomainreview.org/collections/nypl-release-187k-public-domain-images-in-hi-res	NYPL Release 187k Public Domain Images in Hi-Res — The Public Domain Review (-> https://publicdomainreview.org/collection/nypl-release-187k-public-domain-images-in-hi-res)	image-data-sources.md
+OK	https://raw.githubusercontent.com/QwenLM/Qwen-Image-2.1/main/README.md		bouquet-composition.md
+OK	https://raw.githubusercontent.com/bghira/SimpleTuner/main/documentation/quickstart/FLUX.md		image-data-sources.md
+OK	https://rcin.org.pl/dlibra/publication/edition/235313	High Load - Verifying Browser	origins-and-continental.md
+OK	https://releases.drawthings.ai/	Releases @ Draw Things | Substack	image-data-sources.md
+OK	https://resolver.staatsbibliothek-berlin.de/SBB000352CA00000000	 (-> https://digital.staatsbibliothek-berlin.de/werkansicht/?PPN=PPN1858443172)	origins-and-continental.md
+OK	https://sammlungen.ulb.uni-muenster.de/hd/id/2542891	Historische Drucke (Verbundkatalog) / Die Blumensprache	origins-and-continental.md
+OK	https://simonwillison.net/2026/Feb/17/qwen35/	Qwen3.5: Towards Native Multimodal Agents	app-architecture.md
+OK	https://superhivemarket.com/products/geoflowers	geoFlowers [Procedural Flower Generator for Blender] - Superhive (formerly Blender Market)	bouquet-composition.md
+OK	https://techdocs.gbif.org/en/data-publishing/multimedia-publishing	Sharing images, sounds and videos on GBIF :: Technical Documentation	image-data-sources.md
+OK	https://thenewstack.io/ollama-taps-apples-mlx/		app-architecture.md
+OK	https://uk.pinterest.com/johnjohnsoncoll/		ephemera-periodicals-and-bibliographies.md
+OK	https://web.archive.org/web/20201109215813/https://huntingtonbotanical.org/Shakespeare/ophelia.htm	The Huntington Botanical Gardens - The Shakespeare Garden	ephemera-periodicals-and-bibliographies.md
+OK	https://wellcomecollection.org/works/gedka67b	Flowers and flower lore / by the Rev. Hilderic Friend ; with illustrations, index, and notes. | Wellcome Collection	ephemera-periodicals-and-bibliographies.md
+OK	https://wellcomecollection.org/works/h34g56aw	Partheneia sacra. Or The mysterious and delicious garden of the sacred Parthenes : symbolically set forth and enriched with pious deuises and emblemes	ephemera-periodicals-and-bibliographies.md
+OK	https://wellcomecollection.org/works/n4gkdyh9	Boudoir calendar and language of flowers 1886. | Wellcome Collection	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://wellcomecollection.org/works/y6ytd5tw	The plant-lore and garden-craft of Shakespeare / by Henry N. Ellacombe. | Wellcome Collection	ephemera-periodicals-and-bibliographies.md
+OK	https://wellcomecollection.org/works/yq3wv56p	The language of flowers & boudoir calendar 1887 / [Thomas Beecham]. | Wellcome Collection	british-books.md
+OK	https://wellcomecollection.org/works/zf595jad	The ladies handbook of the language of flowers & precious stones / [Mazawattee Ceylon Tea Co]. | Wellcome Collection	british-books.md
+OK	https://www.alibabagroup.com/document-1960233590314762240	Alibaba Open-Sources Qwen3.5, A Natively Multimodal Model Built For High-Efficiency Inference-Alibaba Group (-> https://www.alibabagroup.com/en-US/document-1960233590314762240)	app-architecture.md
+OK	https://www.collectorsweekly.com/articles/bouquets-of-meaning/	Bouquets of Meaning | Collectors Weekly	ephemera-periodicals-and-bibliographies.md
+OK	https://www.deutsche-digitale-bibliothek.de/item/62LDHJNULE2DJRPNX376YH6ZWDBPXZVJ	Making sure you're not a bot!	origins-and-continental.md
+OK	https://www.deutsche-digitale-bibliothek.de/item/GLOKUQV7MBGI7I4YS6YVPUMH72JVWWYO	Making sure you're not a bot!	origins-and-continental.md
+OK	https://www.deutsche-digitale-bibliothek.de/item/YLS77KAM2AJSO4M2Q5WR2ESWFMSNSXME	Making sure you're not a bot!	origins-and-continental.md
+OK	https://www.digitalcommonwealth.org/search/commonwealth-oai:cf95mz632	Burnett's floral hand book, Joseph Burnett & Co., Boston, Mass. - Digital Commonwealth	ephemera-periodicals-and-bibliographies.md
+OK	https://www.digitalcommonwealth.org/search/commonwealth-oai:fq97f568q	Le lierre plante parasite. Cette espèce particulière de lierre que Pline le naturaliste appele (hedera helix.) français pique assiette.) pousse et gri	ephemera-periodicals-and-bibliographies.md
+OK	https://www.digitalcommonwealth.org/search/commonwealth-oai:k643c6395	Floral album and ladies' companion with valuable advice for invalids, The C.G. Clark Co., New Haven, Connecticut, 1868 - Digital Commonwealth	ephemera-periodicals-and-bibliographies.md
+OK	https://www.digitalcommonwealth.org/search/commonwealth-oai:k643c736j	Burnett's Floral Hand Book, Joseph Burnett & Co., Boston, Mass., 1878 - Digital Commonwealth	ephemera-periodicals-and-bibliographies.md
+OK	https://www.digitalcommonwealth.org/search/commonwealth-oai:k643c7757	Burnett's Floral Hand Book, Joseph Burnett & Co., Boston, Mass., 1879 - Digital Commonwealth	ephemera-periodicals-and-bibliographies.md
+OK	https://www.digitalcommonwealth.org/search?q=language+flowers	language flowers - Digital Commonwealth Search Results	ephemera-periodicals-and-bibliographies.md
+OK	https://www.digitale-sammlungen.de/view/bsb10121172	'die blumen-sprache : entwickelt in kleinen erzählungen' - Viewer | MDZ (-> https://www.digitale-sammlungen.de/en/view/bsb10121172)	origins-and-continental.md
+OK	https://www.digitale-sammlungen.de/view/bsb10210776	'fundgruben des orients : = mines de l'orient. 1. 1809' - Viewer | MDZ (-> https://www.digitale-sammlungen.de/en/view/bsb10210776)	origins-and-continental.md
+OK	https://www.digitale-sammlungen.de/view/bsb10260357	'blumen-sprache : in christlicher uebersetzung' - Viewer | MDZ (-> https://www.digitale-sammlungen.de/en/view/bsb10260357)	origins-and-continental.md
+OK	https://www.digitale-sammlungen.de/view/bsb10304211	'symbolische pflanzen, blumen und früchte : größtentheils nach der natur gezeichnet und gemalt ; mit erklärendem text ; zu selam oder die sprache der  (-> https://www.digitale-sammlungen.de/en/view/bsb10304211)	origins-and-continental.md
+OK	https://www.digitale-sammlungen.de/view/bsb10304212	'symbolische pflanzen, blumen und früchte : größtentheils nach der natur gezeichnet und gemalt ; mit erklärendem text ; zu selam oder die sprache der  (-> https://www.digitale-sammlungen.de/en/view/bsb10304212)	origins-and-continental.md
+OK	https://www.digitale-sammlungen.de/view/bsb10304213	'symbolische pflanzen, blumen und früchte : größtentheils nach der natur gezeichnet und gemalt ; mit erklärendem text ; zu selam oder die sprache der  (-> https://www.digitale-sammlungen.de/en/view/bsb10304213)	origins-and-continental.md
+OK	https://www.digitale-sammlungen.de/view/bsb10304214	'symbolische pflanzen, blumen und früchte : größtentheils nach der natur gezeichnet und gemalt ; mit erklärendem text ; zu selam oder die sprache der  (-> https://www.digitale-sammlungen.de/en/view/bsb10304214)	origins-and-continental.md
+OK	https://www.digitale-sammlungen.de/view/bsb10304215	'symbolische pflanzen, blumen und früchte : größtentheils nach der natur gezeichnet und gemalt ; mit erklärendem text ; zu selam oder die sprache der  (-> https://www.digitale-sammlungen.de/en/view/bsb10304215)	origins-and-continental.md
+OK	https://www.digitale-sammlungen.de/view/bsb10467559	'letters of the right honourable lady m---y w----y m-----e : written during her travels in europe, asia and africa to persons of distinction, men of l (-> https://www.digitale-sammlungen.de/en/view/bsb10467559)	origins-and-continental.md
+OK	https://www.digitale-sammlungen.de/view/bsb10469152	'letters of the right honourable lady m-y w-y m-e' - Viewer | MDZ (-> https://www.digitale-sammlungen.de/en/view/bsb10469152)	origins-and-continental.md
+OK	https://www.digitale-sammlungen.de/view/bsb10522762	'flora : flora (unterhaltungsspiel mit 2 bl. erklärung.) die blumensprache (4 bl.)' - Viewer | MDZ (-> https://www.digitale-sammlungen.de/en/view/bsb10522762)	origins-and-continental.md
+OK	https://www.digitale-sammlungen.de/view/bsb10575759	'allgemeine blumensprache nach der neuesten deutung' - Viewer | MDZ (-> https://www.digitale-sammlungen.de/en/view/bsb10575759)	origins-and-continental.md
+OK	https://www.digitale-sammlungen.de/view/bsb10575760	'neueste blumensprache oder blumendeutungen der liebe und freundschaft und anderen lebensverhältnissen' - Viewer | MDZ (-> https://www.digitale-sammlungen.de/en/view/bsb10575760)	origins-and-continental.md
+OK	https://www.digitale-sammlungen.de/view/bsb10575761	'deutsche blumensprache für alle monate der sommersaison' - Viewer | MDZ (-> https://www.digitale-sammlungen.de/en/view/bsb10575761)	origins-and-continental.md
+OK	https://www.digitale-sammlungen.de/view/bsb10575820	'taschenbuch der blumensprache oder deutscher selam : mit einer anthologie aus den besten dichtern zur charakterisierung der pflanzen deutschlands' -  (-> https://www.digitale-sammlungen.de/en/view/bsb10575820)	origins-and-continental.md
+OK	https://www.digitale-sammlungen.de/view/bsb10576031	'le secretaire turc : contenant l'art d'exprimer ses pensées sans se voir, sans se parler et sans s'écrire ...' - Viewer | MDZ (-> https://www.digitale-sammlungen.de/en/view/bsb10576031)	origins-and-continental.md
+OK	https://www.digitale-sammlungen.de/view/bsb10576188	'die blumensprache in christlicher deutung' - Viewer | MDZ (-> https://www.digitale-sammlungen.de/en/view/bsb10576188)	origins-and-continental.md
+OK	https://www.digitale-sammlungen.de/view/bsb10577019	'selam oder die sprache der blumen' - Viewer | MDZ (-> https://www.digitale-sammlungen.de/en/view/bsb10577019)	origins-and-continental.md
+OK	https://www.digitale-sammlungen.de/view/bsb10577237	'vollständige (blumensprache) der liede und freundschaft gewidmet, oder neuester selam des occidents' - Viewer | MDZ (-> https://www.digitale-sammlungen.de/en/view/bsb10577237)	origins-and-continental.md
+OK	https://www.digitale-sammlungen.de/view/bsb10584274	'brief- und geschäftschule für alle stände : enthaltend: regeln und muster zur abfassung von briefen, vorstellungen, bittschriften und beschwerden, vo (-> https://www.digitale-sammlungen.de/en/view/bsb10584274)	origins-and-continental.md
+OK	https://www.digitale-sammlungen.de/view/bsb10759337	'die blumensprache oder der blumen höhere deutung, nebst religiösen naturbetrachtungen : ein bildungsbuch für das blühende alter' - Viewer | MDZ (-> https://www.digitale-sammlungen.de/en/view/bsb10759337)	origins-and-continental.md
+OK	https://www.digitale-sammlungen.de/view/bsb11009750	'der blumensprache neueste deutung in poetischer und prosaischer form : mit 22 blumensträussen, einer farben- und zeichensprache und aphorismen über d (-> https://www.digitale-sammlungen.de/en/view/bsb11009750)	origins-and-continental.md
+OK	https://www.digitale-sammlungen.de/view/bsb11045209	'selam : ein almanach für die freunde des mannigfaltigen. 5. 1816' - Viewer | MDZ (-> https://www.digitale-sammlungen.de/en/view/bsb11045209)	origins-and-continental.md
+OK	https://www.digitale-sammlungen.de/view/bsb11185921	'die blumensprache in christlicher deutung' - Viewer | MDZ (-> https://www.digitale-sammlungen.de/en/view/bsb11185921)	origins-and-continental.md
+OK	https://www.digitale-sammlungen.de/view/bsb11252284	'letters of the right honourable lady m-y w-y m-e : written during her travels in europe, asia and africa, ... ; complete in one volume' - Viewer | MD (-> https://www.digitale-sammlungen.de/en/view/bsb11252284)	origins-and-continental.md
+OK	https://www.digitale-sammlungen.de/view/bsb11259314	'die blumensprache, oder der blumen höhere deutung : nebst religiösen naturbetrachtungen ; ein bildungsbuch für das blühende alter von einer gesellsch (-> https://www.digitale-sammlungen.de/en/view/bsb11259314)	origins-and-continental.md
+OK	https://www.digitale-sammlungen.de/view/bsb11262463	'selam oder die sprache der blumen' - Viewer | MDZ (-> https://www.digitale-sammlungen.de/en/view/bsb11262463)	origins-and-continental.md
+OK	https://www.digitale-sammlungen.de/view/bsb11324125	'die sprache der blumen, theils nach dem orientalischen der selam, vorzüglich aber nach vaterländischen muster-dichtungen bearbeitet : eine gabe der l (-> https://www.digitale-sammlungen.de/en/view/bsb11324125)	origins-and-continental.md
+OK	https://www.digitale-sammlungen.de/view/bsb11355485	'der deutsche hausfreund : ein volksbuch für jung und alt ; enthaltend: neubearbeitete musterbeispiele in briefen, eingaben, bittgesuchen, klageschrif (-> https://www.digitale-sammlungen.de/en/view/bsb11355485)	origins-and-continental.md
+OK	https://www.digitale-sammlungen.de/view/bsb11373630	'vollständigste blumensprache oder die deutung der blumen' - Viewer | MDZ (-> https://www.digitale-sammlungen.de/en/view/bsb11373630)	origins-and-continental.md
+OK	https://www.digitale-sammlungen.de/view/bsb11409763	'lettres de milady worthlay montague : écrites pendant ses voyages en diverses parties du monde ; traduites de l'anglois. 1' - Viewer | MDZ (-> https://www.digitale-sammlungen.de/en/view/bsb11409763)	origins-and-continental.md
+OK	https://www.digitale-sammlungen.de/view/bsb11641329	'flora, eller blomster-og bladesprog' - Viewer | MDZ (-> https://www.digitale-sammlungen.de/en/view/bsb11641329)	origins-and-continental.md
+OK	https://www.digitale-sammlungen.de/view/bsb11819207	'á la virgen maría : colección de poesías inspiradas en el lenguaje de las flores. con un prólogo del emmo. señor cardenal arzobispo de valencia antol (-> https://www.digitale-sammlungen.de/en/view/bsb11819207)	origins-and-continental.md
+OK	https://www.emblems.arts.gla.ac.uk/	University of Glasgow: Emblems Website	ephemera-periodicals-and-bibliographies.md
+OK	https://www.english-heritage.org.uk/visit/inspire-me/blog/articles/the-language-of-flowers/	The Language of Flowers  | English Heritage (-> https://www.english-heritage.org.uk/visit/whats-on/valentines-day-ideas/the-language-of-flowers/)	ephemera-periodicals-and-bibliographies.md
+OK	https://www.flickr.com/people/biodivlibrary	About Biodiversity Heritage Library | Flickr	image-data-sources.md
+OK	https://www.flickr.com/photos/biodivlibrary/albums	Biodiversity Heritage Library’s albums | Flickr	ephemera-periodicals-and-bibliographies.md
+OK	https://www.gutenberg.org/ebooks/10118	The Folk-lore of Plants by T. F. Thiselton-Dyer | Project Gutenberg	ephemera-periodicals-and-bibliographies.md
+OK	https://www.gutenberg.org/ebooks/17520	Letters of the Right Honourable Lady M—y W—y M—e by Lady Mary Wortley Montagu | Project Gutenberg	ephemera-periodicals-and-bibliographies.md,origins-and-continental.md
+OK	https://www.gutenberg.org/ebooks/24485	A floral fantasy in an old English garden by Walter Crane | Project Gutenberg	ephemera-periodicals-and-bibliographies.md
+OK	https://www.gutenberg.org/ebooks/28407	The plant-lore & garden-craft of Shakespeare by Henry Nicholson Ellacombe | Project Gutenberg	ephemera-periodicals-and-bibliographies.md
+OK	https://www.gutenberg.org/ebooks/29262	Graham's Magazine Vol XXXII.  No. 5.  May 1848 by Various | Project Gutenberg	ephemera-periodicals-and-bibliographies.md
+OK	https://www.gutenberg.org/ebooks/29921	Storyology: Essays in Folk-Lore, Sea-Lore, and Plant-Lore by Benjamin Taylor | Project Gutenberg	ephemera-periodicals-and-bibliographies.md
+OK	https://www.gutenberg.org/ebooks/31591	Language of Flowers by Kate Greenaway | Project Gutenberg	bouquet-composition.md,british-books.md
+OK	https://www.gutenberg.org/ebooks/33654	The Old English Herbals by Eleanour Sinclair Rohde | Project Gutenberg	ephemera-periodicals-and-bibliographies.md
+OK	https://www.gutenberg.org/ebooks/33983	Godey's Lady's Book, Vol. 42, May, 1851 by Various | Project Gutenberg	ephemera-periodicals-and-bibliographies.md
+OK	https://www.gutenberg.org/ebooks/38399	Harper's New Monthly Magazine Vol. IV, No. 19, Dec 1851 by Various | Project Gutenberg	ephemera-periodicals-and-bibliographies.md
+OK	https://www.gutenberg.org/ebooks/40612	Harper's New Monthly Magazine, No. VII, December 1850, Vol. II by Various | Project Gutenberg	ephemera-periodicals-and-bibliographies.md
+OK	https://www.gutenberg.org/ebooks/42267	Harper's New Monthly Magazine, No. XXIV, May 1852, Vol. IV by Various | Project Gutenberg	ephemera-periodicals-and-bibliographies.md
+OK	https://www.gutenberg.org/ebooks/44638	Plant lore, legends, and lyrics :  embracing the myths, traditions,… | Project Gutenberg	british-books.md,ephemera-periodicals-and-bibliographies.md
+OK	https://www.gutenberg.org/ebooks/49513	The Complete Herbal by Nicholas Culpeper | Project Gutenberg	ephemera-periodicals-and-bibliographies.md
+OK	https://www.gutenberg.org/ebooks/53949	Graham's Magazine, Vol. XXXIV, No. 2, February 1849 by Various | Project Gutenberg	ephemera-periodicals-and-bibliographies.md
+OK	https://www.gutenberg.org/ebooks/54972	Les fleurs animées - Tome 1 by J. J. Grandville | Project Gutenberg	origins-and-continental.md
+OK	https://www.gutenberg.org/ebooks/55383	Graham's Magazine, Vol. XXXV, No. 4, October 1849 by Various | Project Gutenberg	ephemera-periodicals-and-bibliographies.md
+OK	https://www.gutenberg.org/ebooks/60045	The golden wheel dream-book and fortune-teller :  being the most complete work… | Project Gutenberg	american-books.md
+OK	https://www.gutenberg.org/ebooks/64102	Flowers from Shakespeare's Garden: A Posy from the Plays by William Shakespeare | Project Gutenberg	ephemera-periodicals-and-bibliographies.md
+OK	https://www.gutenberg.org/ebooks/66839	Les fleurs animées - Tome 2 by J. J. Grandville | Project Gutenberg	origins-and-continental.md
+OK	https://www.gutenberg.org/ebooks/70433	The floral symbolism of the great masters by Elizabeth Haig | Project Gutenberg	ephemera-periodicals-and-bibliographies.md
+OK	https://www.gutenberg.org/ebooks/71779	The language of flowers :  The floral offering ; a token of affection and… | Project Gutenberg	american-books.md
+OK	https://www.gutenberg.org/ebooks/78952	Flower legends for children by Hilda Murray | Project Gutenberg	ephemera-periodicals-and-bibliographies.md
+OK	https://www.homesandgardens.com/living/how-to-arrange-flowers	How to arrange flowers like a professional – in 7 easy steps | Homes and Gardens	bouquet-composition.md
+OK	https://www.imageclef.org/PlantCLEF2025	PlantCLEF 2025 | ImageCLEF / LifeCLEF -  Multimedia Retrieval in CLEF	image-data-sources.md
+OK	https://www.internetculturale.it/jmms/iccuviewer/iccu.jsp?id=oai%3A193.206.197.121%3A18%3AVE0049%3ARMLE005205	Multimedia viewer	origins-and-continental.md
+OK	https://www.mediawiki.org/wiki/Extension:CommonsMetadata/en	Extension:CommonsMetadata - MediaWiki	image-data-sources.md
+OK	https://www.opendata.uni-halle.de/handle/1981185920/123137	Making sure you're not a bot!	origins-and-continental.md
+OK	https://www.rct.uk/collection/exhibitions/painting-paradise/the-queens-gallery-buckingham-palace/the-language-of-flowers	Royal Collection Trust (-> https://www.rct.uk/collection)	ephemera-periodicals-and-bibliographies.md
+OK	https://www.rhs.org.uk/education-learning/libraries-at-rhs/articles/the-language-of-flowers	The language of flowers: a lover’s code	ephemera-periodicals-and-bibliographies.md
+OK	https://www.robots.ox.ac.uk/~vgg/data/flowers/102/	Visual Geometry Group - University of Oxford	image-data-sources.md
+OK	https://www.robots.ox.ac.uk/~vgg/data/flowers/102/categories.html	Visual Geometry Group - University of Oxford	image-data-sources.md
+OK	https://www.smithsonianmag.com/blogs/national-museum-american-history/2022/05/27/memorial-day-flowers/	Before Memorial Day, Learn the Language of Flowers | Smithsonian Voices | National Museum of American History Smithsonian Magazine	ephemera-periodicals-and-bibliographies.md
+OK	https://www.upress.virginia.edu/title/2776/	The Language of Flowers - UVA Press	ephemera-periodicals-and-bibliographies.md
+OK	https://www.vam.ac.uk/blog/caring-for-our-collections/victorian-valentines	Victoria and Albert Museum	ephemera-periodicals-and-bibliographies.md
+OK	https://www.winterthur.org/?p=14849	The Ephemera of Love - Winterthur Museum, Garden & Library (-> https://www.winterthur.org/the-ephemera-of-love/)	ephemera-periodicals-and-bibliographies.md
+OK	https://zenodo.org/records/5645731	Pl@ntNet-300K image dataset | Zenodo	image-data-sources.md
+OK	https://zenodo.org/records/7460932/latest	World Flora Online Plant List June 2026 | Zenodo (-> https://zenodo.org/records/20782718)	image-data-sources.md
