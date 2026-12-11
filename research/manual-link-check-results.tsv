@@ -246,7 +246,7 @@ OK	https://digital.library.cornell.edu/catalog/flow2655837	The floral telegraph;
 OK	https://digital.library.cornell.edu/collections/flowers	Cornell 'Language of Flowers' collection					Cornell University Library	yes				92 rare texts, early 19th c.–1950s
 OK	https://digitalcollections.nypl.org/about	About NYPL Digital Collections			New York Public Library	English	New York Public Library					Loaded after the Imperva check was cleared by hand
 OK	https://digitalcollections.nypl.org/collections/les-roses	Les roses	Redouté, Pierre-Joseph	1817	A Paris	French	NYPL, Wallach Division, Print Collection (MEM+ R323r)	yes			no	Redirects to /collections/b6309a70-c647-012f-d6d0-58d385a7bc34; Redouté's roses, as the catalogue note says
-BLOCKED	https://www.loc.gov/item/2023790784/											Cloudflare challenge
+OK	https://www.loc.gov/item/2023790784/	Birth of the flower	Thomas P. Westendorf (1848-1923), composer	[1880]	Philadelphia : W. H. Boner & Co.	English	Library of Congress, Music Division (Edison sheet music collection, Box 138, ML31 .E3)	yes (4 images, PDF)			no	Read from Captain's paste of the item page in their own browser, 2026-12-11. Piano score; matches the catalogue note (floral-themed sheet music, not a language-of-flowers work). LCCN permalink https://lccn.loc.gov/2023790784; images https://www.loc.gov/resource/music.musihas-100003882/. Built-in browser still blocked
 BLOCKED	https://www.loc.gov/search/?q=%22language+of+flowers%22&fa=original-format:notated+music											Cloudflare challenge
 OK	https://www.si.edu/openaccess	Smithsonian Open Access				English	Smithsonian Institution					Loads
 OK	https://www.si.edu/openaccess/devtools	Open Access Developer Tools				English	Smithsonian Institution					Loads; GitHub data + API
