@@ -22,6 +22,9 @@ class Settings:
     # Multilingual, so the French sources (La Tour, Delachénaye) are searchable too. MIT licence.
     embed_model: str = field(default_factory=lambda: _env("EMBED_MODEL", "bge-m3"))
     embed_cache: Path = field(default_factory=lambda: Path(_env("EMBED_CACHE", ROOT / "data/embed-cache.sqlite")))
+    # Selection LLM. qwen3.5 sized to RAM is the target (scripts/setup-mac.sh); mistral is what an
+    # old Ollama (< the version qwen3.5 needs) can run.
+    llm_model: str = field(default_factory=lambda: _env("LLM_MODEL", "qwen3.5:9b"))
     # Image backend: "fake" (any Mac, for development) or "mflux" (Apple Silicon, from M4).
     image_generator: str = field(default_factory=lambda: _env("IMAGE_GENERATOR", "fake"))
     renders_dir: Path = field(default_factory=lambda: Path(_env("RENDERS_DIR", ROOT / "data/renders")))

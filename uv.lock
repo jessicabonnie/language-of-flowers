@@ -674,6 +674,7 @@ dependencies = [
     { name = "pillow" },
     { name = "pydantic" },
     { name = "pyyaml" },
+    { name = "rapidfuzz" },
     { name = "sqlite-vec" },
     { name = "uvicorn", extra = ["standard"] },
 ]
@@ -688,7 +689,6 @@ apple = [
 [package.dev-dependencies]
 data = [
     { name = "pdfplumber" },
-    { name = "rapidfuzz" },
 ]
 dev = [
     { name = "pytest" },
@@ -707,16 +707,14 @@ requires-dist = [
     { name = "pillow", specifier = ">=10" },
     { name = "pydantic", specifier = ">=2.7" },
     { name = "pyyaml", specifier = ">=6.0" },
+    { name = "rapidfuzz", specifier = ">=3.14.7" },
     { name = "sqlite-vec", specifier = ">=0.1.6" },
     { name = "uvicorn", extras = ["standard"], specifier = ">=0.30" },
 ]
 provides-extras = ["apple"]
 
 [package.metadata.requires-dev]
-data = [
-    { name = "pdfplumber", specifier = ">=0.11.11" },
-    { name = "rapidfuzz", specifier = ">=3.14.7" },
-]
+data = [{ name = "pdfplumber", specifier = ">=0.11.11" }]
 dev = [
     { name = "pytest", specifier = ">=8" },
     { name = "ruff", specifier = ">=0.6" },

@@ -40,6 +40,7 @@ def main():
     ap.add_argument("-n", type=int, default=10, help="score the top N candidates")
     ap.add_argument("--show", type=int, default=6, help="print the top N hybrid candidates per message")
     ap.add_argument("--min-hits", type=int, default=3, help="a message passes with at least this many hits@N")
+    ap.add_argument("--floor", type=int, default=2, help="retrieve(): top results per query always kept")
     a = ap.parse_args()
     s = get_settings()
     db = connect(s.kb_db)
@@ -50,7 +51,7 @@ def main():
     totals, failed = {"keyword": 0, "vector": 0, "hybrid": 0}, []
     for item in yaml.safe_load(GOLDEN.read_text()):
         msg, expect = item["message"], [e.lower() for e in item["expect"]]
-        hybrid = retrieve(db, emb, msg, k=max(a.n, a.show))
+        hybrid = retrieve(db, emb, msg, k=max(a.n, a.show), floor=a.floor)
         vec_only = sorted((c for c in retrieve(db, emb, msg, k=200) if c.vec_rank), key=lambda c: c.vec_rank)
         kw_only = [c for c in retrieve(db, novec, msg, k=200) if c.fts_rank]
         kw_only.sort(key=lambda c: c.fts_rank)

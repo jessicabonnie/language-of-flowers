@@ -53,11 +53,12 @@ def split_queries(message: str) -> list[str]:
 
 
 def retrieve(db, embedder, message: str | list[str], k: int = 30, per_method: int = 60,
-             max_same_text: int = 4) -> list[Candidate]:
+             max_same_text: int = 4, floor: int = 2) -> list[Candidate]:
     """Top-k candidates for `message`: a string (split into sentences/clauses) or a list of
     queries (e.g. concepts an LLM extracted). Each query is searched by vector and keyword,
     and all the rankings are fused with RRF. `max_same_text` caps how many flowers sharing one
-    meaning ("Love") are returned, so the list stays varied."""
+    meaning ("Love") are returned, so the list stays varied. The top `floor` results of every
+    query and method always come first, so one broad concept ("love") can't crowd out the others."""
     queries = split_queries(message) if isinstance(message, str) else list(message)
     ranks: dict[int, dict[str, int]] = {}
     for qi, (query, qv) in enumerate(zip(queries, embedder.embed(queries), strict=True)):
@@ -71,7 +72,9 @@ def retrieve(db, embedder, message: str | list[str], k: int = 30, per_method: in
                     "SELECT rowid FROM search_fts WHERE search_fts MATCH ? ORDER BY bm25(search_fts, 1.0, 0.2) LIMIT ?",
                     (q, per_method)), start=1):
                 ranks.setdefault(rowid, {})[f"fts{qi}"] = rank
-    scored = sorted(ranks.items(), key=lambda kv: -sum(1 / (RRF_K + r) for r in kv[1].values()))
+    def score(r):
+        return sum(1 / (RRF_K + x) for x in r.values()) + (1 if min(r.values()) <= floor else 0)
+    scored = sorted(ranks.items(), key=lambda kv: -score(kv[1]))
     out: list[Candidate] = []
     per_text: dict[str, int] = {}
     for rowid, r in scored:

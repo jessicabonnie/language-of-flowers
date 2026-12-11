@@ -46,3 +46,27 @@
   expect: [farewell, departure, adieu, parting, separation, friendship]
 - message: "Je vous aime de tout mon cœur."   # French query: exercises the multilingual embedder
   expect: [love, amour, aime]
+- message: "Congratulations on your new baby!"
+  expect: [birth, innocence, youth, child, new, joy, hope, early]
+- message: "I'm so proud of you."
+  expect: [merit, pride, distinction, success, worth, excellence, reward, glory]
+- message: "Let's make up after our quarrel."
+  expect: [reconcil, peace, forgive, friendship, pardon]
+- message: "I can't stop thinking about you."
+  expect: [thinking, thought, think of me, love, remembrance, constant]
+- message: "You are a true and loyal friend."
+  expect: [friendship, fidelity, constancy, faithful, "true"]
+- message: "I will wait for you, however long it takes."
+  expect: [patience, constancy, hope, fidelity, wait, perseverance]
+- message: "Our love must stay a secret."
+  expect: [secret, secrecy, silence, concealed, hidden, caché, mystery]
+- message: "I want nothing more to do with you."
+  expect: [rejection, refus, indifference, hatred, dislike, aversion, rupture, farewell, contempt]
+- message: "Happy anniversary to my wife of twenty years."
+  expect: [conjugal, marriage, fidelity, love, constancy, matrimony, lasting]
+- message: "Wishing you peace and rest."
+  expect: [peace, rest, tranquil, repose, calm]
+- message: "You inspire me."
+  expect: [inspiration, genius, talent, enthusiasm, merit, excellence]
+- message: "Thank you for teaching me so much."
+  expect: [gratitude, thanks, thankful, wisdom, instruction, knowledge]
