@@ -44,8 +44,6 @@ Two strands:
 - **Downloaded scans and OCR text** go in `data/` (gitignored). Model weights stay in the Hugging Face and Ollama caches, never in the repo.
 
 ## Status (2026-12-11)
-- Research agents produced the `research/*.md` files. Next steps:
-  1. Merge the four catalogue files into a single `research/catalogue.md` (or YAML/CSV for the knowledge base), following the convention above.
-  2. Paste the results of the Claude Desktop browser check back into the catalogue.
+- **Catalogue:** `research/catalogue.yaml` (source of truth, 392 works) is rendered to `research/catalogue.md` by `tools/render_catalogue.py`. The Claude Desktop browser check is merged in (`tools/merge_link_check.py`), and its unmatched finds were sorted by `tools/sort_link_check_finds.py`, with each decision in `research/link-check-sorting.md`. Six finds are left for a browser or are out of scope: see that file.
 - **Meanings knowledge base:** 4,268 of 4,871 meaning claims are verified against the original 19th-century scans and committed in `kb/data/meanings_verified.csv`. It also has 5 combination and arrangement emblems and 23 grammar rules. Elliott 2013 is used only locally, as an index. Next steps are in `kb/README.md` under "Not done yet".
 - No app code yet. Start at milestone M0/M1 in `research/app-architecture.md`.

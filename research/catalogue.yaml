@@ -411,6 +411,11 @@
           check_note: "36 images"
           listed_in:
             - "IA subject 'Flower language' (ephemera Appendix A)"
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_120053"
+          format: "record"
+          verified: "unknown"
+          check_note: "[V] Europeana Record API 2026-12-11; found in the browser sweep of Europeana search results. mirror of BHL bhl.title.58616 (https://doi.org/10.5962/bhl.title.58616); matched to IA mobot31753000460664 as the only BHL 'Language of flowers' scan dated 1834; confirm in a browser"
   links: []
   notes: "A rare, early, small New York pamphlet with an original preface ('There is no language that speaks so powerfully to the mind as that of Nature...'). Short vocabulary present in the OCR."
   sources:
@@ -693,6 +698,20 @@
       publisher: "J. C. Riker"
       note: "not-found-online. Riker printings of these years not seen."
       copies: []
+    - year: "1860"
+      place: "New York"
+      publisher: "Derby & Jackson"
+      copies:
+        - repository: "Internet Archive"
+          url: "https://archive.org/details/poetryofflowersf00osgo_0"
+          format: "scans+ocr"
+          verified: true
+          check_note: "[V] Internet Archive metadata API 2026-12-11; BHL Language of Flowers collection, found in the browser sweep"
+        - repository: "Biodiversity Heritage Library"
+          url: "https://www.biodiversitylibrary.org/bibliography/151881"
+          format: "scans+ocr"
+          verified: "unknown"
+          check_note: "[V] Internet Archive metadata API 2026-12-11; BHL Language of Flowers collection, found in the browser sweep. BHL record (BHL blocks scripts; listed by the browser sweep)"
   links:
     - url: "https://blog.biodiversitylibrary.org/2020/11/frances-sargent-osgood-language-of-flowers"
       note: "BHL blog post (2020) on this book; american-books.md found it in search, not fetched; the ephemera file lists it as fetched [V]"
@@ -701,6 +720,7 @@
   sources:
     - "american-books.md"
     - "ephemera-periodicals-and-bibliographies.md"
+    - "manual-link-check-results.tsv"
 - id: "hooper-ladys-book-of-flowers"
   title: "The Lady's Book of Flowers and Poetry; to which are added a Botanical Introduction, a Complete Floral Dictionary, and a Chapter on Plants in Rooms"
   authors:
@@ -935,11 +955,22 @@
           format: "record"
           verified: false
           check_note: "HathiTrust record; not fetched (HathiTrust blocked automated access)"
+        - repository: "Internet Archive"
+          url: "https://archive.org/details/fablesflora00lang"
+          format: "scans+ocr"
+          verified: true
+          check_note: "[V] Internet Archive metadata API 2026-12-11; BHL Language of Flowers collection, found in the browser sweep"
+        - repository: "Biodiversity Heritage Library"
+          url: "https://www.biodiversitylibrary.org/bibliography/160094"
+          format: "scans+ocr"
+          verified: "unknown"
+          check_note: "[V] Internet Archive metadata API 2026-12-11; BHL Language of Flowers collection, found in the browser sweep. BHL record (BHL blocks scripts; listed by the browser sweep)"
   links: []
   notes: "Related Mayo title listed under The Flower Vase."
   sources:
     - "american-books.md"
     - "ephemera-periodicals-and-bibliographies.md"
+    - "manual-link-check-results.tsv"
 - id: "mayo-floral-fortune-teller"
   title: "The Floral Fortune-Teller: A Game for the Season of Flowers"
   authors:
@@ -2066,6 +2097,11 @@
           format: "record"
           verified: false
           check_note: "HathiTrust record; not fetched (HathiTrust blocked automated access)"
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_268435"
+          format: "record"
+          verified: "unknown"
+          check_note: "[V] Europeana Record API 2026-12-11; found in the browser sweep of Europeana search results. mirror of BHL bhl.title.160068 (https://doi.org/10.5962/bhl.title.160068); matched to IA languageflowers00ildr as the only BHL 'Language of flowers' scan dated 1865; confirm in a browser"
     - year: "1874"
       place: "Boston"
       publisher: "Lee & Shepard"
@@ -2089,6 +2125,11 @@
           format: "record"
           verified: false
           check_note: "HathiTrust record; not fetched (HathiTrust blocked automated access)"
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_269187"
+          format: "record"
+          verified: "unknown"
+          check_note: "[V] Europeana Record API 2026-12-11; found in the browser sweep of Europeana search results. mirror of BHL bhl.title.160559 (https://doi.org/10.5962/bhl.title.160559); matched to IA languageflowers00ildra as the only BHL 'Language of flowers' scan dated 1874; confirm in a browser"
   links: []
   notes: "Chromolithograph plates after Doré and Daubigny."
   sources:
@@ -3128,6 +3169,21 @@
           verified: true
           holding_library: "Virtual Library of Bibliographical Heritage"
           check_note: "found in browser sweep 2026-12-11"
+    - year: "1870"
+      place: "Barcelona"
+      publisher: "M. Saurí"
+      note: "Earliest edition found so far"
+      copies:
+        - repository: "HathiTrust"
+          url: "https://catalog.hathitrust.org/Record/007968542"
+          format: "scans+ocr"
+          verified: true
+          check_note: "[V] HathiTrust Bib API 2026-12-11; found in the browser sweep"
+        - repository: "HathiTrust"
+          url: "https://babel.hathitrust.org/cgi/pt?id=wu.89010322279"
+          format: "scans+ocr"
+          verified: true
+          check_note: "[V] HathiTrust Bib API 2026-12-11; found in the browser sweep"
   links: []
   notes: "The only D. Appleton language-of-flowers book found online. The standard Spanish-language work."
   sources:
@@ -3399,10 +3455,21 @@
           verified: true
           holding_library: "Cornell"
           check_note: "found via HathiTrust API, listed as Full view"
+        - repository: "Internet Archive"
+          url: "https://archive.org/details/florapoetica00will"
+          format: "scans+ocr"
+          verified: true
+          check_note: "[V] Internet Archive metadata API 2026-12-11; BHL Language of Flowers collection, found in the browser sweep"
+        - repository: "Biodiversity Heritage Library"
+          url: "https://www.biodiversitylibrary.org/bibliography/158569"
+          format: "scans+ocr"
+          verified: "unknown"
+          check_note: "[V] Internet Archive metadata API 2026-12-11; BHL Language of Flowers collection, found in the browser sweep. BHL record (BHL blocks scripts; listed by the browser sweep)"
   links: []
   notes: "Poetry anthology arranged by flower, in Cornell's language-of-flowers collection; not inspected."
   sources:
     - "british-books.md"
+    - "manual-link-check-results.tsv"
 - id: "latour-langage-des-fleurs"
   title: "Le Langage des fleurs"
   title_english: "The Language of Flowers"
@@ -3519,10 +3586,20 @@
           check_note: "browser check 2026-12-11: OK; 13e éd. (catalogue line doesn't give the edition number); BHL item 268800; IA langagedesfleur00latoc"
           holding_library: "Cornell University Library"
     - year: "1858"
-      place: null
-      publisher: null
+      place: "Paris"
+      publisher: "Garnier frères"
       note: "not-found-online. 7th ed. 1858 cited by Elliott/Cornell/OBP (ephemera file 4d #3; OBP lists 'La Tour 1858')."
-      copies: []
+      copies:
+        - repository: "HathiTrust"
+          url: "https://catalog.hathitrust.org/Record/008976049"
+          format: "scans+ocr"
+          verified: true
+          check_note: "[V] HathiTrust Bib API 2026-12-11; found in the browser sweep. Paris: Garnier frères, 1858"
+        - repository: "HathiTrust"
+          url: "https://babel.hathitrust.org/cgi/pt?id=njp.32101068974706"
+          format: "scans+ocr"
+          verified: true
+          check_note: "[V] HathiTrust Bib API 2026-12-11; found in the browser sweep"
     - year: "1861"
       place: "Paris"
       publisher: "Garnier"
@@ -3587,6 +3664,34 @@
           verified: true
           holding_library: "Bodleian Libraries, University of Oxford"
           check_note: "found in browser sweep 2026-12-11"
+    - year: "[1834?]"
+      place: "Paris"
+      publisher: "Audot"
+      copies:
+        - repository: "HathiTrust"
+          url: "https://catalog.hathitrust.org/Record/100206246"
+          format: "scans+ocr"
+          verified: true
+          check_note: "[V] HathiTrust Bib API 2026-12-11; found in the browser sweep"
+        - repository: "HathiTrust"
+          url: "https://babel.hathitrust.org/cgi/pt?id=uc1.c032495628"
+          format: "scans+ocr"
+          verified: true
+          check_note: "[V] HathiTrust Bib API 2026-12-11; found in the browser sweep"
+    - year: "[1868?]"
+      place: "Paris"
+      publisher: "Garnier frères"
+      copies:
+        - repository: "HathiTrust"
+          url: "https://catalog.hathitrust.org/Record/103031163"
+          format: "scans+ocr"
+          verified: true
+          check_note: "[V] HathiTrust Bib API 2026-12-11; found in the browser sweep"
+        - repository: "HathiTrust"
+          url: "https://babel.hathitrust.org/cgi/pt?id=nyp.33433010839698"
+          format: "scans+ocr"
+          verified: true
+          check_note: "[V] HathiTrust Bib API 2026-12-11; found in the browser sweep"
   links: []
   notes: "Dictionary in all editions ('Dictionnaire du langage des fleurs', a sentiment-flower index, later '...avec l'origine de leurs significations'). The foundational continental book of the genre and the model for most English adaptations. Edition numbering and dating in catalogues is unreliable."
   sources:
@@ -3628,6 +3733,16 @@
           format: "scans+ocr"
           verified: true
           holding_library: "Oxford (Google scan)"
+        - repository: "HathiTrust"
+          url: "https://catalog.hathitrust.org/Record/100910291"
+          format: "scans+ocr"
+          verified: true
+          check_note: "[V] HathiTrust Bib API 2026-12-11; found in the browser sweep"
+        - repository: "HathiTrust"
+          url: "https://babel.hathitrust.org/cgi/pt?id=chi.15914160"
+          format: "scans+ocr"
+          verified: true
+          check_note: "[V] HathiTrust Bib API 2026-12-11; found in the browser sweep"
     - year: "1836"
       place: "Philadelphia"
       publisher: "Carey, Lea & Blanchard"
@@ -5016,6 +5131,11 @@
           format: "scans+ocr"
           verified: true
           check_note: "found via HathiTrust API, listed as Full view"
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_268494"
+          format: "record"
+          verified: "unknown"
+          check_note: "[V] Europeana Record API 2026-12-11; found in the browser sweep of Europeana search results. mirror of BHL bhl.title.160087 (https://doi.org/10.5962/bhl.title.160087); matched to IA languageflowers00h as the only BHL 'Language of flowers' scan dated 1852; confirm in a browser"
     - year: "1862"
       place: "Halifax"
       publisher: "Milner and Sowerby"
@@ -5033,6 +5153,11 @@
           format: "scans+ocr"
           verified: true
           check_note: "found via HathiTrust API, listed as Full view"
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_214153"
+          format: "record"
+          verified: "unknown"
+          check_note: "[V] Europeana Record API 2026-12-11; found in the browser sweep of Europeana search results. mirror of BHL bhl.title.122731 (https://doi.org/10.5962/bhl.title.122731); matched to IA languageflowers00 as the only BHL 'Language of flowers' scan dated 1862; confirm in a browser"
   links: []
   notes: "A cheap Yorkshire chapbook-style miniature (11 cm) with an alphabetical vocabulary."
   sources:
@@ -5695,10 +5820,21 @@
           verified: true
           holding_library: "Cornell"
           check_note: "found via HathiTrust API, listed as Full view"
+        - repository: "Internet Archive"
+          url: "https://archive.org/details/garlandyearmont00hulm"
+          format: "scans+ocr"
+          verified: true
+          check_note: "[V] Internet Archive metadata API 2026-12-11; BHL Language of Flowers collection, found in the browser sweep"
+        - repository: "Biodiversity Heritage Library"
+          url: "https://www.biodiversitylibrary.org/bibliography/160187"
+          format: "scans+ocr"
+          verified: "unknown"
+          check_note: "[V] Internet Archive metadata API 2026-12-11; BHL Language of Flowers collection, found in the browser sweep. BHL record (BHL blocks scripts; listed by the browser sweep)"
   links: []
   notes: "Twelve chromographs, one flower per month; related to Marcus Ward's floral-language titles."
   sources:
     - "british-books.md"
+    - "manual-link-check-results.tsv"
 - id: "ward-lock-language-of-flowers-1877"
   title: "The Language of Flowers; with a Complete Vocabulary, and a New Selection of Quotations from the English Poets"
   authors:
@@ -8136,6 +8272,16 @@
           verified: true
           check_note: "browser check 2026-12-11: OK; BHL item 268799; IA floredesdamesou00host"
           holding_library: "Cornell University Library"
+        - repository: "Internet Archive"
+          url: "https://archive.org/details/floredesdames00jacq"
+          format: "scans+ocr"
+          verified: true
+          check_note: "[V] Internet Archive metadata API 2026-12-11; BHL Language of Flowers collection, found in the browser sweep"
+        - repository: "Biodiversity Heritage Library"
+          url: "https://www.biodiversitylibrary.org/bibliography/160075"
+          format: "scans+ocr"
+          verified: "unknown"
+          check_note: "[V] Internet Archive metadata API 2026-12-11; BHL Language of Flowers collection, found in the browser sweep. BHL record (BHL blocks scripts; listed by the browser sweep)"
     - year: "1841"
       place: "Paris"
       publisher: null
@@ -8159,6 +8305,7 @@
   sources:
     - "origins-and-continental.md"
     - "ephemera-periodicals-and-bibliographies.md"
+    - "manual-link-check-results.tsv"
 - id: "langage-des-fleurs-livre-du-destin-1841"
   title: "(Unidentified) The Language of Flowers, or the Book of Fate... (probably '...ou le Livre du destin')"
   authors: []
@@ -8668,6 +8815,53 @@
           verified: true
           holding_library: "Complutense University of Madrid"
           check_note: "found in browser sweep 2026-12-11"
+    - year: "1855"
+      place: "Paris"
+      publisher: "V. Lecou"
+      copies:
+        - repository: "HathiTrust"
+          url: "https://catalog.hathitrust.org/Record/100206245"
+          format: "scans+ocr"
+          verified: true
+          check_note: "[V] HathiTrust Bib API 2026-12-11; found in the browser sweep"
+        - repository: "HathiTrust"
+          url: "https://babel.hathitrust.org/cgi/pt?id=uc1.c034971845"
+          format: "scans+ocr"
+          verified: true
+          check_note: "[V] HathiTrust Bib API 2026-12-11; found in the browser sweep"
+        - repository: "HathiTrust"
+          url: "https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t2p63c62z"
+          format: "scans+ocr"
+          verified: true
+          check_note: "[V] HathiTrust Bib API 2026-12-11; found in the browser sweep"
+    - year: "1858"
+      place: "Paris"
+      publisher: "L. Hachette et Cie"
+      copies:
+        - repository: "HathiTrust"
+          url: "https://catalog.hathitrust.org/Record/008598055"
+          format: "scans+ocr"
+          verified: true
+          check_note: "[V] HathiTrust Bib API 2026-12-11; found in the browser sweep"
+        - repository: "HathiTrust"
+          url: "https://babel.hathitrust.org/cgi/pt?id=nyp.33433010841678"
+          format: "scans+ocr"
+          verified: true
+          check_note: "[V] HathiTrust Bib API 2026-12-11; found in the browser sweep"
+    - year: "1887"
+      place: "Paris"
+      publisher: "Librairie Hachette et Cie"
+      copies:
+        - repository: "HathiTrust"
+          url: "https://catalog.hathitrust.org/Record/102674439"
+          format: "scans+ocr"
+          verified: true
+          check_note: "[V] HathiTrust Bib API 2026-12-11; found in the browser sweep"
+        - repository: "HathiTrust"
+          url: "https://babel.hathitrust.org/cgi/pt?id=hvd.32044124244708"
+          format: "scans+ocr"
+          verified: true
+          check_note: "[V] HathiTrust Bib API 2026-12-11; found in the browser sweep"
   links: []
   notes: null
   sources:
@@ -8903,11 +9097,22 @@
       publisher: "Bernardin-Béchet"
       note: "not-found-online. Later editions probably on HathiTrust or Google Books."
       copies: []
+    - year: "1860"
+      place: null
+      publisher: null
+      note: "Google Books lists the title as 'Le langage des fleurs'"
+      copies:
+        - repository: "Google Books"
+          url: "https://books.google.com/books?id=Y7EUAAAAQAAJ"
+          format: "scans"
+          verified: true
+          check_note: "browser check 2026-12-11: Google Books full view, found in the browser sweep"
   links: []
   notes: "No IA, HathiTrust or Google copy found."
   sources:
     - "origins-and-continental.md"
     - "ephemera-periodicals-and-bibliographies.md"
+    - "manual-link-check-results.tsv"
 - id: "blaine-emblemes-et-legendes"
   title: "Emblèmes et légendes des fleurs"
   title_english: "Emblems and Legends of Flowers"
@@ -9265,6 +9470,16 @@
           url: "https://www.digitale-sammlungen.de/view/bsb10577019"
           format: "scans"
           verified: true
+        - repository: "HathiTrust"
+          url: "https://catalog.hathitrust.org/Record/007374662"
+          format: "scans+ocr"
+          verified: true
+          check_note: "[V] HathiTrust Bib API 2026-12-11; found in the browser sweep"
+        - repository: "HathiTrust"
+          url: "https://babel.hathitrust.org/cgi/pt?id=uc1.b3104034"
+          format: "scans+ocr"
+          verified: true
+          check_note: "[V] HathiTrust Bib API 2026-12-11; found in the browser sweep"
     - year: "[1824]"
       place: "Berlin"
       publisher: "Christiani"
@@ -14583,10 +14798,26 @@
           check_note: "listed in the IA advanced-search results (Appendix A); not checked item by item"
           listed_in:
             - "IA subject 'Flower language' (ephemera Appendix A)"
+    - year: "1848"
+      place: "London"
+      publisher: "Seeleys"
+      note: "Title of this edition: 'Chapters on flowers'"
+      copies:
+        - repository: "Internet Archive"
+          url: "https://archive.org/details/chaptersonflower00char"
+          format: "scans+ocr"
+          verified: true
+          check_note: "[V] Internet Archive metadata API 2026-12-11; BHL Language of Flowers collection, found in the browser sweep"
+        - repository: "Biodiversity Heritage Library"
+          url: "https://www.biodiversitylibrary.org/bibliography/219602"
+          format: "scans+ocr"
+          verified: "unknown"
+          check_note: "[V] Internet Archive metadata API 2026-12-11; BHL Language of Flowers collection, found in the browser sweep. BHL record (BHL blocks scripts; listed by the browser sweep)"
   links: []
   notes: "unreviewed (from IA subject \"Flower language\")."
   sources:
     - "ephemera-periodicals-and-bibliographies.md"
+    - "manual-link-check-results.tsv"
 - id: "clark-songs-of-the-seasons"
   title: "The songs of the seasons, and wild flowers of the months or, the British wild flowers familiarly described..."
   authors:
@@ -14697,3 +14928,1104 @@
   notes: "unreviewed (from IA subject \"Flower language\")."
   sources:
     - "ephemera-periodicals-and-bibliographies.md"
+- id: "langage-et-embleme-des-fleurs-1835"
+  title: "Langage et emblème des fleurs"
+  authors: []
+  language: "French"
+  country: "France"
+  first_published: "1835"
+  type: "book"
+  has_dictionary: "yes"
+  relations: []
+  editions:
+    - year: "1835"
+      place: null
+      publisher: null
+      copies:
+        - repository: "Google Books"
+          url: "https://books.google.com/books?id=mBIPP9b7LIkC"
+          format: "scans"
+          verified: true
+          check_note: "browser check 2026-12-11: Google Books full view, found in the browser sweep"
+  links: []
+  notes: null
+  sources:
+    - "manual-link-check-results.tsv"
+- id: "reinhold-neueste-blumensprache"
+  title: "Die neueste Blumensprache, nebst der bisherigen…"
+  authors:
+    - name: "Guido Reinhold"
+      role: "author"
+  language: "German"
+  country: "Germany"
+  first_published: "1838"
+  type: "book"
+  has_dictionary: "yes"
+  relations: []
+  editions:
+    - year: "1838"
+      place: null
+      publisher: null
+      copies:
+        - repository: "Google Books"
+          url: "https://books.google.com/books?id=sq5WAAAAcAAJ"
+          format: "scans"
+          verified: true
+          check_note: "browser check 2026-12-11: Google Books full view, found in the browser sweep"
+  links: []
+  notes: null
+  sources:
+    - "manual-link-check-results.tsv"
+- id: "latour-blumensprache-symbolik-des-pflanzenreichs"
+  title: "Die Blumensprache, oder Symbolik des Pflanzenreichs"
+  authors:
+    - name: "Louise Cortambert [Charlotte de La Tour]"
+      role: "author"
+  language: "German"
+  country: "Germany"
+  first_published: "1820"
+  type: "book"
+  has_dictionary: "yes"
+  relations:
+    - type: "translation-of"
+      target: "latour-langage-des-fleurs"
+      note: "'nach dem Französischen der Frau Charlotte de Latour'; the earliest German translation of La Tour found so far"
+  editions:
+    - year: "1820"
+      place: "Berlin"
+      publisher: "K. A. Stuhr"
+      copies:
+        - repository: "HathiTrust"
+          url: "https://catalog.hathitrust.org/Record/009707978"
+          format: "scans+ocr"
+          verified: true
+          check_note: "[V] HathiTrust Bib API 2026-12-11; found in the browser sweep"
+        - repository: "HathiTrust"
+          url: "https://babel.hathitrust.org/cgi/pt?id=hvd.hxjrts"
+          format: "scans+ocr"
+          verified: true
+          check_note: "[V] HathiTrust Bib API 2026-12-11; found in the browser sweep"
+        - repository: "Google Books"
+          url: "https://books.google.com/books?id=qZQBAAAAYAAJ"
+          format: "scans"
+          verified: true
+          check_note: "browser check 2026-12-11: Google Books full view, found in the browser sweep"
+  links: []
+  notes: null
+  sources:
+    - "manual-link-check-results.tsv"
+- id: "neue-vollstandige-blumensprache-1850"
+  title: "Neue vollständige Blumensprache: der Liebe und Freundschaft…"
+  authors: []
+  language: "German"
+  country: "Germany"
+  first_published: "1850"
+  type: "book"
+  has_dictionary: "yes"
+  relations:
+    - type: "related-to"
+      target: "neue-vervollstandigte-blumensprache"
+      note: "similar title; compare the texts before merging"
+  editions:
+    - year: "1850"
+      place: null
+      publisher: null
+      copies:
+        - repository: "Google Books"
+          url: "https://books.google.com/books?id=_m-KNkWih6YC"
+          format: "scans"
+          verified: true
+          check_note: "browser check 2026-12-11: Google Books full view, found in the browser sweep"
+  links: []
+  notes: null
+  sources:
+    - "manual-link-check-results.tsv"
+- id: "aue-neueste-auserwahlte-blumensprache"
+  title: "Neueste und auserwählte Blumensprache in kleinen Denkversen und Sinngedichten"
+  authors:
+    - name: "Alfred von der Aue"
+      role: "author"
+  language: "German"
+  country: "Germany"
+  first_published: "1842"
+  type: "book"
+  has_dictionary: "yes"
+  relations: []
+  editions:
+    - year: "1842"
+      place: "Anclam"
+      publisher: "W. Dietze"
+      copies:
+        - repository: "Google Books"
+          url: "https://books.google.com/books?id=2McyAQAAMAAJ"
+          format: "scans"
+          verified: true
+          check_note: "browser check 2026-12-11: Google Books full view, found in the browser sweep"
+        - repository: "HathiTrust"
+          url: "https://catalog.hathitrust.org/Record/011816988"
+          format: "scans+ocr"
+          verified: true
+          check_note: "[V] HathiTrust Bib API 2026-12-11; found in the browser sweep"
+        - repository: "HathiTrust"
+          url: "https://babel.hathitrust.org/cgi/pt?id=inu.30000121025161"
+          format: "scans+ocr"
+          verified: true
+          check_note: "[V] HathiTrust Bib API 2026-12-11; found in the browser sweep"
+  links: []
+  notes: null
+  sources:
+    - "manual-link-check-results.tsv"
+- id: "lenguaje-de-las-flores-rosa-bouret"
+  title: "Lenguaje de las flores, conteniendo el símbolo y lenguaje de las flores, su historia, cultivo, y modo de escribir…"
+  authors: []
+  language: "Spanish"
+  country: "France"
+  first_published: "[18--?]"
+  type: "book"
+  has_dictionary: "yes"
+  relations:
+    - type: "related-to"
+      target: "latour-lenguaje-de-las-flores"
+      note: "Paris Spanish-language publisher; check whether it is the La Tour translation"
+  editions:
+    - year: "[18--?]"
+      place: "Paris"
+      publisher: "Librería de Rosa y Bouret"
+      copies:
+        - repository: "HathiTrust"
+          url: "https://catalog.hathitrust.org/Record/100594023"
+          format: "scans+ocr"
+          verified: true
+          check_note: "[V] HathiTrust Bib API 2026-12-11; found in the browser sweep"
+        - repository: "HathiTrust"
+          url: "https://babel.hathitrust.org/cgi/pt?id=osu.32435068931898"
+          format: "scans+ocr"
+          verified: true
+          check_note: "[V] HathiTrust Bib API 2026-12-11; found in the browser sweep"
+  links: []
+  notes: null
+  sources:
+    - "manual-link-check-results.tsv"
+- id: "querists-birthday-book"
+  title: "The Querist's Birthday Book, Language of Flowers, and Confession Album"
+  authors:
+    - name: "Querist"
+      role: "author"
+  language: "English"
+  country: "United Kingdom"
+  first_published: "1882"
+  type: "book"
+  has_dictionary: "likely"
+  relations: []
+  editions:
+    - year: "1882"
+      place: null
+      publisher: null
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/9200143/BibliographicResource_2000069492971"
+          format: "record"
+          verified: true
+          holding_library: "Bodleian Library"
+          check_note: "[V] Europeana Record API 2026-12-11; found in the browser sweep of Europeana search results"
+  links: []
+  notes: null
+  sources:
+    - "manual-link-check-results.tsv"
+- id: "neueste-blumensprache-taschenbuch-plotz"
+  title: "Neueste Blumensprache. Taschenbuch für Jungfrauen und Jünglinge"
+  authors:
+    - name: "Wilhelm Plötz"
+      role: "printer"
+  language: "German"
+  country: "Germany"
+  first_published: "first half of the 19th century"
+  type: "book"
+  has_dictionary: "likely"
+  relations:
+    - type: "related-to"
+      target: "neueste-blumensprache-1860"
+      note: "similar title"
+  editions:
+    - year: "first half of the 19th century"
+      place: null
+      publisher: null
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/2064130/Museu_ProvidedCHO_museum_digital_16954__technical_number_"
+          format: "record"
+          verified: true
+          check_note: "[V] Europeana Record API 2026-12-11; found in the browser sweep of Europeana search results. museum-digital object record; title translated in the Europeana listing"
+  links: []
+  notes: null
+  sources:
+    - "manual-link-check-results.tsv"
+- id: "blumensprache-oder-1843-nkcr"
+  title: "Blumensprache, oder … (title truncated in the record)"
+  authors: []
+  language: "German"
+  country: "Bohemia"
+  first_published: "1843"
+  type: "book"
+  has_dictionary: "unknown"
+  relations: []
+  editions:
+    - year: "1843"
+      place: null
+      publisher: null
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/92004/object_NKCR__49_G_000151_05CRUD5"
+          format: "record"
+          verified: true
+          holding_library: "National Library of the Czech Republic (Manuscriptorium)"
+          check_note: "[V] Europeana Record API 2026-12-11; found in the browser sweep of Europeana search results"
+  links: []
+  notes: null
+  sources:
+    - "manual-link-check-results.tsv"
+- id: "freut-euch-des-lebens-universal-ratgeber"
+  title: "Freut euch des Lebens! Oder: Wollen wir lachen und fröhlich seyn? Ein Universal-Ratgeber…"
+  authors: []
+  language: "German"
+  country: "Austria"
+  first_published: "undated"
+  type: "book"
+  has_dictionary: "unknown"
+  relations: []
+  editions:
+    - year: "undated"
+      place: null
+      publisher: null
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/1321/https___id_kulturpool_at_936ee0a6_a406_4437_bed6_e15054899e8d_cho"
+          format: "scans"
+          verified: true
+          holding_library: "Austrian National Library (ABO)"
+          check_note: "[V] Europeana Record API 2026-12-11; found in the browser sweep of Europeana search results"
+  links: []
+  notes: "Household miscellany; matched 'language of flowers', so it probably has a flower-language section."
+  sources:
+    - "manual-link-check-results.tsv"
+- id: "howitt-floral-gems"
+  title: "Floral Gems"
+  authors:
+    - name: "Mary Howitt"
+      role: "author"
+  language: "English"
+  country: "United States"
+  first_published: "1851"
+  type: "book"
+  has_dictionary: "unknown"
+  relations: []
+  editions:
+    - year: "1851"
+      place: "New York"
+      publisher: "C. P. Huestis & Cozans"
+      copies:
+        - repository: "Internet Archive"
+          url: "https://archive.org/details/floralgems00howi"
+          format: "scans+ocr"
+          verified: true
+          check_note: "[V] Internet Archive metadata API 2026-12-11; BHL Language of Flowers collection, found in the browser sweep"
+        - repository: "Biodiversity Heritage Library"
+          url: "https://www.biodiversitylibrary.org/bibliography/160098"
+          format: "scans+ocr"
+          verified: "unknown"
+          check_note: "[V] Internet Archive metadata API 2026-12-11; BHL Language of Flowers collection, found in the browser sweep. BHL record (BHL blocks scripts; listed by the browser sweep)"
+  links: []
+  notes: null
+  sources:
+    - "manual-link-check-results.tsv"
+- id: "seeley-flower-emblems"
+  title: "Flower Emblems, or, The Seasons of Life. Selections in prose and verse from various authors"
+  authors:
+    - name: "Seeley, Jackson & Halliday"
+      role: "publisher"
+  language: "English"
+  country: "United Kingdom"
+  first_published: "1871"
+  type: "book"
+  has_dictionary: "unknown"
+  relations: []
+  editions:
+    - year: "1871"
+      place: "London"
+      publisher: "Seeley, Jackson, and Halliday"
+      copies:
+        - repository: "Internet Archive"
+          url: "https://archive.org/details/floweremblemsse00seel"
+          format: "scans+ocr"
+          verified: true
+          check_note: "[V] Internet Archive metadata API 2026-12-11; BHL Language of Flowers collection, found in the browser sweep"
+        - repository: "Biodiversity Heritage Library"
+          url: "https://www.biodiversitylibrary.org/bibliography/169414"
+          format: "scans+ocr"
+          verified: "unknown"
+          check_note: "[V] Internet Archive metadata API 2026-12-11; BHL Language of Flowers collection, found in the browser sweep. BHL record (BHL blocks scripts; listed by the browser sweep)"
+  links: []
+  notes: null
+  sources:
+    - "manual-link-check-results.tsv"
+- id: "poetic-garland-garland-of-julia"
+  title: "The Poetic Garland: in imitation of the celebrated Garland of Julia"
+  authors:
+    - name: "Duke de Montausier (attributed)"
+      role: "author"
+  language: "English"
+  country: "United Kingdom"
+  first_published: "[1825]"
+  type: "book"
+  has_dictionary: "no"
+  relations:
+    - type: "related-to"
+      target: "frain-guirlande-de-julie"
+      note: "English imitation of La Guirlande de Julie"
+  editions:
+    - year: "[1825]"
+      place: "London"
+      publisher: "T. Griffiths"
+      copies:
+        - repository: "Internet Archive"
+          url: "https://archive.org/details/poeticgarland00mont"
+          format: "scans+ocr"
+          verified: true
+          check_note: "[V] Internet Archive metadata API 2026-12-11; BHL Language of Flowers collection, found in the browser sweep"
+        - repository: "Biodiversity Heritage Library"
+          url: "https://www.biodiversitylibrary.org/bibliography/169349"
+          format: "scans+ocr"
+          verified: "unknown"
+          check_note: "[V] Internet Archive metadata API 2026-12-11; BHL Language of Flowers collection, found in the browser sweep. BHL record (BHL blocks scripts; listed by the browser sweep)"
+  links: []
+  notes: null
+  sources:
+    - "manual-link-check-results.tsv"
+- id: "thiebaud-marie-dans-les-fleurs"
+  title: "Marie dans les fleurs: ou, Reflet symbolique des priviléges…"
+  authors:
+    - name: "Thiébaud"
+      role: "author"
+  language: "French"
+  country: "France"
+  first_published: "1867"
+  type: "plant-lore"
+  has_dictionary: "unknown"
+  relations: []
+  editions:
+    - year: "1867"
+      place: null
+      publisher: null
+      copies:
+        - repository: "Google Books"
+          url: "https://books.google.com/books?id=g4FLAAAAIAAJ"
+          format: "scans"
+          verified: true
+          check_note: "browser check 2026-12-11: Google Books full view, found in the browser sweep"
+  links: []
+  notes: "Marian flower symbolism."
+  sources:
+    - "manual-link-check-results.tsv"
+- id: "veritable-langage-des-fleurs-plus-grande-dame"
+  title: "Le véritable langage des fleurs interprété en l'honneur de la plus grande Dame de l'univers"
+  authors: []
+  language: "French"
+  country: "France"
+  first_published: "1867"
+  type: "plant-lore"
+  has_dictionary: "likely"
+  relations: []
+  editions:
+    - year: "1867"
+      place: "Paris; Bruxelles"
+      publisher: "Librairie catholique de Périsse frères"
+      copies:
+        - repository: "HathiTrust"
+          url: "https://catalog.hathitrust.org/Record/001999776"
+          format: "scans+ocr"
+          verified: true
+          check_note: "[V] HathiTrust Bib API 2026-12-11; found in the browser sweep"
+        - repository: "HathiTrust"
+          url: "https://babel.hathitrust.org/cgi/pt?id=mdp.39015042542467"
+          format: "scans+ocr"
+          verified: true
+          check_note: "[V] HathiTrust Bib API 2026-12-11; found in the browser sweep"
+  links: []
+  notes: "Marian flower symbolism."
+  sources:
+    - "manual-link-check-results.tsv"
+- id: "belmont-dictionnaire-de-la-rose"
+  title: "Dictionnaire historique et artistique de la rose…"
+  authors:
+    - name: "Abel Belmont"
+      role: "author"
+  language: "French"
+  country: "France"
+  first_published: "1896"
+  type: "plant-lore"
+  has_dictionary: "unknown"
+  relations: []
+  editions:
+    - year: "1896"
+      place: null
+      publisher: null
+      copies:
+        - repository: "Google Books"
+          url: "https://books.google.com/books?id=4wDFaL53uPEC"
+          format: "scans"
+          verified: true
+          check_note: "browser check 2026-12-11: Google Books full view, found in the browser sweep"
+  links: []
+  notes: null
+  sources:
+    - "manual-link-check-results.tsv"
+- id: "arlia-rose-e-viole"
+  title: "Rose e viole; canti e leggende popolari di varie nazioni raccolte e tradotte"
+  authors:
+    - name: "Costantino Arlía"
+      role: "author"
+  language: "Italian"
+  country: "Italy"
+  first_published: "1866"
+  type: "plant-lore"
+  has_dictionary: "unknown"
+  relations: []
+  editions:
+    - year: "1866"
+      place: "Torino"
+      publisher: "Tipografia G. Favale e Comp."
+      copies:
+        - repository: "Internet Archive"
+          url: "https://archive.org/details/roseeviole00arli"
+          format: "scans+ocr"
+          verified: true
+          check_note: "[V] Internet Archive metadata API 2026-12-11; BHL Language of Flowers collection, found in the browser sweep"
+        - repository: "Biodiversity Heritage Library"
+          url: "https://www.biodiversitylibrary.org/bibliography/158668"
+          format: "scans+ocr"
+          verified: "unknown"
+          check_note: "[V] Internet Archive metadata API 2026-12-11; BHL Language of Flowers collection, found in the browser sweep. BHL record (BHL blocks scripts; listed by the browser sweep)"
+  links: []
+  notes: null
+  sources:
+    - "manual-link-check-results.tsv"
+- id: "trismegiste-bibliotheque-du-destin"
+  title: "Bibliothèque du Destin. Oracle-horoscope des demoiselles…"
+  authors:
+    - name: "Johannes Trismégiste (pseud.)"
+      role: "author"
+  language: "French"
+  country: "France"
+  first_published: "1870"
+  type: "plant-lore"
+  has_dictionary: "unknown"
+  relations:
+    - type: "related-to"
+      target: "langage-des-fleurs-livre-du-destin-1841"
+      note: "fortune-telling genre"
+  editions:
+    - year: "1870"
+      place: null
+      publisher: null
+      copies:
+        - repository: "Google Books"
+          url: "https://books.google.com/books?id=IRxkAAAAcAAJ"
+          format: "scans"
+          verified: true
+          check_note: "browser check 2026-12-11: Google Books full view, found in the browser sweep"
+  links: []
+  notes: "Fortune-telling book that matched 'langage des fleurs'; check for a flower section."
+  sources:
+    - "manual-link-check-results.tsv"
+- id: "la-grange-grand-livre-du-destin"
+  title: "Le grand livre du destin: répertoire général des sciences occultes…"
+  authors:
+    - name: "A.-Frédéric de La Grange"
+      role: "author"
+  language: "French"
+  country: "France"
+  first_published: "1850"
+  type: "plant-lore"
+  has_dictionary: "unknown"
+  relations: []
+  editions:
+    - year: "1850"
+      place: "Paris"
+      publisher: "Lavigne"
+      copies:
+        - repository: "HathiTrust"
+          url: "https://catalog.hathitrust.org/Record/103036298"
+          format: "scans+ocr"
+          verified: true
+          check_note: "[V] HathiTrust Bib API 2026-12-11; found in the browser sweep"
+        - repository: "HathiTrust"
+          url: "https://babel.hathitrust.org/cgi/pt?id=nyp.33433061819177"
+          format: "scans+ocr"
+          verified: true
+          check_note: "[V] HathiTrust Bib API 2026-12-11; found in the browser sweep"
+  links: []
+  notes: "Occult compendium that matched 'langage des fleurs'; may have a flower-oracle section."
+  sources:
+    - "manual-link-check-results.tsv"
+- id: "la-recreation-devis-mignardise-amoureuse"
+  title: "La Recreation, devis et mignardise amoureuse, contenant plusieurs blasons…"
+  authors: []
+  language: "French"
+  country: "France"
+  first_published: "c. 1560"
+  type: "precursor"
+  has_dictionary: "partial"
+  relations: []
+  editions:
+    - year: "c. 1560"
+      place: null
+      publisher: null
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/9200519/ark__12148_btv1b10037901v"
+          format: "scans"
+          verified: true
+          holding_library: "Bibliothèque nationale de France"
+          check_note: "[V] Europeana Record API 2026-12-11; found in the browser sweep of Europeana search results"
+  links: []
+  notes: "Contains 'Blason des herbes, arbres et fleurs' and 'Blason du bouquet' (Europeana description): Renaissance flower blasons, a precursor of the dictionaries."
+  sources:
+    - "manual-link-check-results.tsv"
+- id: "raczynski-malerische-reise-osmanischen-reichs"
+  title: "Malerische Reise in einigen Provinzen des Osmanischen Reichs. Aus dem Polnischen des Herrn…"
+  authors: []
+  language: "German"
+  country: "Austria"
+  first_published: "1825"
+  type: "precursor"
+  has_dictionary: "unknown"
+  relations: []
+  editions:
+    - year: "1825"
+      place: null
+      publisher: null
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/1321/https___id_kulturpool_at_63286120_8a18_4cc3_ada5_a0aca3c32f0e_cho"
+          format: "scans"
+          verified: true
+          holding_library: "Austrian National Library (ABO)"
+          check_note: "[V] Europeana Record API 2026-12-11; found in the browser sweep of Europeana search results"
+    - year: "1828"
+      place: null
+      publisher: null
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/1321/https___id_kulturpool_at_e06ddc71_9fe3_4b1d_b805_3e66a08a319f_cho"
+          format: "scans"
+          verified: true
+          holding_library: "Austrian National Library (ABO)"
+          check_note: "[V] Europeana Record API 2026-12-11; found in the browser sweep of Europeana search results"
+  links: []
+  notes: "Travel account of the Ottoman Empire, translated from Polish (probably Edward Raczyński's; the title is truncated in the record). Matched 'language of flowers', likely for a description of the selam."
+  sources:
+    - "manual-link-check-results.tsv"
+- id: "courbe-rouzet-langage-des-fleurs-cards"
+  title: "Langage des Fleurs (Courbe-Rouzet trade cards)"
+  authors:
+    - name: "Courbe-Rouzet"
+      role: "printer"
+  language: "French"
+  country: "France"
+  first_published: "1880-1900"
+  type: "ephemera"
+  has_dictionary: "partial"
+  relations: []
+  editions:
+    - year: "1880-1900"
+      place: null
+      publisher: "Courbe-Rouzet"
+      note: "Each card pairs flowers with meanings (e.g. Géranium: Estime, Fidélité; If: Tristesse)"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/1542/IMA00043723"
+          format: "record"
+          verified: true
+          holding_library: "IMAGO (Emilia-Romagna)"
+          check_note: "[V] Europeana Record API 2026-12-11; found in the browser sweep of Europeana search results"
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/1542/IMA00043724"
+          format: "record"
+          verified: true
+          holding_library: "IMAGO (Emilia-Romagna)"
+          check_note: "[V] Europeana Record API 2026-12-11; found in the browser sweep of Europeana search results"
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/1542/IMA00043725"
+          format: "record"
+          verified: true
+          holding_library: "IMAGO (Emilia-Romagna)"
+          check_note: "[V] Europeana Record API 2026-12-11; found in the browser sweep of Europeana search results"
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/1542/IMA00043726"
+          format: "record"
+          verified: true
+          holding_library: "IMAGO (Emilia-Romagna)"
+          check_note: "[V] Europeana Record API 2026-12-11; found in the browser sweep of Europeana search results"
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/1542/IMA00043727"
+          format: "record"
+          verified: true
+          holding_library: "IMAGO (Emilia-Romagna)"
+          check_note: "[V] Europeana Record API 2026-12-11; found in the browser sweep of Europeana search results"
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/1542/IMA00043728"
+          format: "record"
+          verified: true
+          holding_library: "IMAGO (Emilia-Romagna)"
+          check_note: "[V] Europeana Record API 2026-12-11; found in the browser sweep of Europeana search results"
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/1542/IMA00043729"
+          format: "record"
+          verified: true
+          holding_library: "IMAGO (Emilia-Romagna)"
+          check_note: "[V] Europeana Record API 2026-12-11; found in the browser sweep of Europeana search results"
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/1542/IMA00043730"
+          format: "record"
+          verified: true
+          holding_library: "IMAGO (Emilia-Romagna)"
+          check_note: "[V] Europeana Record API 2026-12-11; found in the browser sweep of Europeana search results"
+  links: []
+  notes: null
+  sources:
+    - "manual-link-check-results.tsv"
+- id: "saint-denis-langage-des-fleurs-card"
+  title: "Grands Magasins de la Ville de Saint-Denis: Langage des Fleurs"
+  authors:
+    - name: "F. Appel"
+      role: "printer"
+  language: "French"
+  country: "France"
+  first_published: "1860-1890"
+  type: "ephemera"
+  has_dictionary: "partial"
+  relations: []
+  editions:
+    - year: "1860-1890"
+      place: null
+      publisher: null
+      note: "Pensée: 'Je pense…'"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/1542/IMA00034301"
+          format: "record"
+          verified: true
+          holding_library: "IMAGO (Emilia-Romagna)"
+          check_note: "[V] Europeana Record API 2026-12-11; found in the browser sweep of Europeana search results"
+  links: []
+  notes: null
+  sources:
+    - "manual-link-check-results.tsv"
+- id: "carte-reclame-langage-des-fleurs-muguet"
+  title: "Carte réclame: Langage des fleurs / Muguet / Retour du bonheur"
+  authors: []
+  language: "French"
+  country: "France"
+  first_published: "undated"
+  type: "ephemera"
+  has_dictionary: "partial"
+  relations: []
+  editions:
+    - year: "undated"
+      place: null
+      publisher: null
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/03919/public_mistral_joconde_fr_ACTION_CHERCHER_FIELD_1_REF_VALUE_1_5002E000102"
+          format: "record"
+          verified: true
+          holding_library: "Joconde (French museums)"
+          check_note: "[V] Europeana Record API 2026-12-11; found in the browser sweep of Europeana search results"
+  links: []
+  notes: null
+  sources:
+    - "manual-link-check-results.tsv"
+- id: "cappiello-langage-des-fleurs-furniture"
+  title: "Le langage des fleurs (chairs and armchairs, Mobilier national)"
+  authors:
+    - name: "Leonetto Cappiello"
+      role: "designer"
+  language: "French"
+  country: "France"
+  first_published: "undated (Cappiello 1875-1942)"
+  type: "ephemera"
+  has_dictionary: "partial"
+  relations: []
+  editions:
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "Each piece is upholstered with a flower and its meaning (Iris: message; Tilleul: amour conjugal; Acacia: amour platonique; …). GMT 27640-006's card is mis-titled 'Acacia'."
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/957/GMT_27640_001"
+          format: "record"
+          verified: true
+          holding_library: "Mobilier national"
+          check_note: "[V] Europeana Record API 2026-12-11; found in the browser sweep of Europeana search results"
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/957/GMT_27640_002"
+          format: "record"
+          verified: true
+          holding_library: "Mobilier national"
+          check_note: "[V] Europeana Record API 2026-12-11; found in the browser sweep of Europeana search results"
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/957/GMT_27640_003"
+          format: "record"
+          verified: true
+          holding_library: "Mobilier national"
+          check_note: "[V] Europeana Record API 2026-12-11; found in the browser sweep of Europeana search results"
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/957/GMT_27640_004"
+          format: "record"
+          verified: true
+          holding_library: "Mobilier national"
+          check_note: "[V] Europeana Record API 2026-12-11; found in the browser sweep of Europeana search results"
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/957/GMT_27640_005"
+          format: "record"
+          verified: true
+          holding_library: "Mobilier national"
+          check_note: "[V] Europeana Record API 2026-12-11; found in the browser sweep of Europeana search results"
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/957/GMT_27640_006"
+          format: "record"
+          verified: true
+          holding_library: "Mobilier national"
+          check_note: "[V] Europeana Record API 2026-12-11; found in the browser sweep of Europeana search results"
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/957/GMT_27639_001"
+          format: "record"
+          verified: true
+          holding_library: "Mobilier national"
+          check_note: "[V] Europeana Record API 2026-12-11; found in the browser sweep of Europeana search results"
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/957/GMT_27639_002"
+          format: "record"
+          verified: true
+          holding_library: "Mobilier national"
+          check_note: "[V] Europeana Record API 2026-12-11; found in the browser sweep of Europeana search results"
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/957/GMT_27639_004"
+          format: "record"
+          verified: true
+          holding_library: "Mobilier national"
+          check_note: "[V] Europeana Record API 2026-12-11; found in the browser sweep of Europeana search results"
+  links: []
+  notes: null
+  sources:
+    - "manual-link-check-results.tsv"
+- id: "liebig-blumensprache-cards"
+  title: "Blumensprache (Liebig trade-card series)"
+  authors:
+    - name: "Liebig"
+      role: "publisher"
+  language: "German"
+  country: "Germany"
+  first_published: "1889-1898"
+  type: "ephemera"
+  has_dictionary: "partial"
+  relations: []
+  editions:
+    - year: "1889/1892"
+      place: null
+      publisher: null
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/2064109/Museu_ProvidedCHO_Spielzeugmuseum_der_Stadt_N_rnberg__Museum_Lydia_Bayer__6154__Datensatz_"
+          format: "record"
+          verified: true
+          holding_library: "Spielzeugmuseum Nürnberg"
+          check_note: "[V] Europeana Record API 2026-12-11; found in the browser sweep of Europeana search results"
+    - year: "1898"
+      place: null
+      publisher: null
+      note: "Series 'Blumensprache IV'"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/2064109/Museu_ProvidedCHO_Spielzeugmuseum_der_Stadt_N_rnberg__Museum_Lydia_Bayer__55490__Datensatz_"
+          format: "record"
+          verified: true
+          holding_library: "Spielzeugmuseum Nürnberg"
+          check_note: "[V] Europeana Record API 2026-12-11; found in the browser sweep of Europeana search results"
+  links: []
+  notes: null
+  sources:
+    - "manual-link-check-results.tsv"
+- id: "blumensprache-card-game-1925"
+  title: "Blumensprache (card game: Kavalier und Dame)"
+  authors: []
+  language: "German"
+  country: "Germany"
+  first_published: "1925-1935"
+  type: "ephemera"
+  has_dictionary: "unknown"
+  relations: []
+  editions:
+    - year: "1925-1935"
+      place: null
+      publisher: null
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/2064109/Museu_ProvidedCHO_Spielzeugmuseum_der_Stadt_N_rnberg__Museum_Lydia_Bayer__42677__Datensatz_"
+          format: "record"
+          verified: true
+          holding_library: "Spielzeugmuseum Nürnberg"
+          check_note: "[V] Europeana Record API 2026-12-11; found in the browser sweep of Europeana search results"
+  links: []
+  notes: null
+  sources:
+    - "manual-link-check-results.tsv"
+- id: "payne-damen-almanach-1888"
+  title: "A. H. Payne's Damen-Almanach 1888"
+  authors:
+    - name: "A. H. Payne"
+      role: "publisher"
+  language: "German"
+  country: "Germany"
+  first_published: "1888"
+  type: "ephemera"
+  has_dictionary: "unknown"
+  relations: []
+  editions:
+    - year: "1888"
+      place: "Leipzig"
+      publisher: "A. H. Payne"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/2064109/Museu_ProvidedCHO_Spielzeugmuseum_der_Stadt_N_rnberg__Museum_Lydia_Bayer__30637__Datensatz_"
+          format: "record"
+          verified: true
+          holding_library: "Spielzeugmuseum Nürnberg"
+          check_note: "[V] Europeana Record API 2026-12-11; found in the browser sweep of Europeana search results"
+  links: []
+  notes: "Small calendar; matched 'language of flowers'."
+  sources:
+    - "manual-link-check-results.tsv"
+- id: "falbalas-et-fanfreluches-1922-langage-des-fleurs"
+  title: "Falbalas et Fanfreluches: almanach des modes … pour 1922: Le langage des fleurs (plate)"
+  authors: []
+  language: "French"
+  country: "France"
+  first_published: "1922"
+  type: "ephemera"
+  has_dictionary: "unknown"
+  relations: []
+  editions:
+    - year: "1922"
+      place: null
+      publisher: null
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/90402/RP_P_2009_1933_10"
+          format: "scans"
+          verified: true
+          holding_library: "Rijksmuseum"
+          check_note: "[V] Europeana Record API 2026-12-11; found in the browser sweep of Europeana search results"
+  links: []
+  notes: null
+  sources:
+    - "manual-link-check-results.tsv"
+- id: "flower-language-film-1909"
+  title: "Le langage des fleurs (film scenario with photograms)"
+  authors: []
+  language: "French"
+  country: "France"
+  first_published: "1909"
+  type: "ephemera"
+  has_dictionary: "no"
+  relations: []
+  editions:
+    - year: "1909"
+      place: null
+      publisher: null
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/9200519/ark__12148_btv1b6402586h"
+          format: "scans"
+          verified: true
+          holding_library: "Bibliothèque nationale de France"
+          check_note: "[V] Europeana Record API 2026-12-11; found in the browser sweep of Europeana search results"
+  links: []
+  notes: null
+  sources:
+    - "manual-link-check-results.tsv"
+- id: "illustrated-language-of-flowers-birthday-book"
+  title: "The Illustrated Language of Flowers Birthday Book (title truncated)"
+  authors: []
+  language: "English"
+  country: "United Kingdom"
+  first_published: "undated"
+  type: "book"
+  has_dictionary: "likely"
+  relations: []
+  editions:
+    - year: "undated"
+      place: null
+      publisher: null
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/2059209/3760_11184558274_e891f1730e_o_jpg"
+          format: "scans"
+          verified: true
+          holding_library: "British Library (Flickr image)"
+          check_note: "[V] Europeana Record API 2026-12-11; found in the browser sweep of Europeana search results. One illustration only; compiler's name truncated in the listing"
+  links: []
+  notes: null
+  sources:
+    - "manual-link-check-results.tsv"
+- id: "langage-des-fleurs-ariette-1845"
+  title: "Le langage des fleurs: ariette"
+  authors: []
+  language: "French"
+  country: "France"
+  first_published: "1845"
+  type: "ephemera"
+  has_dictionary: "no"
+  relations: []
+  editions:
+    - year: "1845"
+      place: null
+      publisher: null
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/1488/item_J7TZMWCPE6R2D37BHTTURMGYJFLOYMR2"
+          format: "scans"
+          verified: true
+          holding_library: "Bayerische Staatsbibliothek"
+          check_note: "[V] Europeana Record API 2026-12-11; found in the browser sweep of Europeana search results"
+  links: []
+  notes: null
+  sources:
+    - "manual-link-check-results.tsv"
+- id: "concone-langage-des-fleurs-op26"
+  title: "Le langage des fleurs, Op. 26"
+  authors:
+    - name: "Giuseppe Concone"
+      role: "composer"
+  language: "French"
+  country: "France"
+  first_published: "undated"
+  type: "ephemera"
+  has_dictionary: "no"
+  relations: []
+  editions:
+    - year: "undated"
+      place: null
+      publisher: null
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/2059210/data_sounds_http___imslp_org_wiki_Le_langage_des_fleurs__Op_26__Concone__Giuseppe_"
+          format: "scans"
+          verified: true
+          holding_library: "IMSLP"
+          check_note: "[V] Europeana Record API 2026-12-11; found in the browser sweep of Europeana search results"
+  links: []
+  notes: null
+  sources:
+    - "manual-link-check-results.tsv"
+- id: "schubert-langage-des-fleurs-op261"
+  title: "Le Langage des Fleurs, Op. 261"
+  authors:
+    - name: "Camille Schubert"
+      role: "composer"
+  language: "French"
+  country: "France"
+  first_published: "undated"
+  type: "ephemera"
+  has_dictionary: "no"
+  relations: []
+  editions:
+    - year: "undated"
+      place: null
+      publisher: null
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/2059210/data_sounds_http___imslp_org_wiki_Le_Langage_des_Fleurs__Op_261__Schubert__Camille_"
+          format: "scans"
+          verified: true
+          holding_library: "IMSLP"
+          check_note: "[V] Europeana Record API 2026-12-11; found in the browser sweep of Europeana search results"
+  links: []
+  notes: null
+  sources:
+    - "manual-link-check-results.tsv"
+- id: "saint-aubin-langage-des-fleurs-bouquet-symbolique"
+  title: "Le Langage des fleurs, bouquet symbolique, hommage aux dames"
+  authors:
+    - name: "B. de Saint-Aubin"
+      role: "author and composer"
+  language: "French"
+  country: "France"
+  first_published: "1858"
+  type: "ephemera"
+  has_dictionary: "likely"
+  relations: []
+  editions:
+    - year: "1858"
+      place: null
+      publisher: null
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/794/ark__12148_bpt6k54364053"
+          format: "scans+ocr"
+          verified: true
+          holding_library: "Bibliothèque nationale de France (Gallica)"
+          check_note: "[V] Europeana Record API 2026-12-11; found in the browser sweep of Europeana search results"
+  links: []
+  notes: null
+  sources:
+    - "manual-link-check-results.tsv"
+- id: "lenguaje-de-las-flores-ramillete-musical-1866"
+  title: "El lenguaje de las flores: ramillete musical para piano"
+  authors: []
+  language: "Spanish"
+  country: "Spain"
+  first_published: "1866"
+  type: "ephemera"
+  has_dictionary: "no"
+  relations: []
+  editions:
+    - year: "1866"
+      place: null
+      publisher: null
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/2022717/bnesearch_detalle_bdh0000166603"
+          format: "scans"
+          verified: true
+          holding_library: "Biblioteca Nacional de España"
+          check_note: "[V] Europeana Record API 2026-12-11; found in the browser sweep of Europeana search results. Includes a poem"
+  links: []
+  notes: null
+  sources:
+    - "manual-link-check-results.tsv"
+- id: "jacinto-de-oriente-lenguaje-de-las-flores-1897"
+  title: "Jacinto de Oriente: Lenguaje de las flores, álbum de baile para piano"
+  authors: []
+  language: "Spanish"
+  country: "Spain"
+  first_published: "1897"
+  type: "ephemera"
+  has_dictionary: "no"
+  relations: []
+  editions:
+    - year: "1897"
+      place: null
+      publisher: null
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/2022717/bnesearch_detalle_bdh0000058495"
+          format: "scans"
+          verified: true
+          holding_library: "Biblioteca Nacional de España"
+          check_note: "[V] Europeana Record API 2026-12-11; found in the browser sweep of Europeana search results"
+  links: []
+  notes: null
+  sources:
+    - "manual-link-check-results.tsv"
