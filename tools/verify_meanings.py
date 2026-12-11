@@ -16,6 +16,7 @@ Outputs:
     uv run --group data python tools/verify_meanings.py
 """
 import csv
+import hashlib
 import json
 import re
 import sys
@@ -108,6 +109,24 @@ def parse_claims(text):
             if len(sub) > 1:
                 claims.append((alias, sub))
     return claims
+
+
+MANUAL = ROOT / "kb/data/meanings_manual.csv"
+
+
+def claim_key(emblem_id, source_id, claim):
+    """Stable id for one claim, so verdicts can be committed without Elliott's wording."""
+    return hashlib.sha1(f"{emblem_id}|{source_id}|{claim}".encode()).hexdigest()[:12]
+
+
+def load_manual():
+    """Verdicts checked by eye against the scans (kb/data/meanings_manual.csv):
+    yes = printed as claimed; variant = printed with different wording (text_as_printed);
+    no = not in this source; unclear = ignored.
+    A `yes` with no text_as_printed keeps the claim's wording."""
+    if not MANUAL.exists():
+        return {}
+    return {r["claim_key"]: r for r in csv.DictReader(open(MANUAL, encoding="utf-8"))}
 
 
 def load_common_names():
@@ -291,6 +310,7 @@ def main():
 
     rows = list(csv.DictReader(open(ROOT / "data/derived/elliott_table2.csv", encoding="utf-8")))
     synonyms = load_synonyms(rows)
+    manual = load_manual()
     common = load_common_names()
     from fetch_wikidata_names import taxa  # noqa: E402
     lang_of = {s["id"]: s["language"] for s in yaml.safe_load((ROOT / "kb/seed/sources.yaml").read_text())}
@@ -347,6 +367,18 @@ def main():
                 "url": cp.url(page) if cp else "", "method": method,
                 "ocr_context": best.get("context", "").strip(),
             }
+            rec["claim_key"] = claim_key(rec["emblem_id"], sid, claim)
+            m = manual.get(rec["claim_key"])
+            if m and m["verdict"] in ("yes", "variant", "no"):
+                rec["status"] = "rejected" if m["verdict"] == "no" else "verified"
+                if m["verdict"] != "no":
+                    meta = next((c for c in copies_meta.get(sid, []) if str(c["id"]) == m["copy"]), {})
+                    rec.update({"name_as_printed": m["name_as_printed"], "text": m["text_as_printed"] or claim,
+                                "copy": m["copy"], "edition": meta.get("edition", ""),
+                                "same_edition": meta.get("same_edition", ""), "scan_page": m.get("scan_page", ""),
+                                "printed_page": m["printed_page"], "url": m["url"], "score": 100.0,
+                                "method": f"manual ({m['verdict']}; {m['checked_by']}, {m['checked_on']})"})
+                status = rec["status"]
             report.append(rec)
             if status == "verified":
                 verified.append({k: rec[k] for k in (

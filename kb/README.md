@@ -36,7 +36,7 @@ How `verify_meanings.py` works:
 
 A hand check of a random sample of 40 verified claims found no clear errors, after requiring that short meanings sit within 40 characters of the name.
 
-Status (2026-12-11): 4,268 of 4,871 claims are verified (88%). Pages set in two columns (La Tour, Delachénaye, Bourne) are rebuilt as rows from the OCR word coordinates. French and older English plant names come from Wikidata common names, looked up by Elliott's Latin identifications (`tools/fetch_wikidata_names.py`, local).
+Status (2026-12-11): 4,291 of 4,871 claims are verified (88%). Pages set in two columns (La Tour, Delachénaye, Bourne) are rebuilt as rows from the OCR word coordinates. French and older English plant names come from Wikidata common names, looked up by Elliott's Latin identifications (`tools/fetch_wikidata_names.py`, local).
 
 | Source | Verified / claims | Notes |
 |---|---|---|
@@ -52,7 +52,9 @@ Status (2026-12-11): 4,268 of 4,871 claims are verified (88%). Pages set in two 
 | Delachénaye 1811 | 152 / 184 | |
 | La Tour [1819] | 201 / 250 | |
 | Bourne 1833 | 40 / 72 | index table OCR is poor |
-| Hooper 1844 | 438 / 461 | Google Books PDF, downloaded by hand into `data/sources/` (CAPTCHA); its text layer has no word spaces, so it is matched on letters only |
+| Hooper 1844 | 461 / 461 | Google Books PDF, downloaded by hand into `data/sources/` (CAPTCHA); its text layer has no word spaces, so it is matched on letters only |
+
+Verdicts checked by eye are kept in `kb/data/meanings_manual.csv`, keyed by a hash of the claim, so Elliott's wording is not committed. Verdicts are yes, variant (with the printed wording), no, or unclear. `tools/verify_meanings.py` applies them. The 23 Hooper claims the matcher missed were checked against the page images this way. For the remaining 580, `tools/make_meaning_review.py` writes Claude Desktop prompts in batches of 40 to `data/derived/meaning-review/` (local, since they quote Elliott). `--apply` reads the replies back from `results/*.tsv`. Re-run `verify_meanings.py` and `kb/build.py` afterwards.
 
 Random samples were checked by hand: 40 English, 30 French and 30 Hooper verified claims. None showed a clear error, and only one French claim looked doubtful.
 

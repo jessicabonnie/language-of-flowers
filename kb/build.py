@@ -132,7 +132,7 @@ class Builder:
                                 (plant_id, slug(r["headword"])))
         if Path(verification_csv).exists():
             for r in csv.DictReader(open(verification_csv, encoding="utf-8")):
-                if r["status"] != "verified":
+                if r["status"] not in ("verified", "rejected"):
                     self.add_claim(r, verified=False)
                     n += 1
         return n
