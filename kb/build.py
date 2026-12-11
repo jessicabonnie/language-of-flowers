@@ -4,9 +4,12 @@
     uv run python kb/build.py                    # -> data/kb.sqlite
     uv run python kb/build.py --db /tmp/kb.sqlite --elliott path/to/elliott_table2.csv
 
-The Elliott (2013) Table 2 extraction (tools/extract_elliott_table2.py) is in
-copyright and is read from data/derived/ if present; without it the database holds
-only the committed seeds (sources, combinations, grammar rules).
+Meanings come from two places:
+  kb/data/meanings_verified.csv  committed: claims verified against the original
+                                 public-domain sources (tools/verify_meanings.py)
+  data/derived/                  local only (in copyright): Elliott (2013) Table 2, used
+                                 for his Latin identifications and for the claims not yet
+                                 verified, which are loaded with verified_original = 0
 """
 import argparse
 import csv
@@ -87,32 +90,51 @@ class Builder:
                  s.get("publisher"), s["language"], s.get("catalogue_id"), s.get("notes")))
             self.sources[s["short_name"]] = (s["id"], s["language"])
 
-    def load_elliott(self, path):
+    def language_of(self, source_id):
+        return self.db.execute("SELECT language FROM source WHERE id=?", (source_id,)).fetchone()[0]
+
+    def add_claim(self, r, verified):
+        self.ensure_emblem(r["emblem_id"], r["headword"])
+        if r.get("name_as_printed"):
+            self.db.execute("INSERT OR IGNORE INTO emblem_name(emblem_id, name, kind, source_id)"
+                            " VALUES (?,?,?,?)", (r["emblem_id"], r["name_as_printed"], "as-printed", r["source_id"]))
+        page = r.get("printed_page") or (f"scan n{r['scan_page']}" if r.get("scan_page") else "")
+        self.db.execute(
+            "INSERT INTO meaning(emblem_id, source_id, text, language, via, locator, url, verified_original, notes)"
+            " VALUES (?,?,?,?,?,?,?,?,?)",
+            (r["emblem_id"], r["source_id"], r["text"], self.language_of(r["source_id"]),
+             "original" if verified else "elliott-2013-table2",
+             f"{r['copy']}, p. {page}" if verified and page else (r["copy"] if verified else None),
+             r["url"] if verified else None, int(verified),
+             f"{r['edition']}; match {r['score']} ({r['method']})" if verified
+             else f"unverified ({r['status']}); Elliott 2013 Table 2"))
+
+    def load_verified(self, path):
+        rows = list(csv.DictReader(open(path, encoding="utf-8")))
+        for r in rows:
+            self.add_claim(r, verified=True)
+        return len(rows)
+
+    def load_elliott_local(self, table_csv, verification_csv):
+        """Local only: Elliott's identifications, and claims not yet verified."""
         n = 0
-        with open(path, encoding="utf-8") as f:
-            for r in csv.DictReader(f):
-                eid = slug(r["headword"])
+        if Path(table_csv).exists():
+            for r in csv.DictReader(open(table_csv, encoding="utf-8")):
                 ident = r["elliott_identification"].strip()
-                plant_id = slug(ident) if ident else None
-                if plant_id:
-                    self.db.execute(
-                        "INSERT OR IGNORE INTO plant(id, scientific_name, identification_by, confidence)"
-                        " VALUES (?,?,?,?)", (plant_id, ident, "elliott-2013", confidence(ident)))
-                self.ensure_emblem(eid, r["headword"])
-                if plant_id:
-                    self.db.execute("UPDATE emblem SET plant_id=? WHERE id=? AND plant_id IS NULL",
-                                    (plant_id, eid))
-                source_id, lang = self.sources[r["source"]]
-                text, qualifier = split_qualifiers(r["meaning"])
-                for alias in re.findall(r"\bas ([A-Z][^,;\]]+)", qualifier or ""):
-                    self.db.execute("INSERT OR IGNORE INTO emblem_name(emblem_id, name, kind, source_id)"
-                                    " VALUES (?,?,?,?)", (eid, alias.strip(" “”\""), "as-printed", source_id))
+                if not ident:
+                    continue
+                plant_id = slug(ident)
                 self.db.execute(
-                    "INSERT INTO meaning(emblem_id, source_id, text, qualifier, language, via, notes)"
-                    " VALUES (?,?,?,?,?,?,?)",
-                    (eid, source_id, text, qualifier, lang, "elliott-2013-table2",
-                     f"Elliott 2013 Table 2, PDF p.{r['pdf_page']}"))
-                n += 1
+                    "INSERT OR IGNORE INTO plant(id, scientific_name, identification_by, confidence)"
+                    " VALUES (?,?,?,?)", (plant_id, ident, "elliott-2013", confidence(ident)))
+                self.ensure_emblem(slug(r["headword"]), r["headword"])
+                self.db.execute("UPDATE emblem SET plant_id=? WHERE id=? AND plant_id IS NULL",
+                                (plant_id, slug(r["headword"])))
+        if Path(verification_csv).exists():
+            for r in csv.DictReader(open(verification_csv, encoding="utf-8")):
+                if r["status"] != "verified":
+                    self.add_claim(r, verified=False)
+                    n += 1
         return n
 
     def load_combinations(self):
@@ -147,7 +169,8 @@ class Builder:
                  int(g.get("renderable", True)), g["quote"], g.get("via"), g.get("notes")))
 
 
-def build(db_path, elliott_csv=None):
+def build(db_path, elliott_csv=None, verified_csv=KB / "data/meanings_verified.csv",
+          verification_csv=None):
     db_path = Path(db_path)
     db_path.parent.mkdir(parents=True, exist_ok=True)
     if db_path.exists():
@@ -156,17 +179,14 @@ def build(db_path, elliott_csv=None):
     db.executescript((KB / "schema.sql").read_text())
     b = Builder(db)
     b.load_sources()
-    n = 0
-    if elliott_csv and Path(elliott_csv).exists():
-        n = b.load_elliott(elliott_csv)
-    else:
-        print(f"note: {elliott_csv} not found; building seeds only", file=sys.stderr)
+    v = b.load_verified(verified_csv) if verified_csv and Path(verified_csv).exists() else 0
+    n = b.load_elliott_local(elliott_csv, verification_csv) if elliott_csv else 0
     b.load_combinations()
     b.load_grammar()
     db.commit()
     counts = {t: db.execute(f"SELECT count(*) FROM {t}").fetchone()[0]
               for t in ("source", "plant", "emblem", "meaning", "combination_member", "grammar_rule")}
-    print(f"{db_path}: {counts} (elliott rows: {n})", file=sys.stderr)
+    print(f"{db_path}: {counts} (verified: {v}, unverified local: {n})", file=sys.stderr)
     return db
 
 
@@ -174,5 +194,10 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--db", default=ROOT / "data/kb.sqlite")
     ap.add_argument("--elliott", default=ROOT / "data/derived/elliott_table2.csv")
+    ap.add_argument("--verification", default=ROOT / "data/derived/verification.csv")
+    ap.add_argument("--verified-only", action="store_true", help="ignore local Elliott data")
     a = ap.parse_args()
-    build(a.db, a.elliott)
+    if a.verified_only:
+        build(a.db)
+    else:
+        build(a.db, a.elliott, verification_csv=a.verification)

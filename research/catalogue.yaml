@@ -12588,26 +12588,48 @@
   sources:
     - "ephemera-periodicals-and-bibliographies.md"
 - id: "bourne-flores-poetici"
-  title: "Flores Poetici"
+  title: "Flores Poetici: The Florist's Manual"
   authors:
-    - name: "H. Bourne"
+    - name: "Hermon Bourne"
       role: "author"
   language: "English"
-  country: "United Kingdom"
+  country: "United States"
   first_published: "1833"
   type: "book"
-  has_dictionary: "likely"
+  has_dictionary: "yes"
   relations: []
   editions:
     - year: "1833"
-      place: null
-      publisher: null
-      note: "not-found-online."
-      copies: []
+      place: "Boston; New York"
+      publisher: "Munroe and Francis; Charles S. Francis"
+      note: "Has an 'Index to Coloured Flowers' with flower, genus, meaning and page."
+      copies:
+        - repository: "Internet Archive"
+          url: "https://archive.org/details/florespoetici00bour"
+          format: "scans+ocr"
+          verified: true
+          holding_library: "Chicago Botanic Garden (also BHL bibliography 213179)"
+        - repository: "Internet Archive"
+          url: "https://archive.org/details/floristsmanual00bost"
+          format: "scans+ocr"
+          verified: true
+          holding_library: "Library of Congress"
+          check_note: "title leaf may be missing"
+        - repository: "HathiTrust"
+          url: "https://babel.hathitrust.org/cgi/pt?id=nyp.33433006561470"
+          format: "scans"
+          verified: true
+          holding_library: "New York Public Library"
+        - repository: "Google Books"
+          url: "https://books.google.com/books?id=vTNEAAAAYAAJ"
+          format: "scans"
+          verified: true
+          holding_library: "New York Public Library"
   links: []
-  notes: "not-found-online. Cited in ephemera file section 4d #19 [Elliott]. One of the 13 sources compared in Elliott 2013 Table 2."
+  notes: "Published in Boston, not London (research/missing-sources-search.md). One of the 13 sources compared in Elliott 2013 Table 2."
   sources:
     - "ephemera-periodicals-and-bibliographies.md"
+    - "missing-sources-search.md"
 - id: "hooper-ladies-handbook-london"
   title: "The Ladies' Hand-book of the Language of Flowers (reissued as The Language of Flowers, and Alphabet of Floral Emblems)"
   authors:
@@ -12626,13 +12648,25 @@
     - year: "1844"
       place: "London"
       publisher: "H. G. Clarke"
-      note: "not-found-online."
-      copies: []
+      note: "Edited by 'L. H.'; 59 pp."
+      copies:
+        - repository: "Google Books"
+          url: "https://books.google.com/books?id=qeZhAAAAcAAJ"
+          format: "scans"
+          verified: "unknown"
+          holding_library: "British Library"
+          check_note: "full view per search; downloads behind a CAPTCHA, so the title page was not seen"
     - year: "1849"
       place: "London"
       publisher: "T. Noble"
-      note: "not-found-online. Reissued as 'The Language of Flowers, and Alphabet of Floral Emblems'."
-      copies: []
+      note: "Reissued as 'The Language of Flowers, and Alphabet of Floral Emblems'; stereotype reprint of 1844, 59 pp."
+      copies:
+        - repository: "National Diet Library (Japan)"
+          url: "https://dl.ndl.go.jp/pid/3947838"
+          format: "scans"
+          verified: true
+          holding_library: "National Diet Library"
+          check_note: "42 images, IIIF manifest; no OCR"
   links: []
   notes: "not-found-online. Cited in ephemera file section 4d #24 [Elliott]. 'Hooper 1844' is one of the 13 sources in Elliott 2013 Table 2."
   sources:
@@ -12713,12 +12747,18 @@
   relations: []
   editions:
     - year: "1861"
-      place: null
+      place: "London"
       publisher: "Burns & Lambert"
-      note: "not-found-online."
-      copies: []
+      note: "No scan found; a full third-party transcription survives in the Wayback Machine."
+      copies:
+        - repository: "Wayback Machine (Catholic Cornucopia transcription, 2019)"
+          url: "http://web.archive.org/web/20241005070112/https://www.cathcorn.org/clof/"
+          format: "etext"
+          verified: true
+          holding_library: null
+          check_note: "transcription, not a facsimile; the site claims copyright in its online edition"
   links: []
-  notes: "not-found-online. Cited in ephemera file section 4d #35 [Elliott]. 'Catholic LoF 1861' is one of the 13 sources in Elliott 2013 Table 2."
+  notes: "Scan not found online. Cited in ephemera file section 4d #35 [Elliott]. 'Catholic LoF 1861' is one of the 13 sources in Elliott 2013 Table 2."
   sources:
     - "ephemera-periodicals-and-bibliographies.md"
 - id: "klickmann-language-of-flowers-journal"

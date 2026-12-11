@@ -47,5 +47,5 @@ Two strands:
 - Research agents produced the `research/*.md` files. Next steps:
   1. Merge the four catalogue files into a single `research/catalogue.md` (or YAML/CSV for the knowledge base), following the convention above.
   2. Paste the results of the Claude Desktop browser check back into the catalogue.
-- The meanings knowledge base is started: 4,433 meanings from Elliott's Table 2, 5 combination and arrangement emblems, and 23 grammar rules. Next steps are in `kb/README.md` under "Not done yet".
+- **Meanings knowledge base:** 3,494 meaning claims are verified against the original 19th-century scans and committed in `kb/data/meanings_verified.csv`. It also has 5 combination and arrangement emblems and 23 grammar rules. Elliott 2013 is used only locally, as an index. Next steps are in `kb/README.md` under "Not done yet".
 - No app code yet. Start at milestone M0/M1 in `research/app-architecture.md`.

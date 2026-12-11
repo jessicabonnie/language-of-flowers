@@ -8,8 +8,8 @@ The catalogue merges four research reports: `american-books.md`, `british-books.
 
 ## Summary
 
-- Works: **355**; editions: **551**; online copies: **803** (587 verified).
-- Works with no copy online (`not-found-online`): **38**.
+- Works: **355**; editions: **551**; online copies: **810** (593 verified).
+- Works with no copy online (`not-found-online`): **35**.
 - Relations: adaptation-of 10, cites 15, plagiarism-of 1, related-to 28, translation-of 6.
 
 | Type | Works |
@@ -41,9 +41,9 @@ The catalogue merges four research reports: `american-books.md`, `british-books.
 
 | has_dictionary | Works |
 |---|---|
-| yes | 131 |
+| yes | 132 |
 | partial | 19 |
-| likely | 29 |
+| likely | 28 |
 | no | 104 |
 | unknown | 72 |
 
@@ -110,7 +110,7 @@ All works, sorted by first-publication year. Undated works come last.
 | 1832 | [Flora's Interpreter; or, The American Book of Flowers and Sentiments (later Flora's Interpreter, and Fortuna Flora)](#hale-floras-interpreter) | Sarah Josepha Hale | English | book | 17 | yes |
 | 1832 | [Les Fleurs emblématiques: étrennes des anniversaires](#leneveux-fleurs-emblematiques) | Louise Leneveux | French | book | 1 | yes |
 | 1832 | [Nouveau langage des fleurs, ou Parterre de Flore](#martin-nouveau-langage-parterre-de-flore) | Louis-Aimé Martin (attributed) | French | book | 1 | yes |
-| 1833 | [Flores Poetici](#bourne-flores-poetici) | H. Bourne | English | book | 0 | likely |
+| 1833 | [Flores Poetici: The Florist's Manual](#bourne-flores-poetici) | Hermon Bourne | English | book | 1 | yes |
 | 1833 | [The Moral of Flowers](#hey-moral-of-flowers) | Rebecca Hey | English | book | 3 | no |
 | 1834 | [Die Blumensprache oder der Blumen höhere Deutung, nebst religiösen Naturbetrachtungen](#eith-blumensprache-hohere-deutung) | Gabriel Eith (editor) | German | book | 1 | yes |
 | 1834 | [Flora Poetica: or, Poetry on Flowers](#willcocks-flora-poetica) | T. Willcocks (compiler) | English | book | 1 | unknown |
@@ -159,7 +159,7 @@ All works, sorted by first-publication year. Undated works come last.
 | 1844 | [Language of Flowers (waltzes)](#lanner-language-of-flowers-waltzes) | Joseph Lanner (composer) | English | ephemera | 2 | no |
 | 1844 | [The Bouquet: containing the Language of Flowers and their Poetic Sentiments / The Bouquet: containing the Poetry and Language of Flowers](#bouquet-language-of-flowers-boston) | Benjamin Bradley (attributed); Samuel N. Dickinson (attributed); a Lady (pseudonym) | English | book | 3 | likely |
 | 1844 | [The Flower Vase; containing the Language of Flowers and their Poetic Sentiments](#mayo-flower-vase) | Sarah Carter Edgarton Mayo | English | book | 4 | yes |
-| 1844 | [The Ladies' Hand-book of the Language of Flowers (reissued as The Language of Flowers, and Alphabet of Floral Emblems)](#hooper-ladies-handbook-london) | Lucy Hooper | English | book | 0 | likely |
+| 1844 | [The Ladies' Hand-book of the Language of Flowers (reissued as The Language of Flowers, and Alphabet of Floral Emblems)](#hooper-ladies-handbook-london) | Lucy Hooper | English | book | 2 | likely |
 | 1844 | [The Language and Poetry of Flowers (Mayo)](#mayo-language-and-poetry-of-flowers-1844) | Sarah Carter Edgarton Mayo | English | book | 0 | unknown |
 | 1844 | [Un souvenir pour 1844: l'emblème des couleurs, des fleurs...](#cihm-souvenir-pour-1844) |  | French | book | 1 | unknown |
 | 1845 | [American Wild Flowers in their Native Haunts](#embury-american-wild-flowers) | Emma C. Embury | English | book | 1 | no |
@@ -234,7 +234,7 @@ All works, sorted by first-publication year. Undated works come last.
 | 1860 | [Rimmel's Almanack of the Language of Flowers](#rimmel-almanack) | Eugène Rimmel | English | ephemera | 1 | likely |
 | [1860] | [The Language and Poetry of Flowers (Routledge)](#routledge-language-and-poetry-of-flowers) | G. Routledge and Sons (publisher) | English | book | 1 | yes |
 | 1861 | [Il linguaggio dei fiori: loro valore simbolico ed impiego loro per l'espressione dei proprii pensieri](#zaccone-linguaggio-dei-fiori-1861) | Pierre Zaccone | Italian | book | 1 | yes |
-| 1861 | [The Catholic Language of Flowers](#gumley-house-catholic-language-of-flowers) | Young Ladies of Gumley House | English | book | 0 | yes |
+| 1861 | [The Catholic Language of Flowers](#gumley-house-catholic-language-of-flowers) | Young Ladies of Gumley House | English | book | 1 | yes |
 | 1862 | [The Golden Wheel Dream-Book and Fortune-Teller... and a Complete Language and Signification of the Flowers](#fontaine-golden-wheel-dream-book) | Felix Fontaine | English | book | 1 | yes |
 | 1864 | [Il linguaggio dei fiori... preceduto da una introduzione di Pietro Zaccone](#zaccone-linguaggio-dei-fiori-trieste-1864) | Pietro Zaccone (introduction) | Italian | book | 1 | yes |
 | 1864 | [Il nuovo linguaggio de' fiori pel gentil sesso, col dizionario delle piante, loro emblemi e significati](#nuovo-linguaggio-gentil-sesso) |  | Italian | book | 1 | yes |
@@ -1309,17 +1309,21 @@ Editions:
   - <https://doi.org/10.5962/bhl.title.160284> - Biodiversity Heritage Library, scans, unverified (BHL DOI from Europeana/BHL metadata; not fetched (BHL blocks scripts). Usually the same scan as the IA copy)
 
 <a id="bourne-flores-poetici"></a>
-### Flores Poetici (1833)
+### Flores Poetici: The Florist's Manual (1833)
 
-- **Authors:** H. Bourne
-- **Language:** English; **Country:** United Kingdom
-- **Dictionary:** likely; **id:** `bourne-flores-poetici`
-- **Notes:** not-found-online. Cited in ephemera file section 4d #19 [Elliott]. One of the 13 sources compared in Elliott 2013 Table 2.
-- **Sources:** `ephemera-periodicals-and-bibliographies.md`
+- **Authors:** Hermon Bourne
+- **Language:** English; **Country:** United States
+- **Dictionary:** yes; **id:** `bourne-flores-poetici`
+- **Notes:** Published in Boston, not London (research/missing-sources-search.md). One of the 13 sources compared in Elliott 2013 Table 2.
+- **Sources:** `ephemera-periodicals-and-bibliographies.md`, `missing-sources-search.md`
 
 Editions:
 
-- **1833**. not-found-online.
+- **1833, Boston; New York, Munroe and Francis; Charles S. Francis**. Has an 'Index to Coloured Flowers' with flower, genus, meaning and page.
+  - <https://archive.org/details/florespoetici00bour> - Internet Archive, Chicago Botanic Garden (also BHL bibliography 213179), scans+ocr, verified
+  - <https://archive.org/details/floristsmanual00bost> - Internet Archive, Library of Congress, scans+ocr, verified (title leaf may be missing)
+  - <https://babel.hathitrust.org/cgi/pt?id=nyp.33433006561470> - HathiTrust, New York Public Library, scans, verified
+  - <https://books.google.com/books?id=vTNEAAAAYAAJ> - Google Books, New York Public Library, scans, verified
 
 <a id="hey-moral-of-flowers"></a>
 ### The Moral of Flowers (1833)
@@ -2077,8 +2081,10 @@ Editions:
 
 Editions:
 
-- **1844, London, H. G. Clarke**. not-found-online.
-- **1849, London, T. Noble**. not-found-online. Reissued as 'The Language of Flowers, and Alphabet of Floral Emblems'.
+- **1844, London, H. G. Clarke**. Edited by 'L. H.'; 59 pp.
+  - <https://books.google.com/books?id=qeZhAAAAcAAJ> - Google Books, British Library, scans, unchecked (full view per search; downloads behind a CAPTCHA, so the title page was not seen)
+- **1849, London, T. Noble**. Reissued as 'The Language of Flowers, and Alphabet of Floral Emblems'; stereotype reprint of 1844, 59 pp.
+  - <https://dl.ndl.go.jp/pid/3947838> - National Diet Library (Japan), National Diet Library, scans, verified (42 images, IIIF manifest; no OCR)
 
 <a id="mayo-language-and-poetry-of-flowers-1844"></a>
 ### The Language and Poetry of Flowers (Mayo) (1844)
@@ -3120,12 +3126,13 @@ Editions:
 - **Authors:** Young Ladies of Gumley House
 - **Language:** English; **Country:** United Kingdom
 - **Dictionary:** yes; **id:** `gumley-house-catholic-language-of-flowers`
-- **Notes:** not-found-online. Cited in ephemera file section 4d #35 [Elliott]. 'Catholic LoF 1861' is one of the 13 sources in Elliott 2013 Table 2.
+- **Notes:** Scan not found online. Cited in ephemera file section 4d #35 [Elliott]. 'Catholic LoF 1861' is one of the 13 sources in Elliott 2013 Table 2.
 - **Sources:** `ephemera-periodicals-and-bibliographies.md`
 
 Editions:
 
-- **1861, Burns & Lambert**. not-found-online.
+- **1861, London, Burns & Lambert**. No scan found; a full third-party transcription survives in the Wayback Machine.
+  - <http://web.archive.org/web/20241005070112/https://www.cathcorn.org/clof/> - Wayback Machine (Catholic Cornucopia transcription, 2019), etext, verified (transcription, not a facsimile; the site claims copyright in its online edition)
 
 <a id="fontaine-golden-wheel-dream-book"></a>
 ### The Golden Wheel Dream-Book and Fortune-Teller... and a Complete Language and Signification of the Flowers (1862)

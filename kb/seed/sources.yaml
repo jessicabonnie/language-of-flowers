@@ -35,12 +35,14 @@
 
 - id: bourne-1833
   short_name: "Bourne"
-  author: "H. Bourne"
-  title: "Flores Poetici"
+  author: "Hermon Bourne"
+  title: "Flores Poetici: The Florist's Manual"
   year: "1833"
+  place: "Boston"
+  publisher: "Munroe and Francis"
   language: en
   catalogue_id: bourne-flores-poetici
-  notes: "Not found online (see catalogue)."
+  notes: "American, not British (research/missing-sources-search.md)."
 
 - id: hooper-1844
   short_name: "Hooper"

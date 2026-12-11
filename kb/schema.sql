@@ -68,7 +68,8 @@ CREATE TABLE meaning (
     polarity           TEXT NOT NULL DEFAULT 'unreviewed'
                        CHECK (polarity IN ('positive', 'negative', 'neutral', 'mixed', 'unreviewed')),
     via                TEXT NOT NULL,     -- 'elliott-2013-table2', 'direct', ...
-    locator            TEXT,              -- page in the original, if checked
+    locator            TEXT,              -- copy and page in the original, if checked
+    url                TEXT,              -- link to the scan page that attests it
     verified_original  INTEGER NOT NULL DEFAULT 0,  -- 1 once checked against the original scan
     notes              TEXT
 );

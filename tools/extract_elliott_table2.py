@@ -134,7 +134,29 @@ def extract(pdf_path):
     return rows
 
 
+def cross_references(pdf_path):
+    """Elliott's list of alternative names after the table: 'Achillea, see Milfoil; ...'."""
+    refs = []
+    with pdfplumber.open(pdf_path) as pdf:
+        for page in pdf.pages:
+            text = page.extract_text() or ""
+            if "Achillea, see Milfoil" in text:
+                body = text[text.index("Achillea, see Milfoil"):]
+                body = re.sub(r"\s*\n\s*", " ", body)
+                for name, target in re.findall(r"([^;]+?), see ([^;]+)", body):
+                    refs.append({"name": name.strip(), "see": target.strip().rstrip(".")})
+    return refs
+
+
 def main(pdf_path, out_path):
+    refs = cross_references(pdf_path)
+    if refs:
+        ref_path = Path(out_path).with_name("elliott_crossrefs.csv")
+        with open(ref_path, "w", newline="", encoding="utf-8") as f:
+            w = csv.DictWriter(f, fieldnames=["name", "see"])
+            w.writeheader()
+            w.writerows(refs)
+        print(f"{len(refs)} cross-references -> {ref_path}", file=sys.stderr)
     rows = extract(pdf_path)
     Path(out_path).parent.mkdir(parents=True, exist_ok=True)
     with open(out_path, "w", newline="", encoding="utf-8") as f:

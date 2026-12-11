@@ -8,18 +8,51 @@ uv run pytest                        # interpreter tests (no copyrighted data ne
 ```
 
 ## Where the data comes from
+- **`kb/data/meanings_verified.csv`** (committed) holds meaning claims checked against the original 19th-century books, which are public domain.
+  - Each row gives the source, the meaning as printed, the digitized copy, the scan page and a link to it.
+  - These are the knowledge base's primary data.
 - **`kb/seed/*.yaml`** (committed):
-  - **`sources.yaml`:** the historical works.
+  - **`sources.yaml`:** the sources.
+  - **`source_copies.yaml`:** which digitized copy of each source is checked.
   - **`combinations.yaml`:** multi-flower emblems.
   - **`grammar_rules.yaml`:** presentation rules, quoted from the 19th-century books.
-- **Brent Elliott (2013), Table 2** (*not committed*). It compares 13 sources' meanings for about 830 plant headwords, 1811–1880s.
-  - The paper is in copyright, so the PDF and its extraction stay in `data/` (gitignored).
-  - To rebuild it on a new machine: download the paper (RHS Occasional Papers from the RHS Lindley Library, vol. 10, via the Wayback Machine). Save it as `data/sources/elliott-2013-victorian-language-of-flowers.pdf`, then run:
-    ```sh
-    uv run python tools/extract_elliott_table2.py data/sources/elliott-2013-victorian-language-of-flowers.pdf data/derived/elliott_table2.csv
-    uv run python kb/build.py
-    ```
-  - The meanings themselves come from public-domain 19th-century books (linked in `research/catalogue.yaml`). Rows marked `verified_original = 1` have been checked against those scans, and can eventually be committed independently of Elliott.
+- **Brent Elliott (2013), Table 2** (local only, in copyright). It was the index for verification: it says which source gives which meaning for about 830 plants.
+  - Its Latin identifications, and the claims not yet verified, load into a local build with `verified_original = 0`.
+  - `uv run python kb/build.py --verified-only` builds from committed data alone.
+
+### Verifying against the originals
+```sh
+uv run python tools/fetch_source_texts.py        # OCR / transcriptions -> data/source-texts/
+uv run python tools/extract_elliott_table2.py data/sources/elliott-2013-victorian-language-of-flowers.pdf data/derived/elliott_table2.csv
+uv run python tools/verify_meanings.py           # -> kb/data/meanings_verified.csv (+ data/derived/verification.csv)
+uv run python kb/build.py
+```
+How `verify_meanings.py` works:
+1. **Split each cell into claims.** For example, "Sourness of temper; as Barberry tree, Sharpness" becomes two claims, each under its printed name.
+2. **First pass, name then meaning.** It looks for the plant name (or a synonym from Elliott's cross-references and shared identifications), then the meaning printed right beside it.
+3. **Second pass, meaning then name.** It finds the meaning, then checks the name printed next to it against our names or Elliott's Latin genus. This catches French names (acanthe/acanthus) and renamed entries.
+4. **Matching tolerance.** The matching allows for OCR errors, missing accents and the long s (ſ).
+5. **Thresholds.** A score of 90 or more counts as `verified`, and 75–89 as `probable` (not committed).
+
+A hand check of a random sample of 40 verified claims found no clear errors, after requiring that short meanings sit within 40 characters of the name.
+
+Status (2026-12-11): 3,494 of 4,871 claims are verified.
+
+| Source | Verified / claims | Notes |
+|---|---|---|
+| Phillips 1825 | 297 / 306 | |
+| Miller 1847 | 96 / 103 | 1855 printing |
+| Tyas 1853 | 300 / 334 | 1869 and 1841 printings |
+| Tyas 1869 | 78 / 82 | |
+| Greenaway 1884 | 692 / 739 | Gutenberg text |
+| Ward Lock c.1877 | 511 / 556 | |
+| New York *Language and Poetry of Flowers* | 658 / 765 | 1878 and 1884 Hurst issues |
+| Ingram 1869 | 499 / 760 | essay format; many meanings sit in prose |
+| Catholic 1861 | 248 / 259 | third-party transcription (Wayback Machine); no scan found |
+| Bourne 1833 | 28 / 72 | index table OCR is poor |
+| La Tour [1819] | 80 / 250 | two-column dictionary read out of order by OCR |
+| Delachénaye 1811 | 7 / 184 | long-s text; dictionary format not yet handled |
+| Hooper 1844 | 0 / 461 | scans exist (Google Books, NDL 1849 reissue) but no fetchable OCR |
 
 ## Model
 - **`source`:** a historical work. **Profiles** are sets of sources (e.g. Victorian English, French, Catholic). Meanings are only read within a profile, because sources disagree.
@@ -42,7 +75,13 @@ Two uses:
 - **Image check:** `Reading.render_requirements()` lists what the image must show, because the grammar is visual. Leaves must stay on stems, or the meaning is negated. Heads must be upright, because reversed means "contradicted". Arranged members go in their positions. Particles and the ribbon knot must be visible.
 
 ## Not done yet
-- Elliott's cross-reference list ("Achillea, see Milfoil", PDF p.98) isn't extracted yet. It belongs in `emblem_name` as synonyms.
+- **Remaining claims:**
+  - **La Tour:** pair the two columns of its dictionary using the word positions on the page (hOCR bounding boxes).
+  - **Delachénaye:** work out the layout of its dictionary.
+  - **Hooper:** get the text by hand, or OCR the scans.
+  - **Probable and not-found claims:** check the rest by hand. `data/derived/verification.csv` has a scan link for each.
+- **Plant identifications:** the committed data has none yet, because Elliott's are his work. Identify plants independently, e.g. via Wikidata or POWO by name.
+- **Synonyms:** Elliott's cross-references ("Achillea, see Milfoil") are extracted locally, for matching only.
 - Emblem parsing (colour, part, state) is heuristic (`parse = 'auto'`) and needs review.
 - Several combination members have no meanings of their own yet: `violet-leaves`, plus the particle leaves created by grammar rules.
 - Further combination rules need finding in the primary sources; La Tour and the "Flower Language in Bouquets" section of the c.1877 Ward Lock book are likely places.

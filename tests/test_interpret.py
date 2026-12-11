@@ -25,7 +25,7 @@ MEANINGS = [  # (emblem, source, text) — as in Greenaway 1884 / Phillips 1825
 @pytest.fixture(scope="module")
 def db(tmp_path_factory):
     path = tmp_path_factory.mktemp("kb") / "kb.sqlite"
-    conn = build(path, elliott_csv=None)
+    conn = build(path, elliott_csv=None, verified_csv=None)
     for emblem, source, text in MEANINGS:
         conn.execute("INSERT OR IGNORE INTO emblem(id, headword) VALUES (?, ?)", (emblem, emblem))
         conn.execute("INSERT INTO meaning(emblem_id, source_id, text, language, via) VALUES (?,?,?,?,?)",

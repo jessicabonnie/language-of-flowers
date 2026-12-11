@@ -11,7 +11,7 @@ __pycache__/
 .env.*
 
 # Local data: downloaded scans, OCR text, generated images, databases
-data/
+/data/
 outputs/
 *.sqlite
 *.sqlite3
