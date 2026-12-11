@@ -38,6 +38,11 @@ step "Build the knowledge base"
 uv run python kb/build.py                                              # local: + Elliott ids, unverified claims
 uv run python kb/build.py --verified-only --db data/kb-verified.sqlite # committed data only
 uv run pytest -q
+if curl -sf http://localhost:11434/api/tags >/dev/null; then
+  uv run python -m app.kb.index        # app search index (needs Ollama + bge-m3; embeddings are cached)
+else
+  echo "Ollama is not running: skipped the app search index (uv run python -m app.kb.index)"
+fi
 
 step "Review batches for Claude Desktop (local; they quote Elliott)"
 uv run python tools/make_meaning_review.py

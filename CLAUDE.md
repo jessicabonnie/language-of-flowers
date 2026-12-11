@@ -33,7 +33,7 @@ Two strands:
 - `tools/make_browser_prompt.py`: regenerates `research/manual-link-check-prompt.md` from `link-check.tsv`, listing every unverified link with its context, grouped by site.
 - `kb/`: the meanings knowledge base: schema, seeds, `build.py` and `interpret.py`, which reads whole bouquets, including combinations, arrangements and presentation grammar. See `kb/README.md`.
   - Elliott 2013 Table 2 is extracted by `tools/extract_elliott_table2.py` into `data/derived/` (in copyright, so never commit it).
-- `app/`: planned. See the repo layout and milestones (M0–M6) in `research/app-architecture.md`.
+- `app/`: the bouquet app; status, layout and results are in `app/README.md`. The milestones (M0–M6) are in `research/app-architecture.md`. The KB is built by `kb/build.py` (in place of the plan's `scripts/build_kb.py`) and indexed for search by `python -m app.kb.index`.
 
 ## Conventions
 - **Catalogue merging:** translations and adaptations are separate entries, linked to their original (e.g. Shoberl's English *Language of Flowers* ↔ Charlotte de la Tour's *Le Langage des fleurs*). Merge only true duplicates (the same edition found by different agents). Every entry records its language.
@@ -48,4 +48,5 @@ Two strands:
 - **Catalogue:** `research/catalogue.yaml` (source of truth, 392 works) is rendered to `research/catalogue.md` by `tools/render_catalogue.py`. The Claude Desktop browser check is merged in (`tools/merge_link_check.py`), and its unmatched finds were sorted by `tools/sort_link_check_finds.py`, with each decision in `research/link-check-sorting.md`. Six finds are left for a browser or are out of scope: see that file.
 - **Meanings knowledge base:** 4,291 of 4,871 meaning claims are verified against the original 19th-century scans and committed in `kb/data/meanings_verified.csv`. It also has 5 combination and arrangement emblems and 23 grammar rules. Elliott 2013 is used only locally, as an index. Next steps are in `kb/README.md` under "Not done yet".
 - The remaining 580 unverified claims can be checked later with Claude Desktop (`tools/make_meaning_review.py`). The app can start now on the verified data.
-- No app code yet. Start at milestone M0/M1 in `research/app-architecture.md`.
+- **App:** M1 (retrieval) is done. The M0 benchmark harness is ready, but it must be run on the Apple Silicon Mac (`research/m0-image-benchmark.md`); that run settles the image-model licensing decision. Next is M2: have the LLM extract concepts from the message, retrieve on them, then select (see the M1 results in `app/README.md`).
+- **Embedder:** `bge-m3` via Ollama (multilingual, MIT), so the French meanings are searchable.

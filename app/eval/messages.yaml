@@ -1,0 +1,48 @@
+# Retrieval golden set (M1): messages a user might send, with words that an appropriate
+# historical meaning would contain. A candidate "hits" if its meaning (lowercased) contains any
+# of the `expect` strings. This measures whether retrieval puts sensible options in front of the
+# LLM; the LLM does the final choosing (M2).
+- message: "I'm sorry. Please forgive me."
+  expect: [sorry, sorrow, forgive, regret, penitence, repent, reconcil, pardon, remorse, regrets]
+- message: "I love you."
+  expect: [love]
+- message: "I miss you so much while you are away."
+  expect: [absence, absent, remembrance, forget, regret, think of me, thinking of, longing, oubliez, souvenir]
+- message: "Congratulations on your success!"
+  expect: [success, victory, glory, triumph, merit, reward, distinction]
+- message: "Thank you for everything."
+  expect: [gratitude, thanks, thankful, grateful]
+- message: "Get well soon."
+  expect: [recovery, health, cure, relief, healing, remedy, balm]
+- message: "With deepest sympathy for your loss."
+  expect: [grief, mourning, sorrow, sympathy, consolation, remembrance, death, sadness, melancholy]
+- message: "Happy birthday! Wishing you joy."
+  expect: [joy, happiness, cheerful, good wishes, gaiety, pleasure, felicity, mirth]
+- message: "Will you marry me?"
+  expect: [marriage, conjugal, bridal, matrimony, wedding, fidelity, love]
+- message: "Our friendship means the world to me."
+  expect: [friendship, friend]
+- message: "I am jealous."
+  expect: [jealous]
+- message: "Good luck in your new venture."
+  expect: [luck, success, fortune, hope, enterprise, prosperity]
+- message: "I'm thinking of you."
+  expect: [thinking, thought, remembrance, think of me, pensive]
+- message: "Stay strong. You have so much courage."
+  expect: [courage, strength, fortitude, bravery, perseverance, endurance, energy, force]
+- message: "You are beautiful and I admire you."
+  expect: [beauty, beautiful, admiration, admire, loveliness]
+- message: "Remember me always."
+  expect: [remembrance, forget, memory, remember, oubliez, oubli, souvenir]
+- message: "Be faithful to me, as I am to you."
+  expect: [fidelity, faithful, constancy, "true", loyal, fidélité, constance]
+- message: "I'm hurt and angry that you betrayed me."
+  expect: [deceit, betray, falsehood, treachery, anger, resentment, perfidy, hatred, faithless, inconstancy]
+- message: "Welcome home!"
+  expect: [welcome, return, home]
+- message: "Here's to new beginnings and hope."
+  expect: [hope, new, beginning, spring, youth, renew]
+- message: "Farewell, my friend."
+  expect: [farewell, departure, adieu, parting, separation, friendship]
+- message: "Je vous aime de tout mon cœur."   # French query: exercises the multilingual embedder
+  expect: [love, amour, aime]

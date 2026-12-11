@@ -56,7 +56,7 @@ if (( PULL_MODELS )); then
   else
     ollama pull "$LLM"
   fi
-  ollama pull nomic-embed-text
+  ollama pull bge-m3            # multilingual embedder for retrieval (MIT)
 fi
 
 cat <<EOF
