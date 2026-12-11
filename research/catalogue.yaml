@@ -131,10 +131,14 @@
       verified: false
     - url: "https://biodiversitylibrary.org/bibliography/58619"
       note: "BHL bibliography that came up in a search for Ann Smith / Flora's Dictionary; may be an illustrated Wirt copy; not opened"
-      verified: false
+      verified: true
+      check_note: "browser check 2026-12-11: OK; BHL item 120056; the illustrated Wirt edition relevant to the Ann Smith lead; IA mobot31753000437357"
+      holding_library: "Missouri Botanical Garden, Peter H. Raven Library"
     - url: "https://www.biodiversitylibrary.org/bibliography/18389"
       note: "BHL bibliography that came up in a search for Ann Smith / Flora's Dictionary; may be an illustrated Wirt copy; not opened"
-      verified: false
+      verified: true
+      check_note: "browser check 2026-12-11: OK; BHL item 57900; IA florasdictionary00wirtrich"
+      holding_library: "University of California Libraries"
   notes: "Usually treated as the first full American language-of-flowers dictionary: alphabetical flower vocabulary with poetic extracts, a 'Floral Alphabet' and botanical notes. Issued anonymously until about 1835. 'Ann Smith' probably refers to the hand-coloured plates of the illustrated issues (1837-1855), not a separate book (the name may also be confused with Elizabeth Oakes Smith). Hand-coloured issues need checking at LoC, Library Company of Philadelphia, Maryland Center for History and Culture and Cooper Hewitt."
   sources:
     - "american-books.md"
@@ -887,11 +891,23 @@
           format: "record"
           verified: false
           check_note: "HT record via Online Books Page; not fetched (HathiTrust blocked automated access)"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_281283"
+          format: "scans"
+          verified: true
+          holding_library: "Chicago Botanic Garden, Lenhardt Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: "Preface: 'the language and poetic sentiments of flowers in a smaller and less expensive form'. Vocabulary entries seen in OCR."
   sources:
     - "american-books.md"
     - "ephemera-periodicals-and-bibliographies.md"
+    - "manual-link-check-results.tsv"
 - id: "mayo-fables-of-flora"
   title: "Fables of Flora"
   authors:
@@ -1021,11 +1037,34 @@
           format: "scans+ocr"
           verified: true
           holding_library: "Boston Public Library"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_262529"
+          format: "scans"
+          verified: true
+          holding_library: "John Adams Library at the Boston Public Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_288890"
+          format: "scans"
+          verified: true
+          holding_library: "Chicago Botanic Garden, Lenhardt Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: "HT credits Benjamin Bradley, Samuel N. Dickinson and Oliver L. Perkins. Vocabulary terms appear in the OCR."
   sources:
     - "american-books.md"
     - "ephemera-periodicals-and-bibliographies.md"
+    - "manual-link-check-results.tsv"
 - id: "handbook-sentiment-and-poetry-of-flowers"
   title: "The Hand Book of the Sentiment and Poetry of Flowers"
   authors: []
@@ -1298,11 +1337,45 @@
           holding_library: "Chicago Botanic Garden, Lenhardt Library"
           listed_in:
             - "IA subject 'Flower language' (ephemera Appendix A)"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_265260"
+          format: "scans"
+          verified: true
+          holding_library: "Chicago Botanic Garden, Lenhardt Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_84223"
+          format: "scans"
+          verified: true
+          holding_library: "NCSU Libraries (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_290156"
+          format: "scans"
+          verified: true
+          holding_library: "Chicago Botanic Garden, Lenhardt Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: "A verse for each flower and its sentiment."
   sources:
     - "american-books.md"
     - "ephemera-periodicals-and-bibliographies.md"
+    - "manual-link-check-results.tsv"
 - id: "adams-js-floral-wreath"
   title: "The Floral Wreath: An Offering of Friendship"
   authors:
@@ -1617,11 +1690,34 @@
           format: "record"
           verified: false
           check_note: "HathiTrust record; not fetched (HathiTrust blocked automated access)"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_268011"
+          format: "scans"
+          verified: true
+          holding_library: "Cornell University Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_266027"
+          format: "scans"
+          verified: true
+          holding_library: "Chicago Botanic Garden, Lenhardt Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: "Dictionary verified. One of the few primary dictionaries already transcribed as e-text (PG #71779)."
   sources:
     - "american-books.md"
     - "ephemera-periodicals-and-bibliographies.md"
+    - "manual-link-check-results.tsv"
 - id: "dumont-ladys-oracle"
   title: "The Lady's Oracle: An Elegant Pastime for Social Parties"
   authors:
@@ -2068,11 +2164,23 @@
           verified: true
           holding_library: "Historic New England"
           check_note: "[V] Digital Commonwealth API"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_268428"
+          format: "scans"
+          verified: true
+          holding_library: "Cornell University Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: "An advertising booklet from a Boston perfume and flavouring firm (borderline ephemera). Patent-medicine/flavoring advertising almanac with a full flower dictionary interspersed with product ads; subject heading 'Flower language'. The Cornell bibliography also cites an 1870 edition."
   sources:
     - "american-books.md"
     - "ephemera-periodicals-and-bibliographies.md"
+    - "manual-link-check-results.tsv"
 - id: "leavitt-language-and-poetry-of-flowers"
   title: "The Language and Poetry of Flowers, with Beautiful Illustrations / Cupid's Basket; or, The Language and Poetry of Flowers"
   authors:
@@ -2189,8 +2297,9 @@
         - repository: "Biodiversity Heritage Library"
           url: "https://biodiversitylibrary.org/item/281647"
           format: "scans"
-          verified: false
-          check_note: "found in search only; BHL blocks automated access"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; BHL bibliography 160089; also Cornell copy item 268497; IA floraspocketdic00a"
+          holding_library: "Chicago Botanic Garden, Lenhardt Library"
   links: []
   notes: "A compact pure lexicon."
   sources:
@@ -2268,8 +2377,9 @@
         - repository: "Biodiversity Heritage Library"
           url: "https://biodiversitylibrary.org/item/290157"
           format: "scans"
-          verified: false
-          check_note: "found in search only; BHL blocks automated access"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; BHL bibliography 176209; IA languageflowers00o"
+          holding_library: "Chicago Botanic Garden, Lenhardt Library"
   links: []
   notes: null
   sources:
@@ -2321,11 +2431,45 @@
           holding_library: "Chicago Botanic Garden, Lenhardt Library"
           listed_in:
             - "IA subject 'Flower language' (ephemera Appendix A)"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_281577"
+          format: "scans"
+          verified: true
+          holding_library: "Chicago Botanic Garden, Lenhardt Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_281560"
+          format: "scans"
+          verified: true
+          holding_library: "Chicago Botanic Garden, Lenhardt Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_281594"
+          format: "scans"
+          verified: true
+          holding_library: "Chicago Botanic Garden, Lenhardt Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: "Preface claims the largest list of any similar work; gives common and botanical names."
   sources:
     - "american-books.md"
     - "ephemera-periodicals-and-bibliographies.md"
+    - "manual-link-check-results.tsv"
 - id: "turner-floral-kingdom"
   title: "The Floral Kingdom: Its History, Sentiment and Poetry. A Dictionary of more than Three Hundred Plants"
   authors:
@@ -2481,11 +2625,23 @@
           holding_library: "Chicago Botanic Garden, Lenhardt Library"
           listed_in:
             - "IA subject 'Flower language' (ephemera Appendix A)"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_290160"
+          format: "scans"
+          verified: true
+          holding_library: "Chicago Botanic Garden, Lenhardt Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: null
   sources:
     - "american-books.md"
     - "ephemera-periodicals-and-bibliographies.md"
+    - "manual-link-check-results.tsv"
 - id: "kirtland-poetry-of-flowers"
   title: "Poetry of the Flowers / Language and Poetry of Flowers"
   authors:
@@ -2726,11 +2882,23 @@
           format: "record"
           verified: false
           check_note: "HathiTrust record; not fetched (HathiTrust blocked automated access)"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_265353"
+          format: "scans"
+          verified: true
+          holding_library: "Cornell University Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: "Gives a flower and sentiment for each day."
   sources:
     - "american-books.md"
     - "ephemera-periodicals-and-bibliographies.md"
+    - "manual-link-check-results.tsv"
 - id: "dewolfe-fiske-language-and-poetry"
   title: "The Language and Poetry of Flowers: with a Vocabulary"
   authors:
@@ -2887,8 +3055,9 @@
         - repository: "Biodiversity Heritage Library"
           url: "https://doi.org/10.5962/bhl.title.169399"
           format: "scans"
-          verified: false
-          check_note: "BHL DOI from Europeana/BHL metadata; not fetched (BHL blocks scripts). Usually the same scan as the IA copy"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; Última edición, notablemente aumentada y corregida; BHL item 281621; IA lenguajedelasfl00"
+          holding_library: "Chicago Botanic Garden, Lenhardt Library"
     - year: "1878"
       place: null
       publisher: null
@@ -2897,7 +3066,7 @@
           url: "https://bvpb.mcu.es/es/consulta/registro.do?id=577730"
           format: "scans"
           verified: false
-          check_note: "via Europeana record; the site returned 429"
+          check_note: "browser check 2026-12-11: BLOCKED; 429 Too Many Requests on every load (tried 3 times). Europeana mirrors this record: https://www.europeana.eu/item/109/https___hispana_mcu_es_lod_oai_bvpb_mcu_es_577730_ent0 (NEW row, from search page 9)"
     - year: "1879"
       place: null
       publisher: null
@@ -2907,7 +3076,7 @@
           format: "scans"
           verified: false
           holding_library: "BNE"
-          check_note: "via Europeana record; not fetched"
+          check_note: "browser check 2026-12-11: BLOCKED; BNE security challenge page"
     - year: "1882"
       place: "Barcelona"
       publisher: "M. Saurí"
@@ -2923,8 +3092,9 @@
         - repository: "Biodiversity Heritage Library"
           url: "https://doi.org/10.5962/bhl.title.160189"
           format: "scans"
-          verified: false
-          check_note: "BHL DOI from Europeana/BHL metadata; not fetched (BHL blocks scripts). Usually the same scan as the IA copy"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; 3. ed. aumentada con varias poesías, el lenguaje del pañuelo y el del abanico; BHL item 268706; IA lenguajedelasfl00jazm"
+          holding_library: "Cornell University Library"
     - year: "1889"
       place: "Paris"
       publisher: "Bouret"
@@ -2939,19 +3109,32 @@
         - repository: "Biodiversity Heritage Library"
           url: "https://doi.org/10.5962/bhl.title.132582"
           format: "scans"
-          verified: false
-          check_note: "BHL DOI from Europeana/BHL metadata; not fetched (BHL blocks scripts). Usually the same scan as the IA copy"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; 8a. ed. notablemente aumentada y corregida; BHL item 228084; IA mobot31753000635232; IA mobot31753000635232"
+          holding_library: "Missouri Botanical Garden, Peter H. Raven Library"
     - year: "1894"
       place: "Barcelona"
       publisher: "Saurí y Sabater"
       note: "not-found-online. 4th ed., retitled expansion ('...y el de los colores adicionado con el de la sombrilla y pañuelo'). Known only from a bibliographic citation."
       copies: []
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/109/https___hispana_mcu_es_lod_oai_bvpb_mcu_es_577730_ent0"
+          format: "scans"
+          verified: true
+          holding_library: "Virtual Library of Bibliographical Heritage"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: "The only D. Appleton language-of-flowers book found online. The standard Spanish-language work."
   sources:
     - "american-books.md"
     - "origins-and-continental.md"
     - "ephemera-periodicals-and-bibliographies.md"
+    - "manual-link-check-results.tsv"
 - id: "hood-unidentified"
   title: "(Unidentified language-of-flowers work associated with the name James D. Hood)"
   authors:
@@ -3079,8 +3262,9 @@
         - repository: "Biodiversity Heritage Library"
           url: "https://www.biodiversitylibrary.org/item/269444"
           format: "scans"
-          verified: false
-          check_note: "unverified; BHL blocks automated access (from search results)"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; New ed., 1831; catalogue heading is the 1825 first ed. (BHL also has 1825 copies: bibliography 7040, 26640, 42446); IA floralemblems00phila"
+          holding_library: "Cornell University Library"
   links: []
   notes: "The first substantial original English book on the language of flowers: alphabetical emblem index and a long discursive section on each emblem; hand-coloured plates of emblematic bouquets and a floral rebus/cipher system; draws on classical, heraldic and literary symbolism and the French selam."
   sources:
@@ -3251,8 +3435,9 @@
         - repository: "Biodiversity Heritage Library"
           url: "https://doi.org/10.5962/bhl.title.160093"
           format: "scans"
-          verified: false
-          check_note: "BHL DOI from Europeana/BHL metadata; not fetched (BHL blocks scripts). Usually the same scan as the IA copy"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; BHL item 268506; IA langagedesfleur00lato"
+          holding_library: "Cornell University Library"
     - year: "1830"
       place: "Paris"
       publisher: "Audot"
@@ -3277,8 +3462,9 @@
         - repository: "Biodiversity Heritage Library"
           url: "https://doi.org/10.5962/bhl.title.160192"
           format: "scans"
-          verified: false
-          check_note: "BHL DOI from Europeana/BHL metadata; not fetched (BHL blocks scripts). Usually the same scan as the IA copy"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; Éd. augm. de plusieurs chapitres, ornée de nombreuses vignettes; BHL item 268712; IA langagedesfleur00latoa"
+          holding_library: "Cornell University Library"
     - year: "9th ed. (IA: 1850)"
       place: "Paris"
       publisher: "Garnier frères"
@@ -3293,8 +3479,9 @@
         - repository: "Biodiversity Heritage Library"
           url: "https://doi.org/10.5962/bhl.title.156603"
           format: "scans"
-          verified: false
-          check_note: "BHL DOI from Europeana/BHL metadata; not fetched (BHL blocks scripts). Usually the same scan as the IA copy"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; 9e éd., augm. de plusieurs chapitres; BHL item 262531; IA lelangagedesfleu00cort"
+          holding_library: "Research Library, The Getty Research Institute"
     - year: "11th ed. (IA: 1854)"
       place: "Paris"
       publisher: "Garnier frères"
@@ -3310,8 +3497,9 @@
         - repository: "Biodiversity Heritage Library"
           url: "https://doi.org/10.5962/bhl.title.160234"
           format: "scans"
-          verified: false
-          check_note: "BHL DOI from Europeana/BHL metadata; not fetched (BHL blocks scripts). Usually the same scan as the IA copy"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; 11e éd., 12 gravures coloriées; BHL item 268788; IA langagedesfleur00latob"
+          holding_library: "Cornell University Library"
     - year: "1856"
       place: "Paris"
       publisher: "Garnier"
@@ -3327,8 +3515,9 @@
         - repository: "Biodiversity Heritage Library"
           url: "https://doi.org/10.5962/bhl.title.160241"
           format: "scans"
-          verified: false
-          check_note: "BHL DOI from Europeana/BHL metadata; not fetched (BHL blocks scripts). Usually the same scan as the IA copy"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; 13e éd. (catalogue line doesn't give the edition number); BHL item 268800; IA langagedesfleur00latoc"
+          holding_library: "Cornell University Library"
     - year: "1858"
       place: null
       publisher: null
@@ -3342,8 +3531,9 @@
         - repository: "Gallica (BnF)"
           url: "https://gallica.bnf.fr/ark:/12148/bpt6k937429t"
           format: "scans"
-          verified: false
-          check_note: "Gallica, via Europeana record; not fetched"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; 9th ed., 212 pp.; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page"
+          holding_library: "Bibliothèque nationale de France, Sciences et techniques, S-29809"
     - year: "[1860s]"
       place: "Paris"
       publisher: "Garnier"
@@ -3364,11 +3554,45 @@
       publisher: "Audot; Garnier"
       note: "not-found-online. Many intermediate Garnier editions (2nd-8th, 10th, 12th+) not located. First edition [1819]: check the Fain copy's title page against Vicaire or the BnF catalogue."
       copies: []
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/9200143/BibliographicResource_2000069389632"
+          format: "scans"
+          verified: true
+          holding_library: "Bodleian Libraries, University of Oxford"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/9200143/BibliographicResource_2000069368574"
+          format: "scans"
+          verified: true
+          holding_library: "Bodleian Libraries, University of Oxford"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/9200143/BibliographicResource_2000069368125"
+          format: "scans"
+          verified: true
+          holding_library: "Bodleian Libraries, University of Oxford"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: "Dictionary in all editions ('Dictionnaire du langage des fleurs', a sentiment-flower index, later '...avec l'origine de leurs significations'). The foundational continental book of the genre and the model for most English adaptations. Edition numbering and dating in catalogues is unreliable."
   sources:
     - "origins-and-continental.md"
     - "ephemera-periodicals-and-bibliographies.md"
+    - "manual-link-check-results.tsv"
 - id: "shoberl-language-of-flowers"
   title: "The Language of Flowers; with Illustrative Poetry"
   authors:
@@ -3502,8 +3726,9 @@
         - repository: "Biodiversity Heritage Library"
           url: "https://www.biodiversitylibrary.org/item/290153"
           format: "scans"
-          verified: false
-          check_note: "possibly the same as the IA copy; unverified; BHL blocks automated access (from search results)"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; 8th ed., revised by the editor of 'Forget me not' (Shoberl); catalogue heading is 1834; IA languageflowers00s"
+          holding_library: "Chicago Botanic Garden, Lenhardt Library"
     - year: "1843"
       place: "Philadelphia"
       publisher: "Lea & Blanchard"
@@ -3535,12 +3760,57 @@
       publisher: "Saunders and Otley"
       note: "not-found-online. Later London editions not found."
       copies: []
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_281585"
+          format: "scans"
+          verified: true
+          holding_library: "Chicago Botanic Garden, Lenhardt Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_257103"
+          format: "scans"
+          verified: true
+          holding_library: "University of Toronto - Thomas Fisher Rare Book Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_268807"
+          format: "scans"
+          verified: true
+          holding_library: "Cornell University Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_268798"
+          format: "scans"
+          verified: true
+          holding_library: "Cornell University Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: "Shoberl was 'the editor of Forget Me Not'. Arranged by flower, with discursive entries and poetry; calendar and dial of flowers from 1838. Dedicated to the Duchess of Kent; hand-coloured plates. Widely pirated in America (Carey, Lea & Blanchard, Philadelphia, 1836 onwards); the American reprints carry no separate American editor and are kept here as editions. Loy 2001 reproduces the 1839 US list."
   sources:
     - "british-books.md"
     - "american-books.md"
     - "ephemera-periodicals-and-bibliographies.md"
+    - "manual-link-check-results.tsv"
 - id: "twamley-romance-of-nature"
   title: "The Romance of Nature; or, The Flower-Seasons Illustrated"
   authors:
@@ -3690,8 +3960,9 @@
         - repository: "Biodiversity Heritage Library"
           url: "https://www.biodiversitylibrary.org/item/281561"
           format: "scans"
-          verified: false
-          check_note: "unverified; BHL blocks automated access (from search results)"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; 1841 ed.; catalogue heading is 1836. BHL also has 1837 Tilt ed. (bibliography 176214, item 290171); IA sentimentflower00tyas"
+          holding_library: "Chicago Botanic Garden, Lenhardt Library"
     - year: "1842"
       place: null
       publisher: null
@@ -3768,8 +4039,9 @@
         - repository: "Biodiversity Heritage Library"
           url: "https://www.biodiversitylibrary.org/bibliography/160099"
           format: "record"
-          verified: false
-          check_note: "unverified; BHL blocks automated access (from search results)"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; BHL item 268535; Cornell digital record lists a Vocabulary section; IA floraltelegraph00marr"
+          holding_library: "Cornell University Library"
   links: []
   notes: "A numbered, two-part signal 'Vocabulary' in which flowers combined with knots and positions encode words and phrases, modelled on naval signal flags. See C. Wuebben, 'Captain Frederick Marryat and the Floral Telegraph', Victorian Literature and Culture."
   sources:
@@ -3998,12 +4270,24 @@
           holding_library: "Chicago Botanic Garden, Lenhardt Library"
           listed_in:
             - "IA subject 'Flower language' (ephemera Appendix A)"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_268730"
+          format: "scans"
+          verified: true
+          holding_library: "Cornell University Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: "British author; heavily reprinted in America. Only US printings found online."
   sources:
     - "american-books.md"
     - "british-books.md"
     - "ephemera-periodicals-and-bibliographies.md"
+    - "manual-link-check-results.tsv"
 - id: "tyas-handbook-language-sentiment"
   title: "The Hand-book of the Language and Sentiment of Flowers"
   authors:
@@ -4053,12 +4337,24 @@
           holding_library: "Chicago Botanic Garden, Lenhardt Library"
           listed_in:
             - "IA subject 'Flower language' (ephemera Appendix A)"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_268503"
+          format: "scans"
+          verified: true
+          holding_library: "Cornell University Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: "Compact alphabetical vocabulary (e.g. 'Acacia. Platonic love. Almond Laurel. Perfidy')."
   sources:
     - "british-books.md"
     - "american-books.md"
     - "ephemera-periodicals-and-bibliographies.md"
+    - "manual-link-check-results.tsv"
 - id: "nelson-alphabet-of-floral-emblems"
   title: "The Language of Flowers: an Alphabet of Floral Emblems"
   authors:
@@ -4164,6 +4460,72 @@
           format: "scans+ocr"
           verified: true
           check_note: "found via HathiTrust API, listed as Full view"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/9200143/BibliographicResource_2000069469894"
+          format: "scans"
+          verified: true
+          holding_library: "Bodleian Libraries, University of Oxford"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_82379"
+          format: "scans"
+          verified: true
+          holding_library: "Research Library, The Getty Research Institute (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_268247"
+          format: "scans"
+          verified: true
+          holding_library: "Cornell University Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_265125"
+          format: "scans"
+          verified: true
+          holding_library: "Cornell University Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_268696"
+          format: "scans"
+          verified: true
+          holding_library: "Cornell University Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_268705"
+          format: "scans"
+          verified: true
+          holding_library: "Cornell University Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
   links:
     - url: "https://publicdomainreview.org/collection/the-language-of-flowers-an-alphabet-of-floral-emblems-1857/"
       note: "Public Domain Review post on the 1857 edition, with hi-res plates"
@@ -4172,6 +4534,7 @@
   sources:
     - "british-books.md"
     - "ephemera-periodicals-and-bibliographies.md"
+    - "manual-link-check-results.tsv"
 - id: "ash-alphabet-of-floral-emblems-american"
   title: "The Language of Flowers; or, Alphabet of Floral Emblems. From the last London edition; to which is added, the Emblems of American Flowers"
   authors:
@@ -4198,12 +4561,24 @@
           holding_library: "Chicago Botanic Garden, Lenhardt Library"
           listed_in:
             - "IA subject 'Flower language' (ephemera Appendix A)"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_290159"
+          format: "scans"
+          verified: true
+          holding_library: "Chicago Botanic Garden, Lenhardt Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: "Dictionary verified."
   sources:
     - "american-books.md"
     - "british-books.md"
     - "ephemera-periodicals-and-bibliographies.md"
+    - "manual-link-check-results.tsv"
 - id: "reid-language-of-flowers"
   title: "The Language of Flowers: being a Lexicon of the Sentiments assigned to Flowers, Plants, Fruits..."
   authors:
@@ -4227,11 +4602,23 @@
           holding_library: "Chicago Botanic Garden, Lenhardt Library"
           listed_in:
             - "IA subject 'Flower language' (ephemera Appendix A)"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_281496"
+          format: "scans"
+          verified: true
+          holding_library: "Chicago Botanic Garden, Lenhardt Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: "Lexicon in both directions (e.g. 'Anemone (Zephyr's Flower). Sickness; Expectation'). A rare Scottish example."
   sources:
     - "british-books.md"
     - "ephemera-periodicals-and-bibliographies.md"
+    - "manual-link-check-results.tsv"
 - id: "miller-poetical-language-of-flowers"
   title: "The Poetical Language of Flowers; or, The Pilgrimage of Love"
   authors:
@@ -4314,11 +4701,89 @@
           holding_library: "Chicago Botanic Garden, Lenhardt Library"
           listed_in:
             - "IA subject 'Flower language' (ephemera Appendix A)"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_281414"
+          format: "scans"
+          verified: true
+          holding_library: "Chicago Botanic Garden, Lenhardt Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/9200143/BibliographicResource_2000069362811"
+          format: "scans"
+          verified: true
+          holding_library: "Bodleian Libraries, University of Oxford"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/9200143/BibliographicResource_2000069362361"
+          format: "scans"
+          verified: true
+          holding_library: "Bodleian Libraries, University of Oxford"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_267961"
+          format: "scans"
+          verified: true
+          holding_library: "Cornell University Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_268710"
+          format: "scans"
+          verified: true
+          holding_library: "Cornell University Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_268722"
+          format: "scans"
+          verified: true
+          holding_library: "Cornell University Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_281374"
+          format: "scans"
+          verified: true
+          holding_library: "Chicago Botanic Garden, Lenhardt Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: "A narrative 'pilgrimage of love' told in flowers; each poem or chapter keyed to a flower and sentiment, with an emblem index. Hand-coloured plates in the early London editions."
   sources:
     - "british-books.md"
     - "ephemera-periodicals-and-bibliographies.md"
+    - "manual-link-check-results.tsv"
 - id: "miller-poetical-language-us-oakes-smith"
   title: "The Poetical Language of Flowers; or, The Pilgrimage of Love (American edition, ed. Elizabeth Oakes Smith) / The Romance of Nature; or, The Poetical Language of Flowers"
   authors:
@@ -4371,12 +4836,24 @@
           verified: true
           holding_library: "Cornell"
           check_note: "found via HathiTrust API, listed as Full view (british-books.md)"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_269186"
+          format: "scans"
+          verified: true
+          holding_library: "Cornell University Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: "Kept separate from the London book because it has an American editor."
   sources:
     - "american-books.md"
     - "british-books.md"
     - "ephemera-periodicals-and-bibliographies.md"
+    - "manual-link-check-results.tsv"
 - id: "adams-hg-oriental-text-book"
   title: "Oriental Text Book and Language of Flowers"
   authors:
@@ -4426,11 +4903,45 @@
           format: "scans+ocr"
           verified: true
           holding_library: "Oxford (Google scan)"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_268457"
+          format: "scans"
+          verified: true
+          holding_library: "Cornell University Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/9200143/BibliographicResource_2000069394184"
+          format: "scans"
+          verified: true
+          holding_library: "Bodleian Libraries, University of Oxford"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_265330"
+          format: "scans"
+          verified: true
+          holding_library: "Chicago Botanic Garden, Lenhardt Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: "A hand-coloured gift book pairing a flower with an 'Oriental' sentiment for each day or occasion; text-book of mottoes paired with flower emblems."
   sources:
     - "british-books.md"
     - "ephemera-periodicals-and-bibliographies.md"
+    - "manual-link-check-results.tsv"
 - id: "tyas-flowers-and-heraldry"
   title: "Flowers and Heraldry; or, Floral Emblems and Heraldic Figures, combined to express Pure Sentiments, Kind Feelings, and Excellent Principles"
   authors:
@@ -4701,11 +5212,78 @@
       publisher: "Routledge"
       note: "not-found-online. Later Routledge editions of The Illustrated Language of Flowers not found."
       copies: []
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_265629"
+          format: "scans"
+          verified: true
+          holding_library: "Chicago Botanic Garden, Lenhardt Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/9200143/BibliographicResource_2000069371474"
+          format: "scans"
+          verified: true
+          holding_library: "Bodleian Libraries, University of Oxford"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_264613"
+          format: "scans"
+          verified: true
+          holding_library: "Chicago Botanic Garden, Lenhardt Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_265626"
+          format: "scans"
+          verified: true
+          holding_library: "Chicago Botanic Garden, Lenhardt Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_262530"
+          format: "scans"
+          verified: true
+          holding_library: "University Library, University of Illinois Urbana Champaign (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_265599"
+          format: "scans"
+          verified: true
+          holding_library: "Chicago Botanic Garden, Lenhardt Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: "Full alphabetical vocabulary ('Acacia - Friendship; Acacia, Rose or White - Elegance; Acacia, Yellow - Secret love') and a dial of flowers. This vocabulary is essentially the one Routledge later reused for Greenaway (1884). Cited (1856) in a V&A brooch record."
   sources:
     - "british-books.md"
     - "ephemera-periodicals-and-bibliographies.md"
+    - "manual-link-check-results.tsv"
 - id: "freeling-flowers-use-and-beauty"
   title: "Flowers: their Use and Beauty, Language and Sentiment"
   authors:
@@ -4878,13 +5456,26 @@
         - repository: "Biodiversity Heritage Library"
           url: "https://www.biodiversitylibrary.org/item/265193"
           format: "scans"
-          verified: false
-          check_note: "unverified; BHL blocks automated access (from search results)"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; BHL bibliography 158398; also Chicago BG copy item 290155. Undated; catalogue gives 1868; IA languageflowers00n"
+          holding_library: "Cornell University Library"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_290155"
+          format: "scans"
+          verified: true
+          holding_library: "Chicago Botanic Garden, Lenhardt Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: "A 10 cm miniature: dial of flowers, two-part vocabulary (flower-meaning and meaning-flower), 'Modifications of the flower language', example bouquets."
   sources:
     - "british-books.md"
     - "ephemera-periodicals-and-bibliographies.md"
+    - "manual-link-check-results.tsv"
 - id: "ingram-flora-symbolica"
   title: "Flora Symbolica; or, The Language and Sentiment of Flowers. Including Floral Poetry, Original and Selected"
   authors:
@@ -4960,11 +5551,23 @@
           format: "scans+ocr"
           verified: true
           holding_library: "Digital Library of India"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_267976"
+          format: "scans"
+          verified: true
+          holding_library: "Cornell University Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: "The most extensive British vocabulary (flower-meaning and meaning-flower lists), cross-referenced to the discussion; the most scholarly Victorian British treatment, with chromolithograph plates. Ingram was Poe's biographer."
   sources:
     - "british-books.md"
     - "ephemera-periodicals-and-bibliographies.md"
+    - "manual-link-check-results.tsv"
 - id: "tyas-language-of-flowers-1869"
   title: "The Language of Flowers; or, Floral Emblems of Thoughts, Feelings, and Sentiments"
   authors:
@@ -5005,11 +5608,45 @@
           holding_library: "Cornell University Library"
           listed_in:
             - "IA subject 'Flower language' (ephemera Appendix A)"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/9200143/BibliographicResource_2000069457458"
+          format: "scans"
+          verified: true
+          holding_library: "Bodleian Libraries, University of Oxford"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_31980"
+          format: "scans"
+          verified: true
+          holding_library: "New York Botanical Garden (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_114682"
+          format: "scans"
+          verified: true
+          holding_library: "Cornell University Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: "Extended entries on each flower's legend and emblem, with an index; colour plates by Kronheim. Loy 2001 reproduces its list."
   sources:
     - "british-books.md"
     - "ephemera-periodicals-and-bibliographies.md"
+    - "manual-link-check-results.tsv"
 - id: "lily-of-the-field-flowers-emblems"
   title: "Flowers and their Emblems"
   authors:
@@ -5091,11 +5728,23 @@
           verified: true
           holding_library: "Cornell"
           check_note: "found via HathiTrust API, listed as Full view"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_268338"
+          format: "scans"
+          verified: true
+          holding_library: "Cornell University Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: null
   sources:
     - "british-books.md"
     - "ephemera-periodicals-and-bibliographies.md"
+    - "manual-link-check-results.tsv"
 - id: "jhs-floral-poetry"
   title: "Floral Poetry and the Language of Flowers"
   authors:
@@ -5136,11 +5785,100 @@
           format: "scans+ocr"
           verified: true
           check_note: "found via HathiTrust API, listed as Full view"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_268282"
+          format: "scans"
+          verified: true
+          holding_library: "Cornell University Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/2059209/3804_11119117115_7d4be7d51a_o_jpg"
+          format: "scans"
+          verified: true
+          holding_library: "The British Library"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/2059209/5496_11118150225_8c0c4c9052_o_jpg"
+          format: "scans"
+          verified: true
+          holding_library: "The British Library"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/2059209/5532_11119058216_e024721c32_o_jpg"
+          format: "scans"
+          verified: true
+          holding_library: "The British Library"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/2059209/7322_11118051174_7333dded36_o_jpg"
+          format: "scans"
+          verified: true
+          holding_library: "The British Library"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/2059209/7336_11118016465_ceb36cab51_o_jpg"
+          format: "scans"
+          verified: true
+          holding_library: "The British Library"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/2059209/2880_11119627054_25589de235_o_jpg"
+          format: "scans"
+          verified: true
+          holding_library: "The British Library"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/2059209/3818_11120993444_40d83ddc31_o_jpg"
+          format: "scans"
+          verified: true
+          holding_library: "The British Library"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: "Vocabulary with an anthology; Marcus Ward chromolithographs. Cited in Hilderic Friend's 1884 bibliography; Elliott dates it [1876]."
   sources:
     - "british-books.md"
     - "ephemera-periodicals-and-bibliographies.md"
+    - "manual-link-check-results.tsv"
 - id: "ward-lock-language-of-flowers-1878"
   title: "The Language of Flowers: an Explanation of the Ideas and Sentiments conveyed by the various Members of the Floral World"
   authors:
@@ -5167,8 +5905,9 @@
         - repository: "Biodiversity Heritage Library"
           url: "https://www.biodiversitylibrary.org/item/290158"
           format: "scans"
-          verified: false
-          check_note: "unverified; BHL blocks automated access (from search results)"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; BHL bibliography 176210; IA languageflowers00p"
+          holding_library: "Chicago Botanic Garden, Lenhardt Library"
   links: []
   notes: "A different, shorter Ward Lock text from the 1877 title (104 vs 154 page images)."
   sources:
@@ -5239,12 +5978,46 @@
           format: "record"
           verified: false
           check_note: "URL built from the HT record number given in american-books.md; not fetched"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_268313"
+          format: "scans"
+          verified: true
+          holding_library: "Cornell University Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_268342"
+          format: "scans"
+          verified: true
+          holding_library: "Cornell University Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_268748"
+          format: "scans"
+          verified: true
+          holding_library: "Cornell University Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: "Includes mythology, 'floral dialogues' and a parlour game; original illustrations printed in colours."
   sources:
     - "british-books.md"
     - "american-books.md"
     - "ephemera-periodicals-and-bibliographies.md"
+    - "manual-link-check-results.tsv"
 - id: "carruthers-flower-lore"
   title: "Flower Lore: the Teachings of Flowers, Historical, Legendary, Poetical & Symbolical"
   authors:
@@ -5317,11 +6090,23 @@
           verified: true
           holding_library: "Cornell"
           check_note: "found via HathiTrust API, listed as Full view"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_268334"
+          format: "scans"
+          verified: true
+          holding_library: "Cornell University Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: "A devotional reinterpretation: each flower matched to scripture and a spiritual meaning; illuminated in colour."
   sources:
     - "british-books.md"
     - "ephemera-periodicals-and-bibliographies.md"
+    - "manual-link-check-results.tsv"
 - id: "marcus-ward-language-and-poetry"
   title: "The Language and Poetry of Flowers: with Floral Illuminations printed in Colours and Gold"
   authors:
@@ -5440,7 +6225,7 @@
           format: "record"
           verified: true
           holding_library: "The Met"
-          check_note: "The Met 21.36.100 (book as art object, color wood engraving) [V] Met API"
+          check_note: "browser check 2026-12-11: OK; Book as art object; no image online"
     - year: "[190-]"
       place: "London & New York"
       publisher: "F. Warne"
@@ -5453,11 +6238,45 @@
           holding_library: "New York Public Library"
           listed_in:
             - "IA subject 'Flower language' (ephemera Appendix A)"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_269449"
+          format: "scans"
+          verified: true
+          holding_library: "Smithsonian Institution (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/9200143/BibliographicResource_2000069341179"
+          format: "scans"
+          verified: true
+          holding_library: "Bodleian Libraries, University of Oxford"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/9200143/BibliographicResource_2000069460384"
+          format: "scans"
+          verified: true
+          holding_library: "Bodleian Libraries, University of Oxford"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: "The most famous English floriography: complete alphabetical vocabulary from 'Abecedary - Volubility' onward, colour vignettes, a calendar of flowers and poetry. The only British language-of-flowers book found with a proofread transcription. Loy 2001 reproduces its list."
   sources:
     - "british-books.md"
     - "ephemera-periodicals-and-bibliographies.md"
+    - "manual-link-check-results.tsv"
 - id: "friend-flowers-and-flower-lore"
   title: "Flowers and Flower Lore"
   authors:
@@ -5520,8 +6339,9 @@
         - repository: "Biodiversity Heritage Library"
           url: "https://www.biodiversitylibrary.org/bibliography/217214"
           format: "record"
-          verified: false
-          check_note: "[S] found through search-engine indexing only; site blocks automated fetches; edition not stated"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; 3d ed.; BHL lists one item (347864); catalogue says 2 vols; IA flowersflowerlor00frie"
+          holding_library: "University Library, University of Illinois Urbana-Champaign"
     - year: "1886"
       place: "London"
       publisher: "Sonnenschein, Le Bas & Lowrey"
@@ -5578,8 +6398,9 @@
         - repository: "Biodiversity Heritage Library"
           url: "https://www.biodiversitylibrary.org/bibliography/13215"
           format: "record"
-          verified: false
-          check_note: "[S] found through search-engine indexing only; site blocks automated fetches; edition not stated"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; BHL item 47367 (1884 ed.); IA plantlorelegends00folk"
+          holding_library: "New York Botanical Garden, LuEsther T. Mertz Library"
         - repository: "HathiTrust"
           url: "https://catalog.hathitrust.org/Record/001999752"
           format: "record"
@@ -5662,11 +6483,45 @@
           holding_library: "Chicago Botanic Garden, Lenhardt Library"
           listed_in:
             - "IA subject 'Flower language' (ephemera Appendix A)"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_262527"
+          format: "scans"
+          verified: true
+          holding_library: "Cornell University Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_281644"
+          format: "scans"
+          verified: true
+          holding_library: "Chicago Botanic Garden, Lenhardt Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/2059209/3800_11290805083_b8bee64267_o_jpg"
+          format: "scans"
+          verified: true
+          holding_library: "The British Library"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: "A chromolithographed gift book (German colour printing for the British market)."
   sources:
     - "british-books.md"
     - "ephemera-periodicals-and-bibliographies.md"
+    - "manual-link-check-results.tsv"
 - id: "trist-language-of-flowers-in-verse"
   title: "The Language of Flowers, in Verse, and Other Poems"
   authors:
@@ -5767,11 +6622,23 @@
           holding_library: "Chicago Botanic Garden, Lenhardt Library"
           listed_in:
             - "IA subject 'Flower language' (ephemera Appendix A)"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_264617"
+          format: "scans"
+          verified: true
+          holding_library: "Chicago Botanic Garden, Lenhardt Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: "Each birthday page carries a flower and its meaning; also a vocabulary."
   sources:
     - "british-books.md"
     - "ephemera-periodicals-and-bibliographies.md"
+    - "manual-link-check-results.tsv"
 - id: "hurst-language-of-flowers-birthday-book"
   title: "The 'Language of Flowers' Birthday Book"
   authors:
@@ -5863,11 +6730,23 @@
           verified: true
           holding_library: "Cornell"
           check_note: "found via HathiTrust API, listed as Full view"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_268470"
+          format: "scans"
+          verified: true
+          holding_library: "Cornell University Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: "Extended vocabulary; includes model floral love-letters."
   sources:
     - "british-books.md"
     - "ephemera-periodicals-and-bibliographies.md"
+    - "manual-link-check-results.tsv"
 - id: "pratt-miller-language-associations-tales"
   title: "The Language of Flowers; The Associations of Flowers; Popular Tales of Flowers"
   authors:
@@ -5897,11 +6776,23 @@
           holding_library: "Smithsonian Libraries"
           listed_in:
             - "IA subject 'Flower language' (ephemera Appendix A)"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_229894"
+          format: "scans"
+          verified: true
+          holding_library: "Smithsonian Institution (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: "A posthumous omnibus. Elliott 2013 dates a Simpkin Marshall issue to the 1870s."
   sources:
     - "british-books.md"
     - "ephemera-periodicals-and-bibliographies.md"
+    - "manual-link-check-results.tsv"
 - id: "boudoir-calendar-1886"
   title: "The Boudoir Calendar and Language of Flowers, 1886"
   authors:
@@ -6548,13 +7439,15 @@
         - repository: "Gallica (BnF)"
           url: "https://gallica.bnf.fr/ark:/12148/bpt6k4223242s"
           format: "scans"
-          verified: false
-          check_note: "Gallica, via Europeana record; not fetched"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; Tome 1 of 2; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page"
+          holding_library: "Bibliothèque nationale de France, Philosophie, histoire, sciences de l'homme"
         - repository: "Gallica (BnF)"
           url: "https://gallica.bnf.fr/ark:/12148/bpt6k4223341q"
           format: "scans"
-          verified: false
-          check_note: "Gallica, via Europeana record; not fetched"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; Tome 2 of 2 (contains the selam letter); Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page"
+          holding_library: "Bibliothèque nationale de France, Philosophie, histoire, sciences de l'homme"
         - repository: "ÖNB (Austrian Books Online)"
           url: "http://data.onb.ac.at/ABO/%2BZ95565704"
           format: "scans"
@@ -6754,13 +7647,26 @@
         - repository: "Biodiversity Heritage Library"
           url: "https://doi.org/10.5962/bhl.title.160013"
           format: "scans"
-          verified: false
-          check_note: "BHL DOI from Europeana/BHL metadata; not fetched (BHL blocks scripts). Usually the same scan as the IA copy"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; BHL item 268288; IA abeyceydairedef00dela"
+          holding_library: "Cornell University Library"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_268288"
+          format: "scans"
+          verified: true
+          holding_library: "Cornell University Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: "A flower alphabet (cipher) plus a list of emblematic meanings; discusses the Turkish selam explicitly ('Définition du Sélam turc') and cites Pixérécourt's Les Ruines de Babylone. Dedicated to the Empress Marie-Louise. One of the 13 sources in Elliott 2013 Table 2."
   sources:
     - "origins-and-continental.md"
     - "ephemera-periodicals-and-bibliographies.md"
+    - "manual-link-check-results.tsv"
 - id: "goyet-bouquet-du-sentiment"
   title: "Le Bouquet du sentiment, ou Allégorie des plantes et des couleurs"
   title_english: "The Bouquet of Sentiment, or Allegory of Plants and Colours"
@@ -6788,8 +7694,9 @@
         - repository: "Biodiversity Heritage Library"
           url: "https://doi.org/10.5962/bhl.title.158679"
           format: "scans"
-          verified: false
-          check_note: "BHL DOI from Europeana/BHL metadata; not fetched (BHL blocks scripts). Usually the same scan as the IA copy"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; BHL item 265646; IA bouquetdusentim00goye"
+          holding_library: "Chicago Botanic Garden, Lenhardt Library"
   links: []
   notes: "Alphabetical dictionary (e.g. 'JACINTHE orientale. Vous m'aimez et vous me donnez la mort'). A provincial imprint that predates La Tour; often overlooked."
   sources:
@@ -6813,8 +7720,9 @@
         - repository: "Gallica (BnF)"
           url: "https://gallica.bnf.fr/ark:/12148/bpt6k61021272"
           format: "scans"
-          verified: false
-          check_note: "Gallica, via Europeana record; not fetched"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; Pamphlet, 38 views; includes an emblem table; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page"
+          holding_library: "Bibliothèque nationale de France, Littérature et art, YE-21128"
   links: []
   notes: "Needs a visual check on Gallica."
   sources:
@@ -6847,8 +7755,9 @@
         - repository: "Biodiversity Heritage Library"
           url: "https://doi.org/10.5962/bhl.title.158519"
           format: "scans"
-          verified: false
-          check_note: "BHL DOI from Europeana/BHL metadata; not fetched (BHL blocks scripts). Usually the same scan as the IA copy"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; BHL item 265340; IA parterredeflore00boui"
+          holding_library: "Cornell University Library"
   links: []
   notes: null
   sources:
@@ -6920,8 +7829,9 @@
         - repository: "Biodiversity Heritage Library"
           url: "https://doi.org/10.5962/bhl.title.160101"
           format: "scans"
-          verified: false
-          check_note: "BHL DOI from Europeana/BHL metadata; not fetched (BHL blocks scripts). Usually the same scan as the IA copy"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; BHL item 268541; IA langagedesfleur00mart"
+          holding_library: "Cornell University Library"
     - year: "1842"
       place: "Brussels"
       publisher: "Société typographique belge (Wahlen)"
@@ -6937,8 +7847,9 @@
         - repository: "Biodiversity Heritage Library"
           url: "https://doi.org/10.5962/bhl.title.169281"
           format: "scans"
-          verified: false
-          check_note: "BHL DOI from Europeana/BHL metadata; not fetched (BHL blocks scripts). Usually the same scan as the IA copy"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; 12e éd.; BHL item 281276; IA langagedesfleur00marta"
+          holding_library: "Chicago Botanic Garden, Lenhardt Library"
     - year: "1848"
       place: "Brussels"
       publisher: "C. W. Froment"
@@ -6954,8 +7865,9 @@
         - repository: "Biodiversity Heritage Library"
           url: "https://doi.org/10.5962/bhl.title.169353"
           format: "scans"
-          verified: false
-          check_note: "BHL DOI from Europeana/BHL metadata; not fetched (BHL blocks scripts). Usually the same scan as the IA copy"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; 20e éd., planches coloriées; BHL item 281419; IA langagedesfleur00martb"
+          holding_library: "Chicago Botanic Garden, Lenhardt Library"
   links: []
   notes: null
   sources:
@@ -6999,13 +7911,37 @@
         - repository: "Biodiversity Heritage Library"
           url: "https://doi.org/10.5962/bhl.title.160284"
           format: "scans"
-          verified: false
-          check_note: "BHL DOI from Europeana/BHL metadata; not fetched (BHL blocks scripts). Usually the same scan as the IA copy"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; Two copies: BHL items 281263 (Chicago BG) and 268877 (Smithsonian): itempdf/268877, itemtext/268877; IA nouveaulangaged00mart"
+          holding_library: "Chicago Botanic Garden, Lenhardt Library; Smithsonian Libraries and Archives"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_281263"
+          format: "scans"
+          verified: true
+          holding_library: "Chicago Botanic Garden, Lenhardt Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_268877"
+          format: "scans"
+          verified: true
+          holding_library: "Smithsonian Institution (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: null
   sources:
     - "origins-and-continental.md"
     - "ephemera-periodicals-and-bibliographies.md"
+    - "manual-link-check-results.tsv"
 - id: "troncin-langage-de-flore"
   title: "Langage de Flore, ou Nouvelle manière de communiquer ses pensées, sans se voir, sans se parler, sans s'écrire"
   title_english: "Flora's Language, or a new way to communicate one's thoughts..."
@@ -7037,8 +7973,9 @@
         - repository: "Biodiversity Heritage Library"
           url: "https://doi.org/10.5962/bhl.title.158576"
           format: "scans"
-          verified: false
-          check_note: "BHL DOI from Europeana/BHL metadata; not fetched (BHL blocks scripts). Usually the same scan as the IA copy"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; BHL item 265436; IA langagedefloreo00tron"
+          holding_library: "Cornell University Library"
   links: []
   notes: "An elaborate cipher system: a large numbered flower-word vocabulary for spelling messages; the ribbon-tied bouquet is called a 'Sélam'."
   sources:
@@ -7062,8 +7999,9 @@
         - repository: "Gallica (BnF)"
           url: "https://gallica.bnf.fr/ark:/12148/bpt6k1417919s"
           format: "scans"
-          verified: false
-          check_note: "Gallica, via Europeana record; not fetched"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; Pamphlet, 28 views; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page"
+          holding_library: "Bibliothèque nationale de France, Sciences et techniques, S-29708"
   links: []
   notes: "Dictionary per the title."
   sources:
@@ -7095,8 +8033,9 @@
         - repository: "Biodiversity Heritage Library"
           url: "https://doi.org/10.5962/bhl.title.160246"
           format: "scans"
-          verified: false
-          check_note: "BHL DOI from Europeana/BHL metadata; not fetched (BHL blocks scripts). Usually the same scan as the IA copy"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; BHL item 268808; IA langagedesfleur00duru"
+          holding_library: "Cornell University Library"
   links: []
   notes: "Probably flower vignettes with morals rather than a dictionary. 15 hand-coloured leaves folded into a continuous strip (panorama format)."
   sources:
@@ -7157,8 +8096,9 @@
         - repository: "Gallica (BnF)"
           url: "https://gallica.bnf.fr/ark:/12148/bpt6k5814056t"
           format: "scans"
-          verified: false
-          check_note: "Gallica, via Europeana record; not fetched"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; IV-94 pp.; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page"
+          holding_library: "Bibliothèque nationale de France, Littérature et art, Z-7864"
   links: []
   notes: "An orientalist gift book built on the selam conceit."
   sources:
@@ -7193,8 +8133,9 @@
         - repository: "Biodiversity Heritage Library"
           url: "https://doi.org/10.5962/bhl.title.160240"
           format: "scans"
-          verified: false
-          check_note: "BHL DOI from Europeana/BHL metadata; not fetched (BHL blocks scripts). Usually the same scan as the IA copy"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; BHL item 268799; IA floredesdamesou00host"
+          holding_library: "Cornell University Library"
     - year: "1841"
       place: "Paris"
       publisher: null
@@ -7210,8 +8151,9 @@
         - repository: "Biodiversity Heritage Library"
           url: "https://doi.org/10.5962/bhl.title.160078"
           format: "scans"
-          verified: false
-          check_note: "BHL DOI from Europeana/BHL metadata; not fetched (BHL blocks scripts). Usually the same scan as the IA copy"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; nouv. éd.; BHL item 268462; IA floredesdames00jacqa"
+          holding_library: "Cornell University Library"
   links: []
   notes: null
   sources:
@@ -7234,8 +8176,9 @@
         - repository: "Gallica (BnF)"
           url: "https://gallica.bnf.fr/ark:/12148/bpt6k1421724t"
           format: "scans"
-          verified: false
-          check_note: "Gallica, via Europeana record; not fetched"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; Identifies the 'unidentified' item: a fortune-telling 'book of fate' using flowers; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page"
+          holding_library: "Bibliothèque nationale de France, Sciences et techniques, S-29705"
   links: []
   notes: "Only the Europeana English rendering is known; probably a French fortune-telling or flower-language booklet. Needs a check on Gallica."
   sources:
@@ -7260,8 +8203,9 @@
         - repository: "Gallica (BnF)"
           url: "https://gallica.bnf.fr/ark:/12148/bpt6k55638313"
           format: "scans"
-          verified: false
-          check_note: "Gallica, via Europeana record; not fetched"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; [99] pp.; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page"
+          holding_library: "Bibliothèque nationale de France, Littérature et art, X-19675 (1628)"
   links: []
   notes: "'Propriétés des fleurs', probably with emblems; unverified."
   sources:
@@ -7286,8 +8230,9 @@
         - repository: "Gallica (BnF)"
           url: "https://gallica.bnf.fr/ark:/12148/bpt6k9799129m"
           format: "scans"
-          verified: false
-          check_note: "Gallica, via Europeana record; not fetched"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; 170 pp.; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page"
+          holding_library: "Bibliothèque nationale de France, Sciences et techniques, S-33927"
   links: []
   notes: "French title reconstructed from the Europeana English rendering. Notable for using 'sélam' as a technical term."
   sources:
@@ -7364,18 +8309,21 @@
         - repository: "Gallica (BnF)"
           url: "https://gallica.bnf.fr/ark:/12148/bpt6k1057786n"
           format: "scans"
-          verified: false
-          check_note: "Gallica, via Europeana record; not fetched"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; 334 views; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page"
+          holding_library: "Bibliothèque nationale de France, Réserve des livres rares, RES-Y2-1009"
         - repository: "Gallica (BnF)"
           url: "https://gallica.bnf.fr/ark:/12148/bpt6k1057788g"
           format: "scans"
-          verified: false
-          check_note: "Gallica, via Europeana record; not fetched"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; Part 2; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page"
+          holding_library: "Bibliothèque nationale de France, Réserve des livres rares, RES-Y2-1010"
         - repository: "Biodiversity Heritage Library"
           url: "https://doi.org/10.5962/bhl.title.82440"
           format: "scans"
-          verified: false
-          check_note: "BHL DOI from Europeana/BHL metadata; not fetched (BHL blocks scripts). Usually the same scan as the IA copy"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; BHL item 156465 (one item listed; check if both volumes are present); IA lesfleursanimees00gran"
+          holding_library: "Research Library, The Getty Research Institute"
     - year: "1867"
       place: "Paris"
       publisher: "Garnier"
@@ -7400,13 +8348,15 @@
         - repository: "Gallica (BnF)"
           url: "https://gallica.bnf.fr/ark:/12148/bpt6k6503127b"
           format: "scans"
-          verified: false
-          check_note: "Gallica, via Europeana record; not fetched"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; 1867 edition (heading is 1847); Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page"
+          holding_library: "Bibliothèque nationale de France, Sciences et techniques, S-7514"
         - repository: "Gallica (BnF)"
           url: "https://gallica.bnf.fr/ark:/12148/bpt6k6506566r"
           format: "scans"
-          verified: false
-          check_note: "Gallica, via Europeana record; not fetched"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; 1867 edition (heading is 1847); Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page"
+          holding_library: "Bibliothèque nationale de France, Sciences et techniques, S-7515"
     - year: "1899"
       place: "Paris"
       publisher: null
@@ -7414,13 +8364,15 @@
         - repository: "Gallica (BnF)"
           url: "https://gallica.bnf.fr/ark:/12148/bpt6k5542548g"
           format: "scans"
-          verified: false
-          check_note: "Gallica, via Europeana record; not fetched"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; 1899 edition; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page"
+          holding_library: "Bibliothèque nationale de France, Sciences et techniques, 8-S-10255 (1)"
         - repository: "Gallica (BnF)"
           url: "https://gallica.bnf.fr/ark:/12148/bpt6k5543797z"
           format: "scans"
-          verified: false
-          check_note: "Gallica, via Europeana record; not fetched"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; 1899 edition; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page"
+          holding_library: "Bibliothèque nationale de France, Sciences et techniques, 8-S-10255 (2)"
     - year: "e-text"
       place: null
       publisher: null
@@ -7467,18 +8419,32 @@
         - repository: "Gallica (BnF)"
           url: "https://gallica.bnf.fr/ark:/12148/bpt6k316834h"
           format: "scans"
-          verified: false
-          check_note: "Gallica, via Europeana record; not fetched"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; 175 pp. + [8] pl.; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page"
+          holding_library: "Bibliothèque nationale de France, Arsenal, 16-Z-19176"
         - repository: "Biodiversity Heritage Library"
           url: "https://doi.org/10.5962/bhl.title.160198"
           format: "scans"
-          verified: false
-          check_note: "BHL DOI from Europeana/BHL metadata; not fetched (BHL blocks scripts). Usually the same scan as the IA copy"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; BHL item 268725; IA fleursnaturelle00lach"
+          holding_library: "Cornell University Library"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_268725"
+          format: "scans"
+          verified: true
+          holding_library: "Cornell University Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: "A Paris trade florist's manual with an appended dictionary; useful for actual practice."
   sources:
     - "origins-and-continental.md"
     - "ephemera-periodicals-and-bibliographies.md"
+    - "manual-link-check-results.tsv"
 - id: "fertiault-langage-des-fleurs-illustre"
   title: "Le Langage des fleurs illustré"
   title_english: "The Language of Flowers, Illustrated"
@@ -7499,8 +8465,9 @@
         - repository: "Gallica (BnF)"
           url: "https://gallica.bnf.fr/ark:/12148/bpt6k11817433"
           format: "scans"
-          verified: false
-          check_note: "Gallica, via Europeana record; not fetched"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; 155 pp.; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page"
+          holding_library: "Bibliothèque nationale de France, Sciences et techniques, S-27072"
     - year: "other"
       place: null
       publisher: null
@@ -7531,8 +8498,9 @@
         - repository: "Gallica (BnF)"
           url: "https://gallica.bnf.fr/ark:/12148/bpt6k9613321p"
           format: "scans"
-          verified: false
-          check_note: "Gallica, via Europeana record; not fetched"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; 130 pp.; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page"
+          holding_library: "Bibliothèque nationale de France, Sciences et techniques, S-23431"
   links: []
   notes: "A popular Lille chapbook-type publisher."
   sources:
@@ -7557,8 +8525,9 @@
         - repository: "Gallica (BnF)"
           url: "https://gallica.bnf.fr/ark:/12148/bpt6k14217257"
           format: "scans"
-          verified: false
-          check_note: "Gallica, via Europeana record; not fetched"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page"
+          holding_library: "Bibliothèque nationale de France, Sciences et techniques, S-29709"
     - year: "1852"
       place: "Paris"
       publisher: "Victor Lecou"
@@ -7574,8 +8543,9 @@
         - repository: "Biodiversity Heritage Library"
           url: "https://doi.org/10.5962/bhl.title.160083"
           format: "scans"
-          verified: false
-          check_note: "BHL DOI from Europeana/BHL metadata; not fetched (BHL blocks scripts). Usually the same scan as the IA copy"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; BHL item 268475; IA langageembleyma00rb"
+          holding_library: "Cornell University Library"
   links: []
   notes: null
   sources:
@@ -7601,8 +8571,9 @@
         - repository: "Gallica (BnF)"
           url: "https://gallica.bnf.fr/ark:/12148/bpt6k5401105p"
           format: "scans"
-          verified: false
-          check_note: "Gallica, via Europeana record; not fetched"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; 168 pp., plates; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page"
+          holding_library: "Bibliothèque nationale de France, Réserve des livres rares, 8-S-19225"
   links: []
   notes: "A philosophical (Fourierist) 'analogy' variant of the genre."
   sources:
@@ -7635,8 +8606,9 @@
         - repository: "Biodiversity Heritage Library"
           url: "https://doi.org/10.5962/bhl.title.160197"
           format: "scans"
-          verified: false
-          check_note: "BHL DOI from Europeana/BHL metadata; not fetched (BHL blocks scripts). Usually the same scan as the IA copy"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; BHL item 268723; IA nouveaulangaged00zacc"
+          holding_library: "Cornell University Library"
         - repository: "Google Books"
           url: "http://books.google.com/books/ucm?vid=UCM5324719243&printsec=frontcover"
           format: "scans"
@@ -7661,9 +8633,9 @@
         - repository: "Museo del Prado library"
           url: "https://bibliotecadigital.museodelprado.es/pradobib/es/bib/10453.do"
           format: "scans"
-          verified: false
+          verified: true
           holding_library: "Museo del Prado library"
-          check_note: "returned 403"
+          check_note: "browser check 2026-12-11: OK; Confirmed by Captain, who opened the page in the browser and supplied the OCR text of the PDF (Mad_501__1073030.pdf). Title page names Zaccone, which settles the catalogue's inferred attribution. Contents: Le Sélam p.1; Nomenclature des fleurs avec leurs symboles p.107 "
     - year: "1871"
       place: null
       publisher: null
@@ -7671,13 +8643,37 @@
         - repository: "Gallica (BnF)"
           url: "https://gallica.bnf.fr/ark:/12148/bpt6k5686575z"
           format: "scans"
-          verified: false
-          check_note: "Gallica, via Europeana record; not fetched"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; 175 pp., col. plates; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page"
+          holding_library: "Bibliothèque nationale de France, Sciences et techniques, S-35808"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_268723"
+          format: "scans"
+          verified: true
+          holding_library: "Cornell University Library (via BHL)"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/9200110/BibliographicResource_1000126557188"
+          format: "scans"
+          verified: true
+          holding_library: "Complutense University of Madrid"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: null
   sources:
     - "origins-and-continental.md"
     - "ephemera-periodicals-and-bibliographies.md"
+    - "manual-link-check-results.tsv"
 - id: "magnat-traite-langage-symbolique"
   title: "Traité du langage symbolique, emblématique et religieux des fleurs"
   title_english: "Treatise on the Symbolic, Emblematic and Religious Language of Flowers"
@@ -7706,8 +8702,9 @@
         - repository: "Biodiversity Heritage Library"
           url: "https://doi.org/10.5962/bhl.title.159885"
           format: "scans"
-          verified: false
-          check_note: "BHL DOI from Europeana/BHL metadata; not fetched (BHL blocks scripts). Usually the same scan as the IA copy"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; BHL item 267977; IA traiteydulangag00magn"
+          holding_library: "Cornell University Library"
   links: []
   notes: "The most extensive French treatise, with a Catholic and religious emphasis."
   sources:
@@ -7731,8 +8728,9 @@
         - repository: "Gallica (BnF)"
           url: "https://gallica.bnf.fr/ark:/12148/bpt6k96028635"
           format: "scans"
-          verified: false
-          check_note: "Gallica, via Europeana record; not fetched"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; First record request gave a Gallica 500 error; the retry worked; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page"
+          holding_library: "Bibliothèque nationale de France, Sciences et techniques, S-22385"
   links: []
   notes: null
   sources:
@@ -7757,8 +8755,9 @@
         - repository: "Gallica (BnF)"
           url: "https://gallica.bnf.fr/ark:/12148/bpt6k3044347c"
           format: "scans"
-          verified: false
-          check_note: "Gallica, via Europeana record; not fetched"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; 127 pp., col. plates; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page"
+          holding_library: "Bibliothèque nationale de France, Sciences et techniques, S-27347"
   links: []
   notes: null
   sources:
@@ -7783,8 +8782,9 @@
         - repository: "Gallica (BnF)"
           url: "https://gallica.bnf.fr/ark:/12148/bpt6k883877x"
           format: "scans"
-          verified: false
-          check_note: "Gallica, via Europeana record; not fetched"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; 248 pp.; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page"
+          holding_library: "Bibliothèque nationale de France, Sciences et techniques, S-31981 (1)"
     - year: "1868"
       place: null
       publisher: null
@@ -7792,8 +8792,9 @@
         - repository: "Gallica (BnF)"
           url: "https://gallica.bnf.fr/ark:/12148/bpt6k883879p"
           format: "scans"
-          verified: false
-          check_note: "Gallica, via Europeana record; not fetched"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; 248 pp.; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page"
+          holding_library: "Bibliothèque nationale de France, Sciences et techniques, S-31981 (2)"
     - year: "1872"
       place: null
       publisher: null
@@ -7801,8 +8802,9 @@
         - repository: "Gallica (BnF)"
           url: "https://gallica.bnf.fr/ark:/12148/bpt6k8838755"
           format: "scans"
-          verified: false
-          check_note: "Gallica, via Europeana record; not fetched"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; 248 pp.; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page"
+          holding_library: "Bibliothèque nationale de France, Sciences et techniques, S-31981 (3)"
   links: []
   notes: "Dictionary per the title."
   sources:
@@ -7827,8 +8829,9 @@
         - repository: "Gallica (BnF)"
           url: "https://gallica.bnf.fr/ark:/12148/bpt6k9762957p"
           format: "scans"
-          verified: false
-          check_note: "Gallica, via Europeana record; not fetched"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; 210 pp.; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page"
+          holding_library: "Bibliothèque nationale de France, Sciences et techniques, S-35569"
   links: []
   notes: null
   sources:
@@ -7853,8 +8856,9 @@
         - repository: "Gallica (BnF)"
           url: "https://gallica.bnf.fr/ark:/12148/bpt6k97628669"
           format: "scans"
-          verified: false
-          check_note: "Gallica, via Europeana record; not fetched"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; 117 pp.; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page"
+          holding_library: "Bibliothèque nationale de France, Sciences et techniques, S-32997"
     - year: "1882"
       place: null
       publisher: null
@@ -7863,8 +8867,9 @@
         - repository: "Gallica (BnF)"
           url: "https://gallica.bnf.fr/ark:/12148/bpt6k1156052c"
           format: "scans"
-          verified: false
-          check_note: "Gallica, via Europeana record; not fetched"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; 140 pp.; no author in the BnF record, so the link to Poisle-Desgranges' 1868 work is still a guess; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page"
+          holding_library: "Bibliothèque nationale de France, Sciences et techniques, 8-S-3144"
   links: []
   notes: "French title reconstructed from the Europeana English title."
   sources:
@@ -7890,8 +8895,9 @@
         - repository: "Gallica (BnF)"
           url: "https://gallica.bnf.fr/ark:/12148/bpt6k30444328"
           format: "scans"
-          verified: false
-          check_note: "Gallica, via Europeana record; not fetched"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; 175 pp.; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page"
+          holding_library: "Bibliothèque nationale de France, Sciences et techniques, S-26989"
     - year: "1860s-1880s"
       place: "Paris"
       publisher: "Bernardin-Béchet"
@@ -7922,8 +8928,9 @@
         - repository: "Gallica (BnF)"
           url: "https://gallica.bnf.fr/ark:/12148/bpt6k1518992g"
           format: "scans"
-          verified: false
-          check_note: "Gallica, via Europeana record; not fetched"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; [37] leaves, 35 plates in colour; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page"
+          holding_library: "Bibliothèque nationale de France, Arsenal, 8-S-8093"
   links: []
   notes: "Author was a parish priest."
   sources:
@@ -7948,8 +8955,9 @@
         - repository: "Gallica (BnF)"
           url: "https://gallica.bnf.fr/ark:/12148/bpt6k9685401t"
           format: "scans"
-          verified: false
-          check_note: "Gallica, via Europeana record; not fetched"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; 108 pp.; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page"
+          holding_library: "Bibliothèque nationale de France, Sciences et techniques, S-35296"
   links: []
   notes: null
   sources:
@@ -7975,8 +8983,9 @@
         - repository: "Gallica (BnF)"
           url: "https://gallica.bnf.fr/ark:/12148/bpt6k1266012c"
           format: "scans"
-          verified: false
-          check_note: "Gallica, via Europeana record; not fetched"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; 108 pp.; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page"
+          holding_library: "Bibliothèque nationale de France, Sciences et techniques, 8-S-2363"
   links: []
   notes: null
   sources:
@@ -8031,8 +9040,9 @@
         - repository: "Gallica (BnF)"
           url: "https://gallica.bnf.fr/ark:/12148/bpt6k1269029k"
           format: "scans"
-          verified: false
-          check_note: "Gallica, via Europeana record; not fetched"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; 119 pp.; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page"
+          holding_library: "Bibliothèque nationale de France, Sciences et techniques, 8-S-9815"
   links: []
   notes: null
   sources:
@@ -8112,10 +9122,22 @@
           format: "scans+ocr"
           verified: true
           holding_library: "Jagiellonian mirror"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/0940431/_nnffhT1"
+          format: "scans"
+          verified: true
+          holding_library: "Digital Repository Research Institutes"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: "A poem; an early use of the phrase 'langage des fleurs' decades before La Tour."
   sources:
     - "origins-and-continental.md"
+    - "manual-link-check-results.tsv"
 - id: "castelli-selam-almanach"
   title: "Selam: ein Almanach für Freunde des Mannigfaltigen"
   title_english: "Selam: an almanac for friends of variety"
@@ -8266,7 +9288,8 @@
           url: "http://data.onb.ac.at/ABO/%2BZ45402608"
           format: "scans"
           verified: true
-          check_note: "ÖNB ABO link (Google-digitized ÖNB copy); redirects to the ÖNB viewer, HTTP 200"
+          check_note: "browser check 2026-12-11: OK; 552 pp. 1832 Vienna edition, not the 1820/[1821] first edition in the heading. First load gave an ÖNB 500 error; second load worked. Viewer 1036ECCF"
+          holding_library: "Österreichische Nationalbibliothek (305928-B ALT MAG)"
     - year: "undated"
       place: null
       publisher: null
@@ -8286,10 +9309,44 @@
           format: "scans"
           verified: false
           check_note: "ÖNB ABO link; issue details unverified"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/362/item_FCA3MGARUGXPQT4AFBTGQXY6A6MUDCF3"
+          format: "scans"
+          verified: true
+          holding_library: "Bavarian State Library"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/1321/https___id_kulturpool_at_12055875_0f49_40f1_8cce_6a4631880110_cho"
+          format: "scans"
+          verified: true
+          holding_library: "Austrian National Library"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/1321/https___id_kulturpool_at_c9a33717_8410_4ae5_ae0b_665fa4a6b289_cho"
+          format: "scans"
+          verified: true
+          holding_library: "Austrian National Library"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: "A large (c. 660-page) dictionary-plus-anthology; the most substantial early German selam book. One source (lieder.net) associates the title with Müchler."
   sources:
     - "origins-and-continental.md"
+    - "manual-link-check-results.tsv"
 - id: "symanski-selam-des-orients"
   title: "Der Selam des Orients"
   authors:
@@ -8337,7 +9394,7 @@
           format: "scans"
           verified: false
           holding_library: "SLUB Dresden"
-          check_note: "returned 403 to the script"
+          check_note: "browser check 2026-12-11: BLOCKED; Plain 403 Forbidden (http and https)"
   links: []
   notes: "An unusual applied audience: porcelain painters and embroiderers."
   sources:
@@ -8374,10 +9431,22 @@
           verified: false
           holding_library: "Deutsche Digitale Bibliothek"
           check_note: "DDB record; not opened"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/1321/https___id_kulturpool_at_8a599c2d_45e4_4dcb_a5ad_c33a688ba39f_cho"
+          format: "scans"
+          verified: true
+          holding_library: "Austrian National Library"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: null
   sources:
     - "origins-and-continental.md"
+    - "manual-link-check-results.tsv"
 - id: "halbritter-sprache-der-blumen"
   title: "Die Sprache der Blumen, theils nach dem Orientalischen der Selam, vorzüglich aber nach vaterländischen Muster-Dichtungen"
   title_english: "The Language of Flowers, partly after the Oriental selam but chiefly after model native poems"
@@ -8475,10 +9544,22 @@
           format: "scans"
           verified: true
           check_note: "ÖNB ABO link (Google-digitized ÖNB copy); redirects to the ÖNB viewer, HTTP 200"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/1321/https___id_kulturpool_at_7b341ae6_890a_4206_b8c7_fda375dd5739_cho"
+          format: "scans"
+          verified: true
+          holding_library: "Austrian National Library"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: null
   sources:
     - "origins-and-continental.md"
+    - "manual-link-check-results.tsv"
 - id: "eith-blumensprache-hohere-deutung"
   title: "Die Blumensprache oder der Blumen höhere Deutung, nebst religiösen Naturbetrachtungen"
   title_english: "The Language of Flowers, or the Higher Meaning of Flowers"
@@ -8505,10 +9586,55 @@
           url: "https://www.digitale-sammlungen.de/view/bsb11259314"
           format: "scans"
           verified: true
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/1493/item_5AC664DW5H2HDKV4GGVEN2EWDMW7K5KJ"
+          format: "scans"
+          verified: true
+          holding_library: "Bavarian State Library"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/362/item_GKOFW6BXBMAL2INNXARHCWGUPP5YEEKC"
+          format: "scans"
+          verified: true
+          holding_library: "Bavarian State Library"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/1488/item_GKOFW6BXBMAL2INNXARHCWGUPP5YEEKC"
+          format: "scans"
+          verified: true
+          holding_library: "Bavarian State Library"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/358/item_5AC664DW5H2HDKV4GGVEN2EWDMW7K5KJ"
+          format: "scans"
+          verified: true
+          holding_library: "Bavarian State Library"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: "'By a society of scholars'; religious and moral emphasis."
   sources:
     - "origins-and-continental.md"
+    - "manual-link-check-results.tsv"
 - id: "neue-vervollstandigte-blumensprache"
   title: "Neue vervollständigte Blumensprache, der Liebe und Freundschaft gewidmet"
   title_english: "New Completed Language of Flowers"
@@ -8535,10 +9661,22 @@
           format: "scans"
           verified: true
           check_note: "ÖNB ABO link (Google-digitized ÖNB copy); redirects to the ÖNB viewer, HTTP 200"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/1321/https___id_kulturpool_at_641ae4d4_2e88_46ad_ba3c_2cfac1a791df_cho"
+          format: "scans"
+          verified: true
+          holding_library: "Austrian National Library"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: null
   sources:
     - "origins-and-continental.md"
+    - "manual-link-check-results.tsv"
 - id: "allgemeine-blumensprache"
   title: "Allgemeine Blumensprache nach der neuesten Deutung"
   title_english: "General Language of Flowers according to the Latest Interpretation"
@@ -8559,11 +9697,23 @@
           url: "https://www.digitale-sammlungen.de/view/bsb10575759"
           format: "scans"
           verified: true
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/368/item_SKHJXX5F2WZBRHRKMHAJ7NNKVWFTIYMT"
+          format: "scans"
+          verified: true
+          holding_library: "Bavarian State Library"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: null
   sources:
     - "origins-and-continental.md"
     - "ephemera-periodicals-and-bibliographies.md"
+    - "manual-link-check-results.tsv"
 - id: "rumpf-brief-und-geschaftschule"
   title: "Brief- und Geschäftschule für alle Stände"
   title_english: "Letter-Writing and Business School for All Classes"
@@ -8590,10 +9740,44 @@
           url: "https://archive.org/details/bub_gb_x-NIAAAAcAAJ"
           format: "scans+ocr"
           verified: true
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/368/item_WPGOMX46FYKMB32C3BNLBHW4AJFBXCHL"
+          format: "scans"
+          verified: true
+          holding_library: "Bavarian State Library"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/1488/item_N3CBLDB6M2AGDKJY4NLI633RXD54VE2O"
+          format: "scans"
+          verified: true
+          holding_library: "Bavarian State Library"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/362/item_N3CBLDB6M2AGDKJY4NLI633RXD54VE2O"
+          format: "scans"
+          verified: true
+          holding_library: "Bavarian State Library"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: "A letter-writing manual with a Blumensprache appendix (indexed under 'Blumensprache')."
   sources:
     - "origins-and-continental.md"
+    - "manual-link-check-results.tsv"
 - id: "vollstandige-blumensprache-selam-occidents"
   title: "Vollständige Blumensprache, der Liebe und Freundschaft gewidmet, oder neuester Selam des Occidents"
   title_english: "Complete Language of Flowers, or the newest Selam of the West"
@@ -8613,10 +9797,22 @@
           url: "https://www.digitale-sammlungen.de/view/bsb10577237"
           format: "scans"
           verified: true
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/368/item_XB47OBCVTPX4ENNSIU5W7EBMJQHSJ3G7"
+          format: "scans"
+          verified: true
+          holding_library: "Bavarian State Library"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: null
   sources:
     - "origins-and-continental.md"
+    - "manual-link-check-results.tsv"
 - id: "braun-taschenbuch-deutscher-selam"
   title: "Taschenbuch der Blumensprache oder deutscher Selam"
   title_english: "Pocket Book of the Language of Flowers, or the German Selam"
@@ -8639,10 +9835,33 @@
           url: "https://www.digitale-sammlungen.de/view/bsb10575820"
           format: "scans"
           verified: true
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/1493/item_C4E5XFISP6VBLJ3XBCK7MJDIP4NH6X34"
+          format: "scans"
+          verified: true
+          holding_library: "Bavarian State Library"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/358/item_C4E5XFISP6VBLJ3XBCK7MJDIP4NH6X34"
+          format: "scans"
+          verified: true
+          holding_library: "Bavarian State Library"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: null
   sources:
     - "origins-and-continental.md"
+    - "manual-link-check-results.tsv"
 - id: "tauber-blumen-sprache-erzahlungen"
   title: "Die Blumen-Sprache, entwickelt in kleinen Erzählungen"
   title_english: "The Language of Flowers, unfolded in little stories"
@@ -8688,10 +9907,22 @@
           url: "https://www.digitale-sammlungen.de/view/bsb10260357"
           format: "scans"
           verified: true
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/368/item_RXVX75NM7WXBLUR5WZ6KBL6GX57KHTHB"
+          format: "scans"
+          verified: true
+          holding_library: "Bavarian State Library"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: null
   sources:
     - "origins-and-continental.md"
+    - "manual-link-check-results.tsv"
 - id: "latour-symbolik-der-blumen"
   title: "Symbolik der Blumen: vollständigste Blumensprache, Blumenkalender, Blumenuhr... nebst einem Wörterbuche der Blumen"
   title_english: "Symbolism of Flowers"
@@ -8777,10 +10008,33 @@
           url: "https://www.digitale-sammlungen.de/view/bsb10575760"
           format: "scans"
           verified: true
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/1493/item_2R5FRQQGC2CTDGUIY4QYGVFPADM3WVPT"
+          format: "scans"
+          verified: true
+          holding_library: "Bavarian State Library"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/358/item_2R5FRQQGC2CTDGUIY4QYGVFPADM3WVPT"
+          format: "scans"
+          verified: true
+          holding_library: "Bavarian State Library"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: null
   sources:
     - "origins-and-continental.md"
+    - "manual-link-check-results.tsv"
 - id: "flora-unterhaltungsspiel"
   title: "Flora: Unterhaltungsspiel... Die Blumensprache"
   title_english: "Flora: a parlour game... The Language of Flowers"
@@ -8801,10 +10055,22 @@
           url: "https://www.digitale-sammlungen.de/view/bsb10522762"
           format: "scans"
           verified: true
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/1488/item_MMKCLGJLXPSWZHR27KH36EP2YXCFYVT2"
+          format: "scans"
+          verified: true
+          holding_library: "Bavarian State Library"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: "Borderline ephemera (a game)."
   sources:
     - "origins-and-continental.md"
+    - "manual-link-check-results.tsv"
 - id: "gemminger-blumensprache-christlicher-deutung"
   title: "Die Blumensprache in christlicher Deutung"
   title_english: "The Language of Flowers in Christian Interpretation"
@@ -8836,10 +10102,55 @@
           url: "https://www.digitale-sammlungen.de/view/bsb11185921"
           format: "scans"
           verified: true
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/1488/item_HF2W6HWUW2MCFQTAJLDZ2RKRL2OLNPNJ"
+          format: "scans"
+          verified: true
+          holding_library: "Bavarian State Library"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/1493/item_6AUN4XQAIXE2NL5TUGI6MDTZB3EQUNZX"
+          format: "scans"
+          verified: true
+          holding_library: "Bavarian State Library"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/358/item_6AUN4XQAIXE2NL5TUGI6MDTZB3EQUNZX"
+          format: "scans"
+          verified: true
+          holding_library: "Bavarian State Library"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/362/item_HF2W6HWUW2MCFQTAJLDZ2RKRL2OLNPNJ"
+          format: "scans"
+          verified: true
+          holding_library: "Bavarian State Library"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: null
   sources:
     - "origins-and-continental.md"
+    - "manual-link-check-results.tsv"
 - id: "deutsche-blumensprache-sommersaison"
   title: "Deutsche Blumensprache für alle Monate der Sommersaison"
   title_english: "German Language of Flowers for Every Month of the Summer Season"
@@ -8860,10 +10171,33 @@
           url: "https://www.digitale-sammlungen.de/view/bsb10575761"
           format: "scans"
           verified: true
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/1493/item_6JSE6MQ55B7J24YSI4C52WD3XHIIEQTW"
+          format: "scans"
+          verified: true
+          holding_library: "Bavarian State Library"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/358/item_6JSE6MQ55B7J24YSI4C52WD3XHIIEQTW"
+          format: "scans"
+          verified: true
+          holding_library: "Bavarian State Library"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: null
   sources:
     - "origins-and-continental.md"
+    - "manual-link-check-results.tsv"
 - id: "burger-blumensprache-neueste-deutung"
   title: "Der Blumensprache neueste Deutung in poetischer und prosaischer Form"
   title_english: "The Newest Interpretation of the Language of Flowers"
@@ -8900,11 +10234,45 @@
           format: "record"
           verified: false
           holding_library: "MANDA (Hungary)"
-          check_note: "not verified"
+          check_note: "browser check 2026-12-11: BROKEN; Page did not finish loading in 50 s+ (timed out again)"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/2048128/158631"
+          format: "scans"
+          verified: true
+          holding_library: "Pastoral Office of the Lutheran Parish of Miskolc"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/362/item_I2HVR6ZVSFO2PFO2WOEFP2KDRRXNQBHH"
+          format: "scans"
+          verified: true
+          holding_library: "Bavarian State Library"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/1488/item_I2HVR6ZVSFO2PFO2WOEFP2KDRRXNQBHH"
+          format: "scans"
+          verified: true
+          holding_library: "Bavarian State Library"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: null
   sources:
     - "origins-and-continental.md"
+    - "manual-link-check-results.tsv"
 - id: "holl-deutsche-hausfreund"
   title: "Der deutsche Hausfreund: ein Volksbuch für Jung und Alt"
   title_english: "The German Household Friend"
@@ -8926,10 +10294,33 @@
           url: "https://www.digitale-sammlungen.de/view/bsb11355485"
           format: "scans"
           verified: true
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/1493/item_7T5V2YKDZ6FYMQ4DCZGS66G22CKEUDJI"
+          format: "scans"
+          verified: true
+          holding_library: "Bavarian State Library"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/358/item_7T5V2YKDZ6FYMQ4DCZGS66G22CKEUDJI"
+          format: "scans"
+          verified: true
+          holding_library: "Bavarian State Library"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: "Blumensprache in a section (indexed under 'Blumensprache')."
   sources:
     - "origins-and-continental.md"
+    - "manual-link-check-results.tsv"
 - id: "vollstandigste-blumensprache-1878"
   title: "Vollständigste Blumensprache oder die Deutung der Blumen"
   title_english: "The Most Complete Language of Flowers"
@@ -8950,10 +10341,33 @@
           url: "https://www.digitale-sammlungen.de/view/bsb11373630"
           format: "scans"
           verified: true
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/362/item_ICTHNFDERTSHZPNEOEGOEHSYDDTFZOD3"
+          format: "scans"
+          verified: true
+          holding_library: "Bavarian State Library"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/1488/item_ICTHNFDERTSHZPNEOEGOEHSYDDTFZOD3"
+          format: "scans"
+          verified: true
+          holding_library: "Bavarian State Library"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: null
   sources:
     - "origins-and-continental.md"
+    - "manual-link-check-results.tsv"
 - id: "klaehr-blumensprache-lustspiel"
   title: "Die Blumensprache. Lustspiel in 3 Akten"
   title_english: "The Language of Flowers: a comedy in 3 acts"
@@ -8975,11 +10389,24 @@
           url: "http://data.onb.ac.at/ABO/%2BZ136762308"
           format: "scans"
           verified: true
-          check_note: "ÖNB ABO link (Google-digitized ÖNB copy); redirects to the ÖNB viewer, HTTP 200"
+          check_note: "browser check 2026-12-11: OK; A comedy, as the catalogue says. Viewer 1026E7D7; PDF-Service and IIIF https://api.onb.ac.at/iiif/presentation/v3/manifest/1026E7D7; 264 scans"
+          holding_library: "Österreichische Nationalbibliothek (3904-A ALT MAG)"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/1321/https___id_kulturpool_at_b9fbe048_a455_43df_aaab_47f5ebfbbcb7_cho"
+          format: "scans"
+          verified: true
+          holding_library: "Austrian National Library"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: "Related German item, not core (a comedy)."
   sources:
     - "origins-and-continental.md"
+    - "manual-link-check-results.tsv"
 - id: "preisberg-kleider-sprache"
   title: "Die Kleider-Sprache. Ein Pendant zur Blumen-Sprache"
   title_english: "The Language of Clothes: a companion to the Language of Flowers"
@@ -9001,7 +10428,8 @@
           url: "http://data.onb.ac.at/ABO/%2BZ256300402"
           format: "scans"
           verified: true
-          check_note: "ÖNB ABO link (Google-digitized ÖNB copy); redirects to the ÖNB viewer, HTTP 200"
+          check_note: "browser check 2026-12-11: OK; 16 pp. Viewer 113237A6; IIIF https://api.onb.ac.at/iiif/presentation/v3/manifest/113237A6"
+          holding_library: "Österreichische Nationalbibliothek (146797-A NEU MAG)"
   links: []
   notes: "Related German item, not core."
   sources:
@@ -9151,8 +10579,9 @@
         - repository: "Biodiversity Heritage Library"
           url: "https://doi.org/10.5962/bhl.title.160235"
           format: "scans"
-          verified: false
-          check_note: "BHL DOI from Europeana/BHL metadata; not fetched (BHL blocks scripts). Usually the same scan as the IA copy"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; BHL item 268789; IA nuovolinguaggio00"
+          holding_library: "Cornell University Library"
   links: []
   notes: null
   sources:
@@ -9225,9 +10654,9 @@
         - repository: "Biblioteca Digital Hispánica (BNE)"
           url: "http://bdh-rd.bne.es/viewer.vm?id=0000097859&page=1"
           format: "scans"
-          verified: false
+          verified: true
           holding_library: "BNE"
-          check_note: "via Europeana record; BNE returned 403"
+          check_note: "browser check 2026-12-11: OK; Read from Captain's paste of the BNE Digital record in their own browser, 2026-12-11; 80 p.; short id 0139365882; catalogue record https://catalogo.bne.es/permalink/34BNE_INST/f0qo1i/alma991013208639708606. Captain downloaded the PDF to data/sources/1854_torre-pasatiemp"
   links: []
   notes: null
   sources:
@@ -9280,8 +10709,9 @@
         - repository: "Gallica (BnF)"
           url: "https://gallica.bnf.fr/ark:/12148/bpt6k147592g"
           format: "scans"
-          verified: false
-          check_note: "Gallica, via Europeana record; not fetched"
+          verified: true
+          check_note: "browser check 2026-12-11: OK; 248 pp.; BnF record gives no text mode, so OCR may be missing; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page"
+          holding_library: "Bibliothèque nationale de France, Sciences et techniques, 8-S-6710"
   links: []
   notes: null
   sources:
@@ -9521,11 +10951,23 @@
           verified: true
           holding_library: "Czech Digital Library"
           check_note: "returned HTTP 200"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/118/uuid_98b67853"
+          format: "scans"
+          verified: true
+          holding_library: "Municipal Library of Prague"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: "The 1873, 1881 and c. 1900 items share a title and may be distinct works; kept together as in the report. Europeana lists a 1900 Květomluva (ephemera file X13)."
   sources:
     - "origins-and-continental.md"
     - "ephemera-periodicals-and-bibliographies.md"
+    - "manual-link-check-results.tsv"
 - id: "malling-flora-blomstersprog"
   title: "Flora, eller Blomster- og Bladesprog"
   title_english: "Flora, or the Language of Flowers and Leaves"
@@ -9581,7 +11023,7 @@
           format: "record"
           verified: false
           holding_library: "Budapest History Museum"
-          check_note: "link timed out"
+          check_note: "browser check 2026-12-11: BROKEN; Page did not finish loading in 50 s (timed out twice; same as the other mandadb link)"
   links: []
   notes: "Probably a print or sheet rather than a book; unverified."
   sources:
@@ -9669,6 +11111,24 @@
           url: "https://archive.org/details/sim_godeys-magazine_1868-04_76_454"
           format: "scans+ocr"
           verified: true
+        - repository: "Internet Archive"
+          url: "https://archive.org/details/sim_godeys-magazine_1868-06_76_456"
+          format: "scans+ocr"
+          verified: true
+          holding_library: "Internet Archive"
+          check_note: "browser check 2026-12-11: OK; Part 2 check: no 'Language of Flowers' heading in the OCR, so the series seems to skip June"
+        - repository: "Internet Archive"
+          url: "https://archive.org/details/sim_godeys-magazine_1868-11_77_461"
+          format: "scans+ocr"
+          verified: true
+          holding_library: "Internet Archive"
+          check_note: "browser check 2026-12-11: OK; Part 2 check: no 'Language of Flowers' heading in the OCR. The October instalment ends at S-words (Sharpness to Stratagem…), so T to Z may be in Nov/Dec under an OCR-garbled heading; read Arm-Chair pages by eye"
+        - repository: "Internet Archive"
+          url: "https://archive.org/details/sim_godeys-magazine_1868-12_77_462"
+          format: "scans+ocr"
+          verified: true
+          holding_library: "Internet Archive"
+          check_note: "browser check 2026-12-11: OK; Part 2 check: no 'Language of Flowers' heading in the OCR; same caveat as November"
     - year: "1868-05"
       place: null
       publisher: "Godey's Lady's Book"
@@ -10418,7 +11878,7 @@
           format: "record"
           verified: true
           holding_library: "The Met"
-          check_note: "[V] Met API"
+          check_note: "browser check 2026-12-11: OK; No image online"
   links: []
   notes: "Very early (pre-La Tour) Central European floral-message card. Language/country inferred loosely as Central European; not stated in the report."
   sources:
@@ -10445,7 +11905,7 @@
           format: "record"
           verified: true
           holding_library: "The Met"
-          check_note: "[V] Met API"
+          check_note: "browser check 2026-12-11: OK; Public domain image download"
         - repository: "The Met"
           url: "https://www.metmuseum.org/art/collection/search/423401"
           format: "record"
@@ -10519,7 +11979,7 @@
           format: "record"
           verified: true
           holding_library: "The Met"
-          check_note: "[V] Met API"
+          check_note: "browser check 2026-12-11: OK; Series title on back: 'Language of Flowers or Courtship Made Easy', 50 cards"
         - repository: "The Met"
           url: "https://www.metmuseum.org/art/collection/search/895610"
           format: "record"
@@ -10634,7 +12094,7 @@
           format: "record"
           verified: true
           holding_library: "The Met"
-          check_note: "[V] Met API"
+          check_note: "browser check 2026-12-11: OK; No image online"
     - year: "19th c."
       place: null
       publisher: null
@@ -10645,7 +12105,7 @@
           format: "record"
           verified: false
           holding_library: "Fitzwilliam Museum"
-          check_note: "[S] found through search-engine indexing only; site blocks automated fetches; server timed out"
+          check_note: "browser check 2026-12-11: BROKEN; TLS certificate name mismatch (ERR_CERT_COMMON_NAME_INVALID); site may have moved"
   links: []
   notes: "Ephemera file E6, E7 and the Rimmel half of E23 combined."
   sources:
@@ -10824,7 +12284,68 @@
           url: "https://www.europeana.eu/item/1542/IMA00035992"
           format: "record"
           verified: true
-          check_note: "[V] Europeana API"
+          check_note: "browser check 2026-12-11: OK; Europeana record confirmed by Captain in their own browser (the pane hit a Cloudflare loop). Source record, read in the browser: https://imago.regione.emilia-romagna.it/opac/resource/langage-des-fleurs-bluet-delicatesse/IMA00035992 : 1 chromolithograph trade card, 115x7"
+          holding_library: "Catalogo Collettivo digitale IMAGO, Italy (Museo della Figurina, Comune di Modena)"
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/1542/IMA00035996"
+          format: "scans"
+          verified: true
+          holding_library: "Catalogo Collettivo digitale IMAGO, Italy"
+          check_note: "found in browser sweep 2026-12-11"
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/1542/IMA00036011"
+          format: "scans"
+          verified: true
+          holding_library: "Catalogo Collettivo digitale IMAGO, Italy"
+          check_note: "found in browser sweep 2026-12-11"
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/1542/IMA00036013"
+          format: "scans"
+          verified: true
+          holding_library: "Catalogo Collettivo digitale IMAGO, Italy"
+          check_note: "found in browser sweep 2026-12-11"
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/1542/IMA00036008"
+          format: "scans"
+          verified: true
+          holding_library: "Catalogo Collettivo digitale IMAGO, Italy"
+          check_note: "found in browser sweep 2026-12-11"
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/1542/IMA00035985"
+          format: "scans"
+          verified: true
+          holding_library: "Catalogo Collettivo digitale IMAGO, Italy"
+          check_note: "found in browser sweep 2026-12-11"
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/1542/IMA00036000"
+          format: "scans"
+          verified: true
+          holding_library: "Catalogo Collettivo digitale IMAGO, Italy"
+          check_note: "found in browser sweep 2026-12-11"
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/1542/IMA00035989"
+          format: "scans"
+          verified: true
+          holding_library: "Catalogo Collettivo digitale IMAGO, Italy"
+          check_note: "found in browser sweep 2026-12-11"
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/1542/IMA00035991"
+          format: "scans"
+          verified: true
+          holding_library: "Catalogo Collettivo digitale IMAGO, Italy"
+          check_note: "found in browser sweep 2026-12-11"
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/1542/IMA00036007"
+          format: "scans"
+          verified: true
+          holding_library: "Catalogo Collettivo digitale IMAGO, Italy"
+          check_note: "found in browser sweep 2026-12-11"
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/1542/IMA00036003"
+          format: "scans"
+          verified: true
+          holding_library: "Catalogo Collettivo digitale IMAGO, Italy"
+          check_note: "found in browser sweep 2026-12-11"
     - year: "19th c."
       place: null
       publisher: null
@@ -10835,11 +12356,78 @@
           format: "record"
           verified: false
           holding_library: "Fitzwilliam Museum"
-          check_note: "[S] found through search-engine indexing only; site blocks automated fetches; server timed out"
+          check_note: "browser check 2026-12-11: BROKEN; TLS certificate name mismatch (ERR_CERT_COMMON_NAME_INVALID)"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/1542/IMA00035979"
+          format: "scans"
+          verified: true
+          holding_library: "Catalogo Collettivo digitale IMAGO"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/1542/IMA00035977"
+          format: "scans"
+          verified: true
+          holding_library: "Catalogo Collettivo digitale IMAGO"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/1542/IMA00035980"
+          format: "scans"
+          verified: true
+          holding_library: "Catalogo Collettivo digitale IMAGO"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/1542/IMA00035981"
+          format: "scans"
+          verified: true
+          holding_library: "Catalogo Collettivo digitale IMAGO"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/1542/IMA00035982"
+          format: "scans"
+          verified: true
+          holding_library: "Catalogo Collettivo digitale IMAGO"
+          check_note: "found in browser sweep 2026-12-11"
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/1542/IMA00035978"
+          format: "scans"
+          verified: true
+          holding_library: "Catalogo Collettivo digitale IMAGO"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: "French commercial card vocabulary (e.g. Bluet = Délicatesse; Rose = Beauté; Myosotis = Ne m'oubliez pas)."
   sources:
     - "ephemera-periodicals-and-bibliographies.md"
+    - "manual-link-check-results.tsv"
 - id: "prang-chromolithographs"
   title: "Louis Prang & Co. chromolithographs and cards (including boxed 'Language of Flowers' sets)"
   authors:
@@ -10948,15 +12536,15 @@
         - repository: "MFA Boston"
           url: "https://collections.mfa.org/objects/250546/language-of-flowers"
           format: "record"
-          verified: false
+          verified: true
           holding_library: "MFA Boston"
-          check_note: "[S] found through search-engine indexing only; site blocks automated fetches"
+          check_note: "browser check 2026-12-11: OK; 80 pp., Sargent bequest"
         - repository: "MFA Boston"
           url: "https://collections.mfa.org/objects/168146/language-of-flowers"
           format: "record"
-          verified: false
+          verified: true
           holding_library: "MFA Boston"
-          check_note: "[S] found through search-engine indexing only; site blocks automated fetches"
+          check_note: "browser check 2026-12-11: OK; Printed boards; MFA page offers image download"
   links: []
   notes: null
   sources:
@@ -11041,7 +12629,8 @@
           url: "https://www.europeana.eu/item/9200522/ark__12148_btv1b9074944r"
           format: "record"
           verified: true
-          check_note: "[V] Europeana API"
+          check_note: "browser check 2026-12-11: OK; Read from Captain's paste of the item page in their own browser, 2026-12-11. Sheet music with illustrated cover; source record http://gallica.bnf.fr/ark:/12148/btv1b9074944r. Catalogue entry besancon-langage-des-fleurs-valse"
+          holding_library: "Bibliothèque nationale de France"
   links: []
   notes: null
   sources:
@@ -11065,7 +12654,8 @@
           url: "https://www.europeana.eu/item/2022717/bnesearch_detalle_bdh0000164750"
           format: "record"
           verified: true
-          check_note: "[V] Europeana API"
+          check_note: "browser check 2026-12-11: OK; Read from Captain's paste of the item page in their own browser, 2026-12-11. Sheet music; No 7070 in 'La música en el Boletín de la Propiedad Intelectual' (BNE 1997). Source viewer http://bdh-rd.bne.es/viewer.vm?id=0000164750&page=1"
+          holding_library: "Biblioteca Nacional de España"
   links: []
   notes: "Country here is the holding library's (BNE); place of publication not stated."
   sources:
@@ -11160,7 +12750,9 @@
   links:
     - url: "https://gardens.si.edu/exhibitions/current-exhibitions/floral-fashions-from-bouquets-to-buttonholes"
       note: "exhibit; site was down when checked [S]"
-      verified: false
+      verified: true
+      check_note: "browser check 2026-12-11: OK; Exhibit on bouquet holders and the language of flowers; site is up now"
+      holding_library: "Smithsonian Gardens"
   notes: "Over 250 bouquet holders."
   sources:
     - "ephemera-periodicals-and-bibliographies.md"
@@ -11251,7 +12843,9 @@
   links:
     - url: "https://www.metmuseum.org/essays/rose-floriography-valentine"
       note: "search-indexed; Met HTML returns 429 to bots [S]"
-      verified: false
+      verified: true
+      check_note: "browser check 2026-12-11: OK; Essay dated 13 Feb 2026; covers N75 cards"
+      holding_library: "The Metropolitan Museum of Art"
   notes: "Rosin Collection valentines + N75 cards + Greenaway."
   sources:
     - "ephemera-periodicals-and-bibliographies.md"
@@ -11286,9 +12880,12 @@
     - url: "https://www.loc.gov/search/?q=%22language+of+flowers%22&fa=original-format:notated+music"
       note: "re-run this search in a browser (LoC blocked automated access) [U]"
       verified: false
+      check_note: "browser check 2026-12-11: BLOCKED; Cloudflare challenge"
     - url: "https://www.loc.gov/item/2023790784/"
       note: "Westendorf, 'Birth of the Flower' (1880): the only floral-themed LoC sheet music found; not LoF"
-      verified: false
+      verified: true
+      check_note: "browser check 2026-12-11: OK; Read from Captain's paste of the item page in their own browser, 2026-12-11. Piano score; matches the catalogue note (floral-themed sheet music, not a language-of-flowers work). LCCN permalink https://lccn.loc.gov/2023790784; images https://www.loc.gov/resource/music.mu"
+      holding_library: "Library of Congress, Music Division (Edison sheet music collection, Box 138, ML31 .E3)"
   notes: "Searches found no LoC LoF sheet music by title."
   sources:
     - "ephemera-periodicals-and-bibliographies.md"
@@ -11310,7 +12907,9 @@
       verified: true
     - url: "https://digitalcollections.nypl.org/collections/les-roses"
       note: "NYPL 'Les Roses' collection (Redouté), noted alongside [S]"
-      verified: false
+      verified: true
+      check_note: "browser check 2026-12-11: OK; Redirects to /collections/b6309a70-c647-012f-d6d0-58d385a7bc34; Redouté's roses, as the catalogue note says"
+      holding_library: "NYPL, Wallach Division, Print Collection (MEM+ R323r)"
   notes: null
   sources:
     - "ephemera-periodicals-and-bibliographies.md"
@@ -11811,7 +13410,7 @@
           format: "etext"
           verified: false
           holding_library: "Oxford Text Archive"
-          check_note: "[S] found through search-engine indexing only; site blocks automated fetches; EEBO-TCP TEI text (CC0), A02823; OTA blocked bots"
+          check_note: "browser check 2026-12-11: BROKEN; Page did not finish loading in 50 s (timed out)"
         - repository: "Wellcome Collection"
           url: "https://wellcomecollection.org/works/h34g56aw"
           format: "record"
@@ -12267,10 +13866,14 @@
   links:
     - url: "https://www.biodiversitylibrary.org/browse/collection/109"
       note: "collection 109 [S]"
-      verified: false
+      verified: true
+      check_note: "browser check 2026-12-11: OK; 178 titles / 189 volumes on one page"
+      holding_library: "various"
     - url: "https://www.biodiversitylibrary.org/subject/Flower+language"
       note: "subject browse 'Flower language' (BHL blocks bots; cited in all three book files) [S]"
-      verified: false
+      verified: true
+      check_note: "browser check 2026-12-11: OK; Loads; sweep not finished"
+      holding_library: "various"
   notes: "Chicago Botanic Garden Lenhardt Library NEH-funded digitization of 62 rare 19th-c. LoF books, plus Cornell titles. Also /browse/collection/LanguageofFlowers. The largest open corpus; mirrored on archive.org (Appendix A)."
   sources:
     - "ephemera-periodicals-and-bibliographies.md"
@@ -12312,10 +13915,14 @@
   links:
     - url: "https://digital.library.cornell.edu/collections/flowers"
       note: "92 rare texts, early 19th c.-1950s [S]"
-      verified: false
+      verified: true
+      check_note: "browser check 2026-12-11: OK; 92 rare texts, early 19th c.–1950s"
+      holding_library: "Cornell University Library"
     - url: "https://digital.library.cornell.edu/catalog/flow2655837"
       note: "example 'flow' item ID (british-books.md); unverified (403)"
-      verified: false
+      verified: true
+      check_note: "browser check 2026-12-11: OK; 362 page images; contents list a Vocabulary"
+      holding_library: "Cornell University Library"
   notes: "Albert R. Mann Library. Cornell items are also on archive.org with the cu3192... prefix (89 items in the IA appendix); HathiTrust holds parallel copies (HT records 102824505-102824565 are largely this collection)."
   sources:
     - "ephemera-periodicals-and-bibliographies.md"
@@ -12730,10 +14337,22 @@
       publisher: "Partridge & Oakey"
       note: "not-found-online."
       copies: []
+    - year: "undated"
+      place: null
+      publisher: null
+      note: "added from browser sweep 2026-12-11"
+      copies:
+        - repository: "Europeana"
+          url: "https://www.europeana.eu/item/9200143/BibliographicResource_2000069432202"
+          format: "scans"
+          verified: true
+          holding_library: "Bodleian Libraries, University of Oxford"
+          check_note: "found in browser sweep 2026-12-11"
   links: []
   notes: "not-found-online. Cited in ephemera file section 4d #28 [Elliott]."
   sources:
     - "ephemera-periodicals-and-bibliographies.md"
+    - "manual-link-check-results.tsv"
 - id: "gumley-house-catholic-language-of-flowers"
   title: "The Catholic Language of Flowers"
   authors:

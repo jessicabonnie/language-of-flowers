@@ -8,8 +8,8 @@ The catalogue merges four research reports: `american-books.md`, `british-books.
 
 ## Summary
 
-- Works: **355**; editions: **551**; online copies: **810** (594 verified).
-- Works with no copy online (`not-found-online`): **35**.
+- Works: **355**; editions: **677**; online copies: **949** (807 verified).
+- Works with no copy online (`not-found-online`): **34**.
 - Relations: adaptation-of 10, cites 15, plagiarism-of 1, related-to 28, translation-of 6.
 
 | Type | Works |
@@ -63,11 +63,11 @@ All works, sorted by first-publication year. Undated works come last.
 | 1723 | [A. de La Motraye's Travels through Europe, Asia and Africa / Voyages du Sr. A. de La Motraye](#la-motraye-travels) | Aubry de La Mottraye | English | precursor | 3 | unknown |
 | 1763 | [Letters of the Right Honourable Lady M--y W----y M----e (Turkish Embassy Letters)](#montagu-turkish-embassy-letters) | Lady Mary Wortley Montagu | English | precursor | 7 | partial |
 | 1768 | [Lettres de Milady Worthley Montague / Lettres de milady Montague, ambassadrice d'Angleterre à la Porte ottomane](#montagu-lettres-french) | Lady Mary Wortley Montagu | French | precursor | 4 | partial |
-| 1774 | [Épitre au roi, Le Langage des fleurs, et deux poëmes héroïques](#barbier-epitre-au-roi) | Barbier de Bligniéres | French | precursor | 1 | no |
+| 1774 | [Épitre au roi, Le Langage des fleurs, et deux poëmes héroïques](#barbier-epitre-au-roi) | Barbier de Bligniéres | French | precursor | 2 | no |
 | 1787 | [Tableau général de l'Empire othoman](#dohsson-tableau-general) | Ignatius Mouradgea d'Ohsson | French | precursor | 2 | no |
 | 1808 | [Les Fleurs, idylles morales](#dubos-fleurs-idylles-morales) | Constant Dubos | French | book | 0 | unknown |
 | 1809 | [Sur le langage des fleurs; Dictionnaire du langage des fleurs (in Fundgruben des Orients / Mines de l'Orient, vol. 1)](#hammer-sur-le-langage-des-fleurs) | Joseph von Hammer-Purgstall | French | precursor | 2 | yes |
-| 1810/1811 | [Abécédaire de Flore, ou Langage des fleurs](#delachenaye-abecedaire-de-flore) | B. Delachénaye | French | book | 1 | yes |
+| 1810/1811 | [Abécédaire de Flore, ou Langage des fleurs](#delachenaye-abecedaire-de-flore) | B. Delachénaye | French | book | 2 | yes |
 | 1810 | [La Botanique historique et littéraire](#genlis-botanique-historique) | Stéphanie-Félicité, comtesse de Genlis | French | precursor | 1 | no |
 | 1810 | [Les Ruines de Babylone](#pixerecourt-ruines-de-babylone) | Pixérécourt | French | precursor | 0 | no |
 | 1810 | [Lettres à Sophie sur la physique, la chimie et l'histoire naturelle](#martin-lettres-a-sophie) | Louis-Aimé Martin | French | precursor | 2 | no |
@@ -80,14 +80,14 @@ All works, sorted by first-publication year. Undated works come last.
 | [1818] | [Die Blumensprache](#blumensprache-warendorf-1818) |  | German | book | 1 | likely |
 | 1818 | [Les Fleurs](#mollevaut-les-fleurs) | Mollevaut | French | book | 0 | unknown |
 | 1819 | [Emblêmes de Flore](#lucot-emblemes-de-flore) | Alexis Lucot | French | book | 0 | unknown |
-| [1819] | [Le Langage des fleurs](#latour-langage-des-fleurs) | Charlotte de La Tour (pseudonym); Louise Cortambert (attributed); Louis-Aimé Martin (attributed) | French | book | 8 | yes |
+| [1819] | [Le Langage des fleurs](#latour-langage-des-fleurs) | Charlotte de La Tour (pseudonym); Louise Cortambert (attributed); Louis-Aimé Martin (attributed) | French | book | 11 | yes |
 | 1819 | [Noten und Abhandlungen zum West-östlichen Divan (section 'Blumen- und Zeichenwechsel')](#goethe-noten-west-ostlicher-divan) | Goethe | German | precursor | 1 | unknown |
 | 1820s-1850s | [British annuals and gift books (Friendship's Offering, The Keepsake, Forget Me Not)](#british-annuals-runs) |  | English | finding-aid | 0 | no |
 | 1820 | [Die Blumensprache oder Bedeutung der Blumen nach orientalischer Art: ein Toilettengeschenk](#blumensprache-orientalischer-art-1820) |  | German | book | 1 | yes |
-| 1820/[1821] | [Selam oder die Sprache der Blumen](#symanski-selam) | Johann Daniel Symanski ('J. D. S.'); Karl Friedrich Müchler (attributed) | German | book | 6 | yes |
+| 1820/[1821] | [Selam oder die Sprache der Blumen](#symanski-selam) | Johann Daniel Symanski ('J. D. S.'); Karl Friedrich Müchler (attributed) | German | book | 9 | yes |
 | 1821 | [Langage de Flore, ou Nouvelle manière de communiquer ses pensées, sans se voir, sans se parler, sans s'écrire](#troncin-langage-de-flore) | J. P. Troncin | French | book | 1 | yes |
 | 1821 | [Le Langage des plantes, des fleurs et des couleurs, ou Dictionnaire complet des plantes, fleurs et couleurs symboliques](#langage-des-plantes-1821) |  | French | book | 1 | likely |
-| 1822 | [Die Blumen-Sprache, nach vaterländischen Dichtungen: eine Frühlingsgabe](#august-blumen-sprache) | H. August | German | book | 2 | likely |
+| 1822 | [Die Blumen-Sprache, nach vaterländischen Dichtungen: eine Frühlingsgabe](#august-blumen-sprache) | H. August | German | book | 3 | likely |
 | 1822 | [Wörterbuch der Blumensprache für Verzierungsmahler und Stickerinnen](#voigt-worterbuch-der-blumensprache) | Amalie von Voigt | German | book | 1 | yes |
 | 1823 | [Flora Domestica](#kent-flora-domestica) | Elizabeth Kent | English | precursor | 2 | no |
 | 1824 | [Flora Historica](#phillips-flora-historica) | Henry Phillips | English | plant-lore | 2 | no |
@@ -100,7 +100,7 @@ All works, sorted by first-publication year. Undated works come last.
 | 1828 | [Circle of the Seasons, and Perpetual Key to the Calendar](#forster-circle-of-the-seasons) | T. I. M. Forster | English | plant-lore | 1 | no |
 | 1829 | [Flora's Dictionary](#wirt-floras-dictionary) | Elizabeth Washington Gamble Wirt | English | book | 5 | yes |
 | 1829 | [The Garland of Flora](#dix-garland-of-flora) | Dorothea Lynde Dix | English | book | 1 | unknown |
-| 1829 | [Thier-Gespräch: ein Schwank als Wortspiel und die orientalische Blumensprache](#thier-gesprach) |  | German | book | 1 | likely |
+| 1829 | [Thier-Gespräch: ein Schwank als Wortspiel und die orientalische Blumensprache](#thier-gesprach) |  | German | book | 2 | likely |
 | 1830s-1900 | [American Antiquarian Society valentine collection](#aas-valentine-collection) |  | English | finding-aid | 0 | no |
 | c. 1830-31 | [Il linguaggio de' fiori dedicato al bel sesso](#linguaggio-dedicato-al-bel-sesso) |  | Italian | book | 0 | unknown |
 | c. 1830 | [Langage des fleurs, ou Histoires morales](#duru-langage-des-fleurs) | H. Duru | French | book | 1 | unknown |
@@ -109,24 +109,24 @@ All works, sorted by first-publication year. Undated works come last.
 | 1830 | [Селам, или Язык цветов (Selam, ili Iazyk tsvetov)](#oznobishin-selam) | Dmitry P. Oznobishin | Russian | book | 1 | yes |
 | 1832 | [Flora's Interpreter; or, The American Book of Flowers and Sentiments (later Flora's Interpreter, and Fortuna Flora)](#hale-floras-interpreter) | Sarah Josepha Hale | English | book | 17 | yes |
 | 1832 | [Les Fleurs emblématiques: étrennes des anniversaires](#leneveux-fleurs-emblematiques) | Louise Leneveux | French | book | 1 | yes |
-| 1832 | [Nouveau langage des fleurs, ou Parterre de Flore](#martin-nouveau-langage-parterre-de-flore) | Louis-Aimé Martin (attributed) | French | book | 1 | yes |
+| 1832 | [Nouveau langage des fleurs, ou Parterre de Flore](#martin-nouveau-langage-parterre-de-flore) | Louis-Aimé Martin (attributed) | French | book | 3 | yes |
 | 1833 | [Flores Poetici: The Florist's Manual](#bourne-flores-poetici) | Hermon Bourne | English | book | 1 | yes |
 | 1833 | [The Moral of Flowers](#hey-moral-of-flowers) | Rebecca Hey | English | book | 3 | no |
-| 1834 | [Die Blumensprache oder der Blumen höhere Deutung, nebst religiösen Naturbetrachtungen](#eith-blumensprache-hohere-deutung) | Gabriel Eith (editor) | German | book | 1 | yes |
+| 1834 | [Die Blumensprache oder der Blumen höhere Deutung, nebst religiösen Naturbetrachtungen](#eith-blumensprache-hohere-deutung) | Gabriel Eith (editor) | German | book | 5 | yes |
 | 1834 | [Flora Poetica: or, Poetry on Flowers](#willcocks-flora-poetica) | T. Willcocks (compiler) | English | book | 1 | unknown |
-| before 1834 | [Neue vervollständigte Blumensprache, der Liebe und Freundschaft gewidmet](#neue-vervollstandigte-blumensprache) |  | German | book | 1 | yes |
+| before 1834 | [Neue vervollständigte Blumensprache, der Liebe und Freundschaft gewidmet](#neue-vervollstandigte-blumensprache) |  | German | book | 2 | yes |
 | 1834 | [The Language of Flowers](#anon-language-of-flowers-ny-1834) |  | English | book | 1 | yes |
-| 1834 | [The Language of Flowers; with Illustrative Poetry](#shoberl-language-of-flowers) | Frederic Shoberl (compiler) | English | book | 9 | yes |
+| 1834 | [The Language of Flowers; with Illustrative Poetry](#shoberl-language-of-flowers) | Frederic Shoberl (compiler) | English | book | 13 | yes |
 | 1834-1900 | [Trade-press listings of language-of-flowers books and annuals (Athenaeum, Literary Gazette, Spectator, American Publishers' Circular, Publishers' Weekly), 1834-1900](#trade-press-listings) |  | English | finding-aid | 0 | no |
 | 1835 | [Booksellers' ads listing 'Language of Flowers' with annuals (The Presbyterian)](#presbyterian-1835-booksellers-ads) |  | English | periodical-article | 1 | no |
 | 1835 | [The Language of Flowers (Chambers's Edinburgh Journal)](#chambers-1835-language-of-flowers) |  | English | periodical-article | 1 | no |
 | 1836 | [The Floral Telegraph: A New Mode of Communication by Floral Signals (reissued as The Floral Telegraph; or, Affection's Signals)](#floral-telegraph) | Frederick Marryat (attributed) | English | book | 1 | yes |
 | 1836 | [The Language of Flowers (verse)](#american-ladies-magazine-1836) | unclear; possibly F. S. Osgood (attributed) | English | periodical-article | 1 | no |
-| before 1836 | [The Language of Flowers: an Alphabet of Floral Emblems](#nelson-alphabet-of-floral-emblems) | T. Nelson (publisher) | English | book | 4 | yes |
-| 1836 | [The Language of Flowers; or, Alphabet of Floral Emblems. From the last London edition; to which is added, the Emblems of American Flowers](#ash-alphabet-of-floral-emblems-american) | Thomas T. Ash (publisher) | English | book | 1 | yes |
+| before 1836 | [The Language of Flowers: an Alphabet of Floral Emblems](#nelson-alphabet-of-floral-emblems) | T. Nelson (publisher) | English | book | 10 | yes |
+| 1836 | [The Language of Flowers; or, Alphabet of Floral Emblems. From the last London edition; to which is added, the Emblems of American Flowers](#ash-alphabet-of-floral-emblems-american) | Thomas T. Ash (publisher) | English | book | 2 | yes |
 | 1836 | [The Romance of Nature; or, The Flower-Seasons Illustrated](#twamley-romance-of-nature) | Louisa Anne Twamley (later Meredith) | English | book | 3 | no |
 | 1836 | [The Sentiment of Flowers; or, Language of Flora](#tyas-sentiment-of-flowers) | Robert Tyas | English | book | 5 | yes |
-| 1837 | [Allgemeine Blumensprache nach der neuesten Deutung](#allgemeine-blumensprache) |  | German | book | 1 | yes |
+| 1837 | [Allgemeine Blumensprache nach der neuesten Deutung](#allgemeine-blumensprache) |  | German | book | 2 | yes |
 | 1837 | [Flora's Gems; or, The Treasures of the Parterre](#twamley-floras-gems) | Louisa Anne Twamley | English | book | 0 | unknown |
 | 1837 | [Language of flowers items in The Ladies' Garland (1837-1845)](#ladies-garland-articles) |  | English | periodical-article | 3 | unknown |
 | 1837 | [The Language of Flowers (poem, The Metropolitan)](#abdy-metropolitan-1837) | Mrs. [Maria] Abdy | English | periodical-article | 1 | no |
@@ -134,7 +134,7 @@ All works, sorted by first-publication year. Undated works come last.
 | 1838 | [Brises d'Orient, ou Dix perles d'Asie: selam](#malo-brises-dorient) | Charles Malo | French | book | 1 | unknown |
 | 1838 | [Flora and Pomona's Fête](#perkins-flora-and-pomonas-fete) | Elizabeth Steele Perkins | English | book | 1 | no |
 | 1838 | [Le lierre plante parasite... (lithograph satirizing 'les ingénieux interprètes du langage des fleurs')](#daumier-le-lierre) | Honoré Daumier | French | ephemera | 1 | no |
-| before 1839 | [Brief- und Geschäftschule für alle Stände](#rumpf-brief-und-geschaftschule) | Johann Daniel Friedrich Rumpf | German | book | 1 | yes |
+| before 1839 | [Brief- und Geschäftschule für alle Stände](#rumpf-brief-und-geschaftschule) | Johann Daniel Friedrich Rumpf | German | book | 4 | yes |
 | 1839 | [Flora's Fancy Fête: or, Floral Characteristics, a poem illustrative of the language and sentiment of flowers](#perkins-floras-fancy-fete) | Elizabeth Steele Perkins | English | book | 1 | no |
 | 1839 | [Flora's Lexicon: An Interpretation of the Language and Sentiment of Flowers, with an Outline of Botany and a Poetical Introduction](#waterman-floras-lexicon) | Catharine H. Waterman (later Esling) | English | book | 9 | yes |
 | 1840 | [Floral biography: or, Chapters on flowers](#charlotte-elizabeth-floral-biography) | Charlotte Elizabeth | English | book | 1 | unknown |
@@ -143,29 +143,29 @@ All works, sorted by first-publication year. Undated works come last.
 | 1840 | [Le Bouquet des Souvenirs; a Wreath of Friendship](#bouquet-des-souvenirs) | three friends (compiler); J. S. Henslow | English | book | 1 | no |
 | 1840s-1860s | [The Language of Flowers (standalone)](#pratt-language-of-flowers-standalone) | Anne Pratt | English | book | 0 | unknown |
 | 1840 | [The Language of Flowers (The New-Yorker, 1840)](#new-yorker-1840-language-of-flowers) |  | English | periodical-article | 1 | unknown |
-| 1840 | [The Poetical Language of Flowers; or, The Pilgrimage of Love (American edition, ed. Elizabeth Oakes Smith) / The Romance of Nature; or, The Poetical Language of Flowers](#miller-poetical-language-us-oakes-smith) | Thomas Miller; Elizabeth Oakes Smith (editor) | English | book | 2 | yes |
+| 1840 | [The Poetical Language of Flowers; or, The Pilgrimage of Love (American edition, ed. Elizabeth Oakes Smith) / The Romance of Nature; or, The Poetical Language of Flowers](#miller-poetical-language-us-oakes-smith) | Thomas Miller; Elizabeth Oakes Smith (editor) | English | book | 3 | yes |
 | 1841 | [(Unidentified) The Language of Flowers, or the Book of Fate... (probably '...ou le Livre du destin')](#langage-des-fleurs-livre-du-destin-1841) |  | French | book | 1 | unknown |
 | 1841 | [Der Selam des Orients](#symanski-selam-des-orients) | Johann Daniel Symanski | German | book | 0 | unknown |
 | 1841 | [Kwiaty, czyli Wykład znaczeń blisko tysiąca roślin krajowych i zagranicznych w języku polskim, łacińskim i niemieckim spisanych](#ney-kwiaty) | Karol Ney | Polish | book | 1 | yes |
 | 1841/1842 | [The Lady's Book of Flowers and Poetry; to which are added a Botanical Introduction, a Complete Floral Dictionary, and a Chapter on Plants in Rooms](#hooper-ladys-book-of-flowers) | Lucy Hooper (editor) | English | book | 8 | yes |
 | 1841 | [The Poetry of Flowers and Flowers of Poetry; to which are added, a Simple Treatise on Botany... and a Copious Floral Dictionary](#osgood-poetry-of-flowers) | Frances Sargent Osgood (editor) | English | book | 9 | yes |
-| 1842 | [Vollständige Blumensprache, der Liebe und Freundschaft gewidmet, oder neuester Selam des Occidents](#vollstandige-blumensprache-selam-occidents) |  | German | book | 1 | yes |
+| 1842 | [Vollständige Blumensprache, der Liebe und Freundschaft gewidmet, oder neuester Selam des Occidents](#vollstandige-blumensprache-selam-occidents) |  | German | book | 2 | yes |
 | 1843 | [Alphabet des fleurs pour l'instruction de la jeunesse](#halbert-alphabet-des-fleurs) | Arthur Halbert d'Angers | French | book | 1 | partial |
 | 1843 | [Die Blumen-Sprache, entwickelt in kleinen Erzählungen](#tauber-blumen-sprache-erzahlungen) | Franz Tauber | German | book | 1 | partial |
 | 1843 | [Nouvelle sélamographie: langage allégorique, emblématique ou symbolique des fleurs et des fruits, des animaux, des couleurs...](#rouale-nouvelle-selamographie) | De Rouale | French | book | 1 | likely |
-| 1843 | [Taschenbuch der Blumensprache oder deutscher Selam](#braun-taschenbuch-deutscher-selam) | Johann M. Braun (editor) | German | book | 1 | yes |
+| 1843 | [Taschenbuch der Blumensprache oder deutscher Selam](#braun-taschenbuch-deutscher-selam) | Johann M. Braun (editor) | German | book | 3 | yes |
 | 1844 | [Fables of Flora](#mayo-fables-of-flora) | Sarah Carter Edgarton Mayo | English | book | 1 | unknown |
 | c. 1844 | [Flowers: their Moral, Language, and Poetry](#adams-hg-flowers-moral-language-poetry) | Henry Gardiner Adams | English | book | 1 | partial |
 | 1844 | [Language of Flowers (waltzes)](#lanner-language-of-flowers-waltzes) | Joseph Lanner (composer) | English | ephemera | 2 | no |
-| 1844 | [The Bouquet: containing the Language of Flowers and their Poetic Sentiments / The Bouquet: containing the Poetry and Language of Flowers](#bouquet-language-of-flowers-boston) | Benjamin Bradley (attributed); Samuel N. Dickinson (attributed); a Lady (pseudonym) | English | book | 3 | likely |
-| 1844 | [The Flower Vase; containing the Language of Flowers and their Poetic Sentiments](#mayo-flower-vase) | Sarah Carter Edgarton Mayo | English | book | 4 | yes |
+| 1844 | [The Bouquet: containing the Language of Flowers and their Poetic Sentiments / The Bouquet: containing the Poetry and Language of Flowers](#bouquet-language-of-flowers-boston) | Benjamin Bradley (attributed); Samuel N. Dickinson (attributed); a Lady (pseudonym) | English | book | 5 | likely |
+| 1844 | [The Flower Vase; containing the Language of Flowers and their Poetic Sentiments](#mayo-flower-vase) | Sarah Carter Edgarton Mayo | English | book | 5 | yes |
 | 1844 | [The Ladies' Hand-book of the Language of Flowers (reissued as The Language of Flowers, and Alphabet of Floral Emblems)](#hooper-ladies-handbook-london) | Lucy Hooper | English | book | 2 | likely |
 | 1844 | [The Language and Poetry of Flowers (Mayo)](#mayo-language-and-poetry-of-flowers-1844) | Sarah Carter Edgarton Mayo | English | book | 0 | unknown |
 | 1844 | [Un souvenir pour 1844: l'emblème des couleurs, des fleurs...](#cihm-souvenir-pour-1844) |  | French | book | 1 | unknown |
 | 1845 | [American Wild Flowers in their Native Haunts](#embury-american-wild-flowers) | Emma C. Embury | English | book | 1 | no |
 | 1845 | [Floral Emblems; or, Moral Sketches from Flowers](#coxe-floral-emblems) | Margaret Coxe | English | book | 1 | no |
 | before 1845 | [The Hand Book of the Sentiment and Poetry of Flowers](#handbook-sentiment-and-poetry-of-flowers) |  | English | book | 1 | yes |
-| 1845 | [The Hand-book of the Language and Sentiment of Flowers](#tyas-handbook-language-sentiment) | Robert Tyas | English | book | 2 | yes |
+| 1845 | [The Hand-book of the Language and Sentiment of Flowers](#tyas-handbook-language-sentiment) | Robert Tyas | English | book | 3 | yes |
 | 1846 | [Drops from Flora's Cup; or, The Poetry of Flowers, with a Floral Vocabulary](#griffin-drops-from-floras-cup) | Mary M. Griffin (compiler) | English | book | 1 | yes |
 | 1846 | [Flora's Dial: containing a Flower Dedicated to Each Day in the Year, and an Appropriate Poetic Sentiment for Each Flower](#hanson-floras-dial) | John Wesley Hanson | English | book | 4 | partial |
 | 1846 | [Flora's Gem; or, The Bouquet for All Seasons](#phillips-floras-gem) | Alfred A. Phillips (editor) | English | book | 2 | no |
@@ -176,43 +176,43 @@ All works, sorted by first-publication year. Undated works come last.
 | 1847 | [Language of Flowers (The Mirror of Literature, Amusement, and Instruction)](#lacy-mirror-1847) | F. E. Lacy | English | periodical-article | 1 | unknown |
 | 1847 | [Le Langage des fleurs illustré](#fertiault-langage-des-fleurs-illustre) | François Fertiault | French | book | 1 | likely |
 | 1847 | [Les Fleurs animées](#grandville-fleurs-animees) | Taxile Delord; L.-F. Raban ('Comte Foelix') | French | book | 4 | no |
-| 1847 | [Les Fleurs naturelles: traité sur l'art de composer les couronnes, les parures, les bouquets... suivi du langage des fleurs](#lachaume-fleurs-naturelles) | Jules Lachaume | French | book | 1 | yes |
+| 1847 | [Les Fleurs naturelles: traité sur l'art de composer les couronnes, les parures, les bouquets... suivi du langage des fleurs](#lachaume-fleurs-naturelles) | Jules Lachaume | French | book | 2 | yes |
 | 1847 | [The Floral Fortune-Teller: A Game for the Season of Flowers](#mayo-floral-fortune-teller) | Sarah Carter Edgarton Mayo | English | book | 2 | no |
 | 1847 | [The Floral Offering, a Token of Friendship](#osgood-floral-offering) | Frances Sargent Osgood (editor) | English | book | 1 | yes |
 | 1847 | [The Floral Year; embellished with Bouquets of Flowers drawn and colored from Nature. Each Flower Illustrated with a Poem](#dinnies-floral-year) | Anna Peyre Dinnies | English | book | 1 | partial |
 | 1847 | [The Flowers Personified](#grandville-flowers-personified) | Taxile Delord | English | book | 1 | no |
 | 1847 | [The Language of Flowers (The Youth's Companion)](#youths-companion-1847) |  | English | periodical-article | 1 | unknown |
-| 1847 | [The Language of Flowers, Poetically Expressed: being a Complete Flora's Album / Flora's Album](#adams-js-floras-album) | John Stowell Adams | English | book | 3 | likely |
-| 1847 | [The Language of Flowers: being a Lexicon of the Sentiments assigned to Flowers, Plants, Fruits...](#reid-language-of-flowers) | John Reid (compiler) | English | book | 1 | yes |
+| 1847 | [The Language of Flowers, Poetically Expressed: being a Complete Flora's Album / Flora's Album](#adams-js-floras-album) | John Stowell Adams | English | book | 6 | likely |
+| 1847 | [The Language of Flowers: being a Lexicon of the Sentiments assigned to Flowers, Plants, Fruits...](#reid-language-of-flowers) | John Reid (compiler) | English | book | 2 | yes |
 | 1847 | [The Language of Flowers: with Illustrative Poetry, and Introductory Observations](#white-language-of-flowers-1847) |  | English | book | 0 | likely |
-| c. 1847 | [The Poetical Language of Flowers; or, The Pilgrimage of Love](#miller-poetical-language-of-flowers) | Thomas Miller | English | book | 5 | yes |
+| c. 1847 | [The Poetical Language of Flowers; or, The Pilgrimage of Love](#miller-poetical-language-of-flowers) | Thomas Miller | English | book | 12 | yes |
 | 1848 | [Beauties of Flora, and Outlines of Botany, with a Language of Flowers (1848) / Illustrated Botany, containing a Floral Dictionary (1850)](#newman-beauties-of-flora) | John B. Newman | English | book | 2 | yes |
-| 1848 | [Blumen-Sprache in christlicher Uebersetzung](#blumen-sprache-christlicher-uebersetzung) |  | German | book | 1 | yes |
+| 1848 | [Blumen-Sprache in christlicher Uebersetzung](#blumen-sprache-christlicher-uebersetzung) |  | German | book | 2 | yes |
 | 1848 | [Fiction showing the language of flowers in social practice (Graham's Magazine, 1848-49)](#grahams-fiction-1848-49) |  | English | periodical-article | 1 | no |
 | 1848 | [Flowers and their Kindred Thoughts](#bacon-flowers-kindred-thoughts) | Mary Ann Bacon | English | book | 0 | unknown |
 | 1848 | [The Ladies' Vase of Wild Flowers](#colman-ladies-vase-of-wild-flowers) | Miss Colman | English | book | 1 | no |
 | 1848 | [The Sentiments of Flowers in Rhyme; or, The Poetry of Flowers learned by Mnemotechnic Rules](#miles-sentiments-of-flowers-in-rhyme) | Pliny Miles | English | book | 1 | unknown |
 | 1850s-1880s | [(Dean & Son and other cheap London 'language of flowers' toy books and valentine-writers)](#dean-toy-books-valentine-writers) |  | English | ephemera | 0 | unknown |
 | 1850 | [Language of flowers items in Harper's New Monthly Magazine (1850-1852)](#harpers-language-of-flowers-items) |  | English | periodical-article | 3 | partial |
-| 1850 | [Oriental Text Book and Language of Flowers](#adams-hg-oriental-text-book) | Henry Gardiner Adams | English | book | 3 | yes |
+| 1850 | [Oriental Text Book and Language of Flowers](#adams-hg-oriental-text-book) | Henry Gardiner Adams | English | book | 6 | yes |
 | c. 1850 | [The Floral Keepsake](#keese-floral-keepsake) | John Keese | English | book | 1 | partial |
-| 1850s | [The Language and Poetry of Flowers](#adams-hg-language-and-poetry-of-flowers) | Henry Gardiner Adams | English | book | 5 | yes |
+| 1850s | [The Language and Poetry of Flowers](#adams-hg-language-and-poetry-of-flowers) | Henry Gardiner Adams | English | book | 6 | yes |
 | 1851 | [Flowers and Heraldry; or, Floral Emblems and Heraldic Figures, combined to express Pure Sentiments, Kind Feelings, and Excellent Principles](#tyas-flowers-and-heraldry) | Robert Tyas | English | book | 1 | no |
 | 1851 | [Le Langage emblématique des fleurs, d'après leurs propriétés naturelles, leur historique, la consécration ancienne et l'usage](#br-langage-emblematique) | B. R. / R. B. | French | book | 2 | yes |
 | 1851 | [The Floral Wreath: An Offering of Friendship](#adams-js-floral-wreath) | John Stowell Adams | English | book | 1 | unknown |
 | 1851 | [The Lady's Oracle: An Elegant Pastime for Social Parties](#dumont-ladys-oracle) | Henrietta Dumont | English | book | 1 | no |
 | 1851 | [The Language of Flowers (poem, with engraved plate)](#godeys-duffey-language-of-flowers-1851) | Jno. B. Duffey | English | periodical-article | 1 | no |
-| 1851 | [The Language of Flowers. The Floral Offering: A Token of Affection and Esteem; comprising the Language and Poetry of Flowers](#dumont-floral-offering) | Henrietta Dumont | English | book | 6 | yes |
+| 1851 | [The Language of Flowers. The Floral Offering: A Token of Affection and Esteem; comprising the Language and Poetry of Flowers](#dumont-floral-offering) | Henrietta Dumont | English | book | 8 | yes |
 | 1851 | [The songs of the seasons, and wild flowers of the months or, the British wild flowers familiarly described...](#clark-songs-of-the-seasons) | J. H. Clark | English | book | 1 | unknown |
 | 1851 | [Vase of flowers.](#anna-elizabeth-vase-of-flowers) | Anna Elizabeth | English | book | 1 | unknown |
-| 1851 | [Voices from the Garden; or, the Christian Language of Flowers](#partridge-voices-from-the-garden) | S. W. Partridge (attributed) | English | book | 0 | unknown |
+| 1851 | [Voices from the Garden; or, the Christian Language of Flowers](#partridge-voices-from-the-garden) | S. W. Partridge (attributed) | English | book | 1 | unknown |
 | 1851 | [Véritable langage allégorique des fleurs, des plantes, des fruits, etc.... édition destinée aux jeunes personnes](#blismon-veritable-langage-allegorique) | Simon-François Blocquel ('Blismon') | French | book | 1 | likely |
 | 1852 | [Les Nouveaux jeux floraux: principes d'analogie des fleurs](#nus-nouveaux-jeux-floraux) | Eugène Nus | French | book | 1 | partial |
 | 1852 | [Lexicon of Ladies' Names: with their Floral Emblems... also 141 Flowers with their Symbolic Language](#carter-lexicon-of-ladies-names) | Sarah C. Carter | English | book | 2 | yes |
 | 1852/1856 | [The Language and Poetry of Flowers (Milner editions)](#milner-language-and-poetry-of-flowers) | Milner and Sowerby (publisher) | English | book | 3 | yes |
 | 1852 | [The Language of Flowers (Milner & Sowerby miniature)](#milner-sowerby-language-of-flowers) | Milner and Sowerby (publisher) | English | book | 2 | yes |
 | 1853 | [Emblems and Poetry of Flowers](#nelson-emblems-and-poetry-of-flowers) | T. Nelson and Sons (publisher) | English | book | 2 | partial |
-| 1853 | [Nouveau langage des fleurs, avec la nomenclature des sentiments dont chaque fleur est le symbole, et leur emploi pour l'expression des pensées](#zaccone-nouveau-langage-des-fleurs) | Pierre Zaccone | French | book | 4 | yes |
+| 1853 | [Nouveau langage des fleurs, avec la nomenclature des sentiments dont chaque fleur est le symbole, et leur emploi pour l'expression des pensées](#zaccone-nouveau-langage-des-fleurs) | Pierre Zaccone | French | book | 6 | yes |
 | 1853 | [Rose 'in the language of flowers... the emblem of love and beauty' (Chambers's Edinburgh Journal)](#chambers-1853-rose) |  | English | periodical-article | 1 | no |
 | 1853 | [The Rural Wreath; or, Life among the Flowers](#greenwood-rural-wreath) | Laura Greenwood (compiler) | English | book | 4 | likely |
 | 1854 | [Language and Poetry of Flowers](#anners-language-and-poetry-of-flowers) | Henry F. Anners (publisher) | English | book | 1 | unknown |
@@ -221,7 +221,7 @@ All works, sorted by first-publication year. Undated works come last.
 | 1854 | [The Floral Forget-Me-Not: A Gift for All Seasons](#anners-floral-forget-me-not) | Henry F. Anners (publisher) | English | book | 1 | yes |
 | 1854 | [The Language of Flora](#embury-language-of-flora) | Emma C. Embury (attributed) | English | book | 1 | yes |
 | 1855 | [Traité du langage symbolique, emblématique et religieux des fleurs](#magnat-traite-langage-symbolique) | Casimir Magnat | French | book | 1 | yes |
-| 1856 | [The Illustrated Language of Flowers (also The Miniature Language of Flowers; The Coloured Language of Flowers)](#burke-illustrated-language-of-flowers) | Mrs L. Burke (Anna Christian Burke) | English | book | 5 | yes |
+| 1856 | [The Illustrated Language of Flowers (also The Miniature Language of Flowers; The Coloured Language of Flowers)](#burke-illustrated-language-of-flowers) | Mrs L. Burke (Anna Christian Burke) | English | book | 11 | yes |
 | 1857 | [Die Sprache der Blumen oder Dolmetscher für Liebe und Freundschaft](#claudius-sprache-der-blumen) | Clementine Claudius | German | book | 1 | yes |
 | 1857 | [Fiction: characters 'teaching... the Language of Flowers' (Godey's, 1857)](#godeys-fiction-1857) |  | English | periodical-article | 2 | no |
 | 1857 | [Flowers: their Use and Beauty, Language and Sentiment](#freeling-flowers-use-and-beauty) | Arthur Freeling (editor) | English | book | 1 | yes |
@@ -230,7 +230,7 @@ All works, sorted by first-publication year. Undated works come last.
 | 1860s-70s | [Das Reich der Blumenkönigin / L'empire de la reine des fleurs / The Realm of the Queen of Flowers (board game)](#reich-der-blumenkonigin-game) | Jansky (Neuhaus)? (publisher) | multiple | ephemera | 0 | unknown |
 | 1860-1880 | [Greeting cards showing flowers in human form, with paper-lace edging](#va-flowers-in-human-form-cards) |  | English | ephemera | 1 | no |
 | 1860s-1890s | [Louis Prang & Co. chromolithographs and cards (including boxed 'Language of Flowers' sets)](#prang-chromolithographs) | L. Prang & Co. (publisher) | English | ephemera | 2 | unknown |
-| before 1860 | [Neueste Blumensprache oder Blumendeutungen der Liebe und Freundschaft und anderen Lebensverhältnissen](#neueste-blumensprache-1860) |  | German | book | 1 | yes |
+| before 1860 | [Neueste Blumensprache oder Blumendeutungen der Liebe und Freundschaft und anderen Lebensverhältnissen](#neueste-blumensprache-1860) |  | German | book | 3 | yes |
 | 1860 | [Rimmel's Almanack of the Language of Flowers](#rimmel-almanack) | Eugène Rimmel | English | ephemera | 1 | likely |
 | [1860] | [The Language and Poetry of Flowers (Routledge)](#routledge-language-and-poetry-of-flowers) | G. Routledge and Sons (publisher) | English | book | 1 | yes |
 | 1861 | [Il linguaggio dei fiori: loro valore simbolico ed impiego loro per l'espressione dei proprii pensieri](#zaccone-linguaggio-dei-fiori-1861) | Pierre Zaccone | Italian | book | 1 | yes |
@@ -239,11 +239,11 @@ All works, sorted by first-publication year. Undated works come last.
 | 1864 | [Il linguaggio dei fiori... preceduto da una introduzione di Pietro Zaccone](#zaccone-linguaggio-dei-fiori-trieste-1864) | Pietro Zaccone (introduction) | Italian | book | 1 | yes |
 | 1864 | [Il nuovo linguaggio de' fiori pel gentil sesso, col dizionario delle piante, loro emblemi e significati](#nuovo-linguaggio-gentil-sesso) |  | Italian | book | 1 | yes |
 | 1864 | [Shakspere's Garden; or, The Plants and Flowers Named in His Works](#beisly-shaksperes-garden) | Sidney Beisly | English | plant-lore | 1 | no |
-| 1865 | [Burnett's Floral Hand-Book and Ladies' Calendar... containing a Complete and Reliable Dictionary of the Language of Flowers](#burnett-floral-hand-book) | Joseph Burnett & Co. (publisher) | English | ephemera | 5 | yes |
+| 1865 | [Burnett's Floral Hand-Book and Ladies' Calendar... containing a Complete and Reliable Dictionary of the Language of Flowers](#burnett-floral-hand-book) | Joseph Burnett & Co. (publisher) | English | ephemera | 6 | yes |
 | 1865 | [Flora, eller Blomster- og Bladesprog](#malling-flora-blomstersprog) | P. T. Malling (publisher) | Danish-Norwegian | book | 2 | yes |
-| (1865) | [Flora: Unterhaltungsspiel... Die Blumensprache](#flora-unterhaltungsspiel) |  | German | ephemera | 1 | yes |
+| (1865) | [Flora: Unterhaltungsspiel... Die Blumensprache](#flora-unterhaltungsspiel) |  | German | ephemera | 2 | yes |
 | 1865 | [The Language of Flowers](#ildrewe-language-of-flowers) | Miss Ildrewe (editor) | English | book | 2 | yes |
-| (1866) | [Die Blumensprache in christlicher Deutung](#gemminger-blumensprache-christlicher-deutung) | Ludwig Gemminger | German | book | 2 | yes |
+| (1866) | [Die Blumensprache in christlicher Deutung](#gemminger-blumensprache-christlicher-deutung) | Ludwig Gemminger | German | book | 6 | yes |
 | 1866 | [Le Véritable langage des fleurs, précédé de légendes mythologiques](#neuville-veritable-langage) | Mme Anaïs de Neuville | French | book | 3 | likely |
 | 1866/67 | [The Language and Sentiment of Flowers; with Floral Records and Selected Poetry](#valentine-language-and-sentiment) | Laura Valentine ('L. V.') (compiler) | English | book | 2 | yes |
 | 1867 | [The Language and Poetry of Flowers, with Beautiful Illustrations / Cupid's Basket; or, The Language and Poetry of Flowers](#leavitt-language-and-poetry-of-flowers) | George A. Leavitt (publisher) | English | book | 5 | yes |
@@ -253,56 +253,56 @@ All works, sorted by first-publication year. Undated works come last.
 | 1868 | [Le Vrai langage des fleurs, ou Flore emblématique](#poisle-desgranges-vrai-langage) | Joseph Poisle-Desgranges | French | book | 2 | likely |
 | 1868 | [Prang's Chromo: A Journal of Popular Art (advertising 'Language of Flowers' chromo card sets)](#prangs-chromo-1868) | L. Prang & Co. (publisher) | English | periodical-article | 1 | no |
 | 1868 | [The ladies' floral calender, and household receipt book](#woodward-ladies-floral-calender) | Brinton Webb Woodward (publisher) | English | book | 1 | unknown |
-| 1868 | [The Language of Flowers (Warne's Bijou Books, 'adapted from The Language and Sentiment of Flowers')](#warne-bijou-language-of-flowers) | Frederick Warne & Co. (publisher) | English | book | 2 | yes |
+| 1868 | [The Language of Flowers (Warne's Bijou Books, 'adapted from The Language and Sentiment of Flowers')](#warne-bijou-language-of-flowers) | Frederick Warne & Co. (publisher) | English | book | 3 | yes |
 | 1868 | [The Language of Flowers. Alphabetically Arranged (Godey's Arm-Chair serial)](#godeys-language-of-flowers-alphabetically-arranged) | Godey's Lady's Book (eds. S. J. Hale, L. A. Godey) (editor) | English | periodical-article | 6 | yes |
 | 1869 | [Emblèmes et légendes des fleurs](#blaine-emblemes-et-legendes) | J. Blaine | French | book | 1 | likely |
-| 1869 | [Flora Symbolica; or, The Language and Sentiment of Flowers. Including Floral Poetry, Original and Selected](#ingram-flora-symbolica) | John H. Ingram | English | book | 2 | yes |
+| 1869 | [Flora Symbolica; or, The Language and Sentiment of Flowers. Including Floral Poetry, Original and Selected](#ingram-flora-symbolica) | John H. Ingram | English | book | 3 | yes |
 | 1869 | [Magyar virágnyelv](#magyar-viragnyelv) |  | Hungarian | ephemera | 1 | unknown |
 | 1869 | [Nouveau langage des fleurs](#faucon-nouveau-langage-des-fleurs) | Emma Faucon | French | book | 1 | likely |
 | 1869 | [The Language of Flowers (Frank Leslie's Illustrated Newspaper)](#leslies-1869-language-of-flowers) |  | English | periodical-article | 1 | unknown |
-| 1869 | [The Language of Flowers; or, Floral Emblems of Thoughts, Feelings, and Sentiments](#tyas-language-of-flowers-1869) | Robert Tyas | English | book | 1 | yes |
-| [1870] | [Deutsche Blumensprache für alle Monate der Sommersaison](#deutsche-blumensprache-sommersaison) |  | German | book | 1 | yes |
+| 1869 | [The Language of Flowers; or, Floral Emblems of Thoughts, Feelings, and Sentiments](#tyas-language-of-flowers-1869) | Robert Tyas | English | book | 4 | yes |
+| [1870] | [Deutsche Blumensprache für alle Monate der Sommersaison](#deutsche-blumensprache-sommersaison) |  | German | book | 3 | yes |
 | 1870 | [Flora's Pocket Dictionary: A Lexicon of the Language and Sentiment of Flowers](#porter-coates-floras-pocket-dictionary) | Porter & Coates (publisher) | English | book | 1 | yes |
 | 1870 | [Flowers, their Language, Poetry, and Sentiment... a Dictionary of the Sentiment of Every Flower](#porter-coates-flowers-their-language) | Porter & Coates (publisher) | English | book | 2 | yes |
-| 1872 | [Der Blumensprache neueste Deutung in poetischer und prosaischer Form](#burger-blumensprache-neueste-deutung) | C. F. Bürger | German | book | 2 | yes |
+| 1872 | [Der Blumensprache neueste Deutung in poetischer und prosaischer Form](#burger-blumensprache-neueste-deutung) | C. F. Bürger | German | book | 5 | yes |
 | 1872 | [Flowers and their Emblems](#lily-of-the-field-flowers-emblems) | 'Lily of the Field' (pseudonym) | English | book | 1 | yes |
 | 1872 | [Nouveau langage des fleurs et des fruits: ouvrage complet](#vatteau-nouveau-langage-fleurs-fruits) | Clémentine Vatteau | French | book | 1 | likely |
 | 1872-1887 | [The Ladies' Floral Cabinet and Pictorial Home Companion](#ladies-floral-cabinet) | Henry T. Williams (publisher) | English | periodical-article | 1 | unknown |
-| by 1873 | [Květomluva](#kvetomluva) | Jaroslav Tasovský (compiler); Jindřich Káan z Albestů | Czech | book | 3 | yes |
+| by 1873 | [Květomluva](#kvetomluva) | Jaroslav Tasovský (compiler); Jindřich Káan z Albestů | Czech | book | 4 | yes |
 | [1873] | [The Garland of the Year, or, The Months: their Poetry and Flowers](#marcus-ward-garland-of-the-year) | Marcus Ward & Co. (publisher) | English | book | 1 | unknown |
 | 1875 | [Langage des fleurs: valse brillante pour piano, op. 30](#besancon-langage-des-fleurs-valse) | Eugène Besançon (composer) | French | ephemera | 1 | no |
 | ca. 1875-1880 | [Rimmel 'Language of Flowers' valentines and sachets](#rimmel-valentines) |  | English | ephemera | 3 | no |
-| 1875 | [The Language of Flowers and Floral Conversation](#seelye-language-of-flowers) | Charles W. Seelye | English | book | 3 | yes |
+| 1875 | [The Language of Flowers and Floral Conversation](#seelye-language-of-flowers) | Charles W. Seelye | English | book | 6 | yes |
 | 1875 | [The Language of Flowers: A Complete Alphabet of Floral Emblems](#dick-fitzgerald-complete-alphabet) | Dick & Fitzgerald (publisher) | English | book | 1 | yes |
-| c. 1875-1895 | [The Lover's Language of Flowers: expressive of the Sentiments of the Heart; with Floral Poetry, Letters, &c.](#lovers-language-of-flowers) | 'a Lover of Flowers' (pseudonym) | English | book | 1 | yes |
+| c. 1875-1895 | [The Lover's Language of Flowers: expressive of the Sentiments of the Heart; with Floral Poetry, Letters, &c.](#lovers-language-of-flowers) | 'a Lover of Flowers' (pseudonym) | English | book | 2 | yes |
 | 1876 | [Język kwiatów: zabawa towarzyska dla dorosłych osób](#sks-jezyk-kwiatow) | S. K. S. (Sz. Kopaszyna) | Polish | book | 1 | yes |
-| 1876-1885 | [Langage des fleurs (Aubry chromolithograph figurines / trade cards, Série 372 etc.)](#aubry-langage-des-fleurs-cards) | Aubry (publisher) | French | ephemera | 2 | yes |
-| 1877 | [Der deutsche Hausfreund: ein Volksbuch für Jung und Alt](#holl-deutsche-hausfreund) | Carl Holl | German | book | 1 | yes |
-| 1877 | [Floral Poetry and the Language of Flowers](#jhs-floral-poetry) | J. H. S. (compiler) | English | book | 1 | yes |
+| 1876-1885 | [Langage des fleurs (Aubry chromolithograph figurines / trade cards, Série 372 etc.)](#aubry-langage-des-fleurs-cards) | Aubry (publisher) | French | ephemera | 8 | yes |
+| 1877 | [Der deutsche Hausfreund: ein Volksbuch für Jung und Alt](#holl-deutsche-hausfreund) | Carl Holl | German | book | 3 | yes |
+| 1877 | [Floral Poetry and the Language of Flowers](#jhs-floral-poetry) | J. H. S. (compiler) | English | book | 9 | yes |
 | 1877 | [The Floral Kingdom: Its History, Sentiment and Poetry. A Dictionary of more than Three Hundred Plants](#turner-floral-kingdom) | Cordelia Harris Turner | English | book | 1 | yes |
-| 1877 | [The Language of Flowers; with a Complete Vocabulary, and a New Selection of Quotations from the English Poets](#ward-lock-language-of-flowers-1877) | Ward, Lock and Tyler (publisher) | English | book | 1 | yes |
+| 1877 | [The Language of Flowers; with a Complete Vocabulary, and a New Selection of Quotations from the English Poets](#ward-lock-language-of-flowers-1877) | Ward, Lock and Tyler (publisher) | English | book | 2 | yes |
 | 1878 | [Die Kleider-Sprache. Ein Pendant zur Blumen-Sprache](#preisberg-kleider-sprache) | Johannes Preisberg | German | book | 1 | no |
-| 1878 | [El lenguaje de las flores y el de las frutas, con algunos emblemas de las piedras y los colores](#jazmin-lenguaje-de-las-flores) | Florencio Jazmín (pseudonym) | Spanish | book | 5 | yes |
+| 1878 | [El lenguaje de las flores y el de las frutas, con algunos emblemas de las piedras y los colores](#jazmin-lenguaje-de-las-flores) | Florencio Jazmín (pseudonym) | Spanish | book | 6 | yes |
 | 1878-82 | [La Mythologie des plantes; ou, Les légendes du règne végétal](#gubernatis-mythologie-des-plantes) | Angelo de Gubernatis | French | plant-lore | 1 | no |
 | 1878 | [The Language and Poetry of Flowers, and Poetic Handbook of Wedding Anniversary Pieces, Album Verses, and Valentines](#hurst-language-and-poetry-of-flowers) | Hurst & Co. (publisher) | English | book | 2 | yes |
-| [1878] | [The Language of Flowers, including Floral Poetry](#warne-language-of-flowers-floral-poetry) | Frederick Warne & Co. (publisher) | English | book | 3 | yes |
+| [1878] | [The Language of Flowers, including Floral Poetry](#warne-language-of-flowers-floral-poetry) | Frederick Warne & Co. (publisher) | English | book | 6 | yes |
 | [1878] | [The Language of Flowers: an Explanation of the Ideas and Sentiments conveyed by the various Members of the Floral World](#ward-lock-language-of-flowers-1878) | Ward, Lock, & Tyler (publisher) | English | book | 1 | yes |
 | 1878 | [The Plant-Lore & Garden-Craft of Shakespeare](#ellacombe-plant-lore-shakespeare) | H. N. Ellacombe | English | plant-lore | 3 | no |
-| 1878 | [Vollständigste Blumensprache oder die Deutung der Blumen](#vollstandigste-blumensprache-1878) |  | German | book | 1 | yes |
+| 1878 | [Vollständigste Blumensprache oder die Deutung der Blumen](#vollstandigste-blumensprache-1878) |  | German | book | 3 | yes |
 | 1879 | [Flower Lore: the Teachings of Flowers, Historical, Legendary, Poetical & Symbolical](#carruthers-flower-lore) | Miss Carruthers (attributed) | English | book | 1 | yes |
 | 1879 | [Readers' letters: 'the language of flowers is going out a little' (The Englishwoman's Domestic Magazine)](#englishwomans-domestic-1879) |  | English | periodical-article | 1 | no |
 | 1880s | [Poetry of the Flowers / Language and Poetry of Flowers](#kirtland-poetry-of-flowers) | Mrs. C. M. Kirtland (compiler) | English | book | 2 | yes |
-| [1880] | [The Bible Language of Flowers](#bramald-bible-language-of-flowers) | Canon Bramald | English | book | 1 | partial |
+| [1880] | [The Bible Language of Flowers](#bramald-bible-language-of-flowers) | Canon Bramald | English | book | 2 | partial |
 | 1880 | [The Language of Flowers (orchestral suite, Set 1)](#cowen-language-of-flowers-suite) | Frederic H. Cowen (composer) | English | ephemera | 1 | no |
 | 1881 | [Le Langage des fleurs, nouveau vocabulaire de Flore](#delacroix-nouveau-vocabulaire-de-flore) | Mme Delacroix | French | book | 1 | yes |
 | 1881 | [The Language and Poetry of Flowers: with Floral Illuminations printed in Colours and Gold](#marcus-ward-language-and-poetry) | Marcus Ward & Co. (publisher) | English | book | 3 | yes |
-| 1881 | [The Language of Flowers and Floral Poesy: A Book for All Seasons](#lovell-language-of-flowers-floral-poesy) | John W. Lovell (publisher) | English | book | 1 | yes |
+| 1881 | [The Language of Flowers and Floral Poesy: A Book for All Seasons](#lovell-language-of-flowers-floral-poesy) | John W. Lovell (publisher) | English | book | 2 | yes |
 | 1882 | [Collier's Cyclopedia of Commercial and Social Information](#robinson-colliers-cyclopedia) | Nugent Robinson | English | book | 1 | likely |
 | 1883 | [The Shakspere Flora](#grindon-shakspere-flora) | Leo H. Grindon | English | plant-lore | 1 | no |
 | 1884 | [Cyclopedia of Practical Floriculture](#turner-cyclopedia-floriculture) | Cordelia Harris Turner | English | book | 1 | unknown |
 | 1884 | [Flowers and Flower Lore](#friend-flowers-and-flower-lore) | Hilderic Friend | English | plant-lore | 2 | partial |
 | ca. 1884 | [Greenaway original drawings for The Language of Flowers](#greenaway-original-drawings) | Kate Greenaway (illustrator) | English | ephemera | 1 | no |
-| 1884 | [Language of Flowers](#greenaway-language-of-flowers) |  | English | book | 2 | yes |
+| 1884 | [Language of Flowers](#greenaway-language-of-flowers) |  | English | book | 5 | yes |
 | 1884 | [Plant Lore, Legends, and Lyrics](#folkard-plant-lore) | Richard Folkard, jun. | English | plant-lore | 3 | partial |
 | 1885 | [Bible Flowers and Flower Lore](#bible-flowers-and-flower-lore) |  | English | plant-lore | 1 | unknown |
 | 1885 | [Langage des fleurs: polka brillante](#langage-des-fleurs-polka-1885) |  | French | ephemera | 1 | no |
@@ -310,19 +310,19 @@ All works, sorted by first-publication year. Undated works come last.
 | 1885 | [The Illustrated Floral Text Book: being a birthday book of flowers and their language](#davenport-adams-floral-text-book) | Estelle Davenport Adams (compiler) | English | book | 1 | unknown |
 | [1886] | [The Language of Flowers & Boudoir Calendar 1887](#beecham-boudoir-calendar-1887) | Thomas Beecham (publisher) | English | ephemera | 1 | yes |
 | 1888 | [Language of Flowers (N366 tobacco cards)](#lone-jack-n366) | Lone Jack Cigarette Co. (publisher) | English | ephemera | 1 | yes |
-| 1888 | [The Artistic Language of Flowers](#routledge-artistic-language-of-flowers) | George Routledge & Sons (publisher) | English | book | 2 | yes |
+| 1888 | [The Artistic Language of Flowers](#routledge-artistic-language-of-flowers) | George Routledge & Sons (publisher) | English | book | 5 | yes |
 | 1888 | [The Language of Flowers, in Verse, and Other Poems](#trist-language-of-flowers-in-verse) | J. Fincher Trist | English | book | 1 | partial |
 | 1889 | [The Folk-Lore of Plants](#thiselton-dyer-folk-lore-of-plants) | T. F. Thiselton-Dyer | English | plant-lore | 1 | no |
 | 1890-1910 | [Mellin's Food 'Language of Flowers' advertisement (hold-to-the-light design)](#mellins-food-advertisement) | Mellin's Food Ltd. (publisher) | English | ephemera | 1 | no |
 | [1890?] | [The Ladies' Handbook of the Language of Flowers & Precious Stones](#mazawattee-ladies-handbook) | Mazawattee Ceylon Tea Co. (publisher) | English | ephemera | 1 | yes |
 | c. 1890 | [The Language of Flowers (Nister)](#nister-language-of-flowers) | Ernest Nister (publisher) | English | book | 2 | yes |
-| 1890s-1900s | [The Language of Flowers Birthday Book](#dodge-language-of-flowers-birthday-book) | Dodge Publishing Co. (publisher) | English | book | 1 | yes |
+| 1890s-1900s | [The Language of Flowers Birthday Book](#dodge-language-of-flowers-birthday-book) | Dodge Publishing Co. (publisher) | English | book | 2 | yes |
 | 1890 | [The Language of Flowers I & II (Bow Bells)](#bow-bells-1890) |  | English | periodical-article | 0 | unknown |
-| c. 1890-1910 | [The Language of Flowers; The Associations of Flowers; Popular Tales of Flowers](#pratt-miller-language-associations-tales) | Anne Pratt; Thomas Miller | English | book | 1 | yes |
+| c. 1890-1910 | [The Language of Flowers; The Associations of Flowers; Popular Tales of Flowers](#pratt-miller-language-associations-tales) | Anne Pratt; Thomas Miller | English | book | 2 | yes |
 | 1891 | [El Lenguaje de las flores, por Mme Charlotte de La Tour (Mme E. Cortambert)](#latour-lenguaje-de-las-flores) | Charlotte de La Tour (Louise Cortambert) | Spanish | book | 1 | yes |
 | 1891 | [The History, Principles and Practice of Symbolism in Christian Art](#hulme-symbolism-in-christian-art) | F. E. Hulme | English | plant-lore | 1 | no |
 | 1892 | [Floral Beauties and Language of Flowers (N75 tobacco cards)](#duke-n75-floral-beauties) | American Tobacco Co. / W. Duke Sons & Co. (publisher) | English | ephemera | 2 | yes |
-| 1895 | [The Language of Flowers Birthday Book](#grant-language-of-flowers-birthday-book) | Mary Keble Grant (compiler) | English | book | 1 | yes |
+| 1895 | [The Language of Flowers Birthday Book](#grant-language-of-flowers-birthday-book) | Mary Keble Grant (compiler) | English | book | 2 | yes |
 | 1897 | [The Bouquet: A Poetic Treasury of Flowers, their Classics and Vocabulary](#walser-bouquet) | George Henry Walser | English | book | 1 | yes |
 | 1897 | [Á la Virgen María: colección de poesías inspiradas en el lenguaje de las flores](#jorreto-a-la-virgen-maria) | Manuel Jorreto Paniagua | Spanish | book | 1 | partial |
 | before 1898 | [Il linguaggio de' fiori](#barbini-linguaggio-de-fiori) | Carlo Barbini (publisher) | Italian | book | 1 | yes |
@@ -378,7 +378,7 @@ All works, sorted by first-publication year. Undated works come last.
 | modern | [Biodiversity Heritage Library Flickr albums](#bhl-flickr) |  | English | finding-aid | 0 | no |
 | modern | [Collectors Weekly, 'Bouquets of Meaning'](#collectors-weekly-bouquets-of-meaning) |  | English | finding-aid | 0 | no |
 | modern | [Cornell University Library 'Language of Flowers' digital collection (Isabel Zucker collection)](#cornell-language-of-flowers-collection) |  | English | finding-aid | 0 | no |
-| unknown | [Die Blumensprache. Lustspiel in 3 Akten](#klaehr-blumensprache-lustspiel) | Carl Gottfried Klaehr | German | book | 1 | no |
+| unknown | [Die Blumensprache. Lustspiel in 3 Akten](#klaehr-blumensprache-lustspiel) | Carl Gottfried Klaehr | German | book | 2 | no |
 | modern | [Digital Commonwealth (MA) search, subject 'Flower language'](#digital-commonwealth-search) |  | English | finding-aid | 0 | no |
 | modern | [DPLA search for 'language of flowers'](#dpla-search) |  | English | finding-aid | 0 | no |
 | unknown | [Ein Fragment über die Blumensprache (manuscript)](#nees-fragment-blumensprache) | C. G. Nees von Esenbeck | German | precursor | 1 | unknown |
@@ -551,8 +551,8 @@ Editions:
 - **1795**. 'Lettres de Milady Montague, pendant ses voyages...'; second volume ...bsb10467564-1.
   - <http://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10467563-6> - MDZ (Bayerische Staatsbibliothek), scans, unverified (via Europeana record; not fetched)
 - **1805**. 'Lettres de milady Montague, ambassadrice d'Angleterre à la Porte ottomane'.
-  - <https://gallica.bnf.fr/ark:/12148/bpt6k4223242s> - Gallica (BnF), scans, unverified (Gallica, via Europeana record; not fetched)
-  - <https://gallica.bnf.fr/ark:/12148/bpt6k4223341q> - Gallica (BnF), scans, unverified (Gallica, via Europeana record; not fetched)
+  - <https://gallica.bnf.fr/ark:/12148/bpt6k4223242s> - Gallica (BnF), Bibliothèque nationale de France, Philosophie, histoire, sciences de l'homme, scans, verified (browser check 2026-12-11: OK; Tome 1 of 2; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page)
+  - <https://gallica.bnf.fr/ark:/12148/bpt6k4223341q> - Gallica (BnF), Bibliothèque nationale de France, Philosophie, histoire, sciences de l'homme, scans, verified (browser check 2026-12-11: OK; Tome 2 of 2 (contains the selam letter); Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page)
   - <http://data.onb.ac.at/ABO/%2BZ95565704> - ÖNB (Austrian Books Online), scans, verified (ÖNB ABO link (Google-digitized ÖNB copy); redirects to the ÖNB viewer, HTTP 200)
 
 <a id="barbier-epitre-au-roi"></a>
@@ -564,13 +564,15 @@ Editions:
 - **Language:** French; **Country:** Poland
 - **Dictionary:** no; **id:** `barbier-epitre-au-roi`
 - **Notes:** A poem; an early use of the phrase 'langage des fleurs' decades before La Tour.
-- **Sources:** `origins-and-continental.md`
+- **Sources:** `origins-and-continental.md`, `manual-link-check-results.tsv`
 
 Editions:
 
 - **1774, Warsaw**. Dedicated to Stanisław August Poniatowski.
   - <https://archive.org/details/rcin.org.pl.WA248_38200_XVIII-2-596_barbier-epitre_o_19108> - Internet Archive, RCIN mirror, scans+ocr, verified
   - <https://archive.org/details/jbc.bj.uj.edu.pl.NDIGSTDR034033> - Internet Archive, Jagiellonian mirror, scans+ocr, verified
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/0940431/_nnffhT1> - Europeana, Digital Repository Research Institutes, scans, verified (found in browser sweep 2026-12-11)
 
 <a id="dohsson-tableau-general"></a>
 ### Tableau général de l'Empire othoman (1787)
@@ -757,14 +759,16 @@ Editions:
 - **Language:** French; **Country:** France
 - **Dictionary:** yes; **id:** `delachenaye-abecedaire-de-flore`
 - **Notes:** A flower alphabet (cipher) plus a list of emblematic meanings; discusses the Turkish selam explicitly ('Définition du Sélam turc') and cites Pixérécourt's Les Ruines de Babylone. Dedicated to the Empress Marie-Louise. One of the 13 sources in Elliott 2013 Table 2.
-- **Sources:** `origins-and-continental.md`, `ephemera-periodicals-and-bibliographies.md`
+- **Sources:** `origins-and-continental.md`, `ephemera-periodicals-and-bibliographies.md`, `manual-link-check-results.tsv`
 
 Editions:
 
 - **1810, Paris**. not-found-online. Often cited (Loy says 1810); only the 1811 Didot copy was found. Check Gallica and Google Books.
 - **1811, Paris, P. Didot l'aîné**. 160 pp.
   - <https://archive.org/details/abeyceydairedef00dela> - Internet Archive, Cornell University Library, scans+ocr, verified
-  - <https://doi.org/10.5962/bhl.title.160013> - Biodiversity Heritage Library, scans, unverified (BHL DOI from Europeana/BHL metadata; not fetched (BHL blocks scripts). Usually the same scan as the IA copy)
+  - <https://doi.org/10.5962/bhl.title.160013> - Biodiversity Heritage Library, Cornell University Library, scans, verified (browser check 2026-12-11: OK; BHL item 268288; IA abeyceydairedef00dela)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_268288> - Europeana, Cornell University Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
 
 <a id="castelli-selam-almanach"></a>
 ### Selam: ein Almanach für Freunde des Mannigfaltigen (1812)
@@ -800,7 +804,7 @@ Editions:
 
 - **1816, Chalon-sur-Saône, J. B. Goyet**
   - <https://archive.org/details/bouquetdusentim00goye> - Internet Archive, Chicago Botanic Garden, Lenhardt Library, scans+ocr, verified
-  - <https://doi.org/10.5962/bhl.title.158679> - Biodiversity Heritage Library, scans, unverified (BHL DOI from Europeana/BHL metadata; not fetched (BHL blocks scripts). Usually the same scan as the IA copy)
+  - <https://doi.org/10.5962/bhl.title.158679> - Biodiversity Heritage Library, Chicago Botanic Garden, Lenhardt Library, scans, verified (browser check 2026-12-11: OK; BHL item 265646; IA bouquetdusentim00goye)
 
 <a id="emblemes-des-fleurs-1816"></a>
 ### Les Emblèmes des fleurs (original French title not confirmed) (1816)
@@ -815,7 +819,7 @@ Editions:
 Editions:
 
 - **1816**
-  - <https://gallica.bnf.fr/ark:/12148/bpt6k61021272> - Gallica (BnF), scans, unverified (Gallica, via Europeana record; not fetched)
+  - <https://gallica.bnf.fr/ark:/12148/bpt6k61021272> - Gallica (BnF), Bibliothèque nationale de France, Littérature et art, YE-21128, scans, verified (browser check 2026-12-11: OK; Pamphlet, 38 views; includes an emblem table; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page)
 
 <a id="bouillet-parterre-de-flore"></a>
 ### Parterre de Flore (1817)
@@ -831,7 +835,7 @@ Editions:
 
 - **1817, Paris, Marcilly**. 36 pp., 6 plates (a miniature book). OCR poor.
   - <https://archive.org/details/parterredeflore00boui> - Internet Archive, Cornell University Library, scans+ocr, verified
-  - <https://doi.org/10.5962/bhl.title.158519> - Biodiversity Heritage Library, scans, unverified (BHL DOI from Europeana/BHL metadata; not fetched (BHL blocks scripts). Usually the same scan as the IA copy)
+  - <https://doi.org/10.5962/bhl.title.158519> - Biodiversity Heritage Library, Cornell University Library, scans, verified (browser check 2026-12-11: OK; BHL item 265340; IA parterredeflore00boui)
 
 <a id="blumensprache-warendorf-1818"></a>
 ### Die Blumensprache ([1818])
@@ -884,34 +888,40 @@ Editions:
 - **Piracies:** [Le Langage des fleurs (Brussels editions 'par M. Aimé Martin')](#latour-langage-des-fleurs-brussels) (French, 1830)
 - **Related:** [Emblêmes de Flore](#lucot-emblemes-de-flore) (French, 1819)
 - **Notes:** Dictionary in all editions ('Dictionnaire du langage des fleurs', a sentiment-flower index, later '...avec l'origine de leurs significations'). The foundational continental book of the genre and the model for most English adaptations. Edition numbering and dating in catalogues is unreliable.
-- **Sources:** `origins-and-continental.md`, `ephemera-periodicals-and-bibliographies.md`
+- **Sources:** `origins-and-continental.md`, `ephemera-periodicals-and-bibliographies.md`, `manual-link-check-results.tsv`
 
 Editions:
 
 - **[1819?], Paris, s.n. [Audot], printed by Fain**. xvi + 299 pp., 14 plates. Fain imprint and pagination consistent with the first edition, but not confirmed; IA dates it '1800' (undated).
   - <https://archive.org/details/langagedesfleur00lato> - Internet Archive, Cornell University Library, scans+ocr, verified
-  - <https://doi.org/10.5962/bhl.title.160093> - Biodiversity Heritage Library, scans, unverified (BHL DOI from Europeana/BHL metadata; not fetched (BHL blocks scripts). Usually the same scan as the IA copy)
+  - <https://doi.org/10.5962/bhl.title.160093> - Biodiversity Heritage Library, Cornell University Library, scans, verified (browser check 2026-12-11: OK; BHL item 268506; IA langagedesfleur00lato)
 - **1830, Paris, Audot**
   - <https://archive.org/details/lelangagedesfle00latogoog> - Internet Archive, Oxford (Google scan), scans+ocr, verified
 - **undated (catalogued 1840), Paris, Garnier frères**. 'Édition augmentée de plusieurs chapitres', 151 pp.; Garnier '6 rue des Saints-Pères' address suggests the 1850s.
   - <https://archive.org/details/langagedesfleur00latoa> - Internet Archive, Cornell University Library, scans+ocr, verified
-  - <https://doi.org/10.5962/bhl.title.160192> - Biodiversity Heritage Library, scans, unverified (BHL DOI from Europeana/BHL metadata; not fetched (BHL blocks scripts). Usually the same scan as the IA copy)
+  - <https://doi.org/10.5962/bhl.title.160192> - Biodiversity Heritage Library, Cornell University Library, scans, verified (browser check 2026-12-11: OK; Éd. augm. de plusieurs chapitres, ornée de nombreuses vignettes; BHL item 268712; IA langagedesfleur00latoa)
 - **9th ed. (IA: 1850), Paris, Garnier frères**
   - <https://archive.org/details/lelangagedesfleu00cort> - Internet Archive, Getty Research Institute, scans+ocr, verified
-  - <https://doi.org/10.5962/bhl.title.156603> - Biodiversity Heritage Library, scans, unverified (BHL DOI from Europeana/BHL metadata; not fetched (BHL blocks scripts). Usually the same scan as the IA copy)
+  - <https://doi.org/10.5962/bhl.title.156603> - Biodiversity Heritage Library, Research Library, The Getty Research Institute, scans, verified (browser check 2026-12-11: OK; 9e éd., augm. de plusieurs chapitres; BHL item 262531; IA lelangagedesfleu00cort)
 - **11th ed. (IA: 1854), Paris, Garnier frères**. 212 pp., 12 col. plates.
   - <https://archive.org/details/langagedesfleur00latob> - Internet Archive, Cornell University Library, scans+ocr, verified
-  - <https://doi.org/10.5962/bhl.title.160234> - Biodiversity Heritage Library, scans, unverified (BHL DOI from Europeana/BHL metadata; not fetched (BHL blocks scripts). Usually the same scan as the IA copy)
+  - <https://doi.org/10.5962/bhl.title.160234> - Biodiversity Heritage Library, Cornell University Library, scans, verified (browser check 2026-12-11: OK; 11e éd., 12 gravures coloriées; BHL item 268788; IA langagedesfleur00latob)
 - **1856, Paris, Garnier**. 212 pp.
   - <https://archive.org/details/langagedesfleur00latoc> - Internet Archive, Cornell University Library, scans+ocr, verified
-  - <https://doi.org/10.5962/bhl.title.160241> - Biodiversity Heritage Library, scans, unverified (BHL DOI from Europeana/BHL metadata; not fetched (BHL blocks scripts). Usually the same scan as the IA copy)
+  - <https://doi.org/10.5962/bhl.title.160241> - Biodiversity Heritage Library, Cornell University Library, scans, verified (browser check 2026-12-11: OK; 13e éd. (catalogue line doesn't give the edition number); BHL item 268800; IA langagedesfleur00latoc)
 - **1858**. not-found-online. 7th ed. 1858 cited by Elliott/Cornell/OBP (ephemera file 4d #3; OBP lists 'La Tour 1858').
 - **1861, Paris, Garnier**. 9th edition.
-  - <https://gallica.bnf.fr/ark:/12148/bpt6k937429t> - Gallica (BnF), scans, unverified (Gallica, via Europeana record; not fetched)
+  - <https://gallica.bnf.fr/ark:/12148/bpt6k937429t> - Gallica (BnF), Bibliothèque nationale de France, Sciences et techniques, S-29809, scans, verified (browser check 2026-12-11: OK; 9th ed., 212 pp.; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page)
 - **[1860s], Paris, Garnier**. not-found-online. 10th ed. cited by the ephemera file 4d #3.
 - **6th ed. (undated)**
   - <https://collections.banq.qc.ca/document/s/t/p2Yua3WdHKVYVNrNgDoapw> - BAnQ, BAnQ (Québec), scans, unverified (found by web search only; unverified)
 - **other, Paris, Audot; Garnier**. not-found-online. Many intermediate Garnier editions (2nd-8th, 10th, 12th+) not located. First edition [1819]: check the Fain copy's title page against Vicaire or the BnF catalogue.
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/9200143/BibliographicResource_2000069389632> - Europeana, Bodleian Libraries, University of Oxford, scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/9200143/BibliographicResource_2000069368574> - Europeana, Bodleian Libraries, University of Oxford, scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/9200143/BibliographicResource_2000069368125> - Europeana, Bodleian Libraries, University of Oxford, scans, verified (found in browser sweep 2026-12-11)
 
 <a id="blumensprache-orientalischer-art-1820"></a>
 ### Die Blumensprache oder Bedeutung der Blumen nach orientalischer Art: ein Toilettengeschenk (1820)
@@ -938,7 +948,7 @@ Editions:
 - **Dictionary:** yes; **id:** `symanski-selam`
 - **Related:** [Der Selam des Orients](#symanski-selam-des-orients) (German, 1841); [Symbolische Pflanzen, Blumen und Früchte... mit erläuterndem Text zu 'Selam oder die Sprache der Blumen'](#fieber-symbolische-pflanzen) (German, 1826-1830)
 - **Notes:** A large (c. 660-page) dictionary-plus-anthology; the most substantial early German selam book. One source (lieder.net) associates the title with Müchler.
-- **Sources:** `origins-and-continental.md`
+- **Sources:** `origins-and-continental.md`, `manual-link-check-results.tsv`
 
 Editions:
 
@@ -950,11 +960,17 @@ Editions:
   - <https://www.digitale-sammlungen.de/view/bsb11262463> - MDZ (Bayerische Staatsbibliothek), scans, verified
 - **1832, Vienna, Lechner**. 552 pp.
   - <https://archive.org/details/bub_gb_kuRYAAAAcAAJ> - Internet Archive, scans+ocr, verified (Google Books ID kuRYAAAAcAAJ)
-  - <http://data.onb.ac.at/ABO/%2BZ45402608> - ÖNB (Austrian Books Online), scans, verified (ÖNB ABO link (Google-digitized ÖNB copy); redirects to the ÖNB viewer, HTTP 200)
+  - <http://data.onb.ac.at/ABO/%2BZ45402608> - ÖNB (Austrian Books Online), Österreichische Nationalbibliothek (305928-B ALT MAG), scans, verified (browser check 2026-12-11: OK; 552 pp. 1832 Vienna edition, not the 1820/[1821] first edition in the heading. First load gave an ÖNB 500 error; second load worked. Viewer 1036ECCF)
 - **undated**
   - <http://data.onb.ac.at/ABO/%2BZ177332905> - ÖNB (Austrian Books Online), scans, verified (ÖNB ABO link (Google-digitized ÖNB copy); redirects to the ÖNB viewer, HTTP 200)
 - **1839**. '...mit naturgetreuen, fein kolorirten Abbildungen'; possibly a Prague issue; unverified.
   - <http://data.onb.ac.at/ABO/%2BZ176606001> - ÖNB (Austrian Books Online), scans, unverified (ÖNB ABO link; issue details unverified)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/362/item_FCA3MGARUGXPQT4AFBTGQXY6A6MUDCF3> - Europeana, Bavarian State Library, scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/1321/https___id_kulturpool_at_12055875_0f49_40f1_8cce_6a4631880110_cho> - Europeana, Austrian National Library, scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/1321/https___id_kulturpool_at_c9a33717_8410_4ae5_ae0b_665fa4a6b289_cho> - Europeana, Austrian National Library, scans, verified (found in browser sweep 2026-12-11)
 
 <a id="troncin-langage-de-flore"></a>
 ### Langage de Flore, ou Nouvelle manière de communiquer ses pensées, sans se voir, sans se parler, sans s'écrire (1821)
@@ -972,7 +988,7 @@ Editions:
 
 - **1821, Paris, Leroux**. 352 pp.
   - <https://archive.org/details/langagedefloreo00tron> - Internet Archive, Cornell University Library, scans+ocr, verified
-  - <https://doi.org/10.5962/bhl.title.158576> - Biodiversity Heritage Library, scans, unverified (BHL DOI from Europeana/BHL metadata; not fetched (BHL blocks scripts). Usually the same scan as the IA copy)
+  - <https://doi.org/10.5962/bhl.title.158576> - Biodiversity Heritage Library, Cornell University Library, scans, verified (browser check 2026-12-11: OK; BHL item 265436; IA langagedefloreo00tron)
 
 <a id="langage-des-plantes-1821"></a>
 ### Le Langage des plantes, des fleurs et des couleurs, ou Dictionnaire complet des plantes, fleurs et couleurs symboliques (1821)
@@ -987,7 +1003,7 @@ Editions:
 Editions:
 
 - **1821**
-  - <https://gallica.bnf.fr/ark:/12148/bpt6k1417919s> - Gallica (BnF), scans, unverified (Gallica, via Europeana record; not fetched)
+  - <https://gallica.bnf.fr/ark:/12148/bpt6k1417919s> - Gallica (BnF), Bibliothèque nationale de France, Sciences et techniques, S-29708, scans, verified (browser check 2026-12-11: OK; Pamphlet, 28 views; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page)
 
 <a id="august-blumen-sprache"></a>
 ### Die Blumen-Sprache, nach vaterländischen Dichtungen: eine Frühlingsgabe (1822)
@@ -997,7 +1013,7 @@ Editions:
 - **Authors:** H. August
 - **Language:** German; **Country:** Germany
 - **Dictionary:** likely; **id:** `august-blumen-sprache`
-- **Sources:** `origins-and-continental.md`
+- **Sources:** `origins-and-continental.md`, `manual-link-check-results.tsv`
 
 Editions:
 
@@ -1005,6 +1021,8 @@ Editions:
   - <http://data.onb.ac.at/ABO/%2BZ206170506> - ÖNB (Austrian Books Online), scans, verified (ÖNB ABO link (Google-digitized ÖNB copy); redirects to the ÖNB viewer, HTTP 200)
 - **1826**
   - <https://www.deutsche-digitale-bibliothek.de/item/YLS77KAM2AJSO4M2Q5WR2ESWFMSNSXME> - Deutsche Digitale Bibliothek, Deutsche Digitale Bibliothek, record, unverified (DDB record; not opened)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/1321/https___id_kulturpool_at_8a599c2d_45e4_4dcb_a5ad_c33a688ba39f_cho> - Europeana, Austrian National Library, scans, verified (found in browser sweep 2026-12-11)
 
 <a id="voigt-worterbuch-der-blumensprache"></a>
 ### Wörterbuch der Blumensprache für Verzierungsmahler und Stickerinnen (1822)
@@ -1020,7 +1038,7 @@ Editions:
 Editions:
 
 - **1822, Leipzig, Herbig**. VIII + 247 pp.; details from the DDB record (A-Z chapter divisions).
-  - <http://digital.slub-dresden.de/id323575498> - SLUB Dresden, SLUB Dresden, scans, unverified (returned 403 to the script)
+  - <http://digital.slub-dresden.de/id323575498> - SLUB Dresden, SLUB Dresden, scans, unverified (browser check 2026-12-11: BLOCKED; Plain 403 Forbidden (http and https))
 
 <a id="phillips-floral-emblems"></a>
 ### Floral Emblems (1825)
@@ -1048,7 +1066,7 @@ Editions:
 - **1831, London, Saunders and Otley**. 'New edition', retitled 'Floral Emblems: or a Guide to the Language of Flowers'.
   - <https://archive.org/details/floralemblems00phila> - Internet Archive, Cornell University Library, scans+ocr, verified
   - <https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t26b4zb9k> - HathiTrust, Cornell, scans+ocr, verified (found via HathiTrust API, listed as Full view)
-  - <https://www.biodiversitylibrary.org/item/269444> - Biodiversity Heritage Library, scans, unverified (unverified; BHL blocks automated access (from search results))
+  - <https://www.biodiversitylibrary.org/item/269444> - Biodiversity Heritage Library, Cornell University Library, scans, verified (browser check 2026-12-11: OK; New ed., 1831; catalogue heading is the 1825 first ed. (BHL also has 1825 copies: bibliography 7040, 26640, 42446); IA floralemblems00phila)
 
 <a id="halbritter-sprache-der-blumen"></a>
 ### Die Sprache der Blumen, theils nach dem Orientalischen der Selam, vorzüglich aber nach vaterländischen Muster-Dichtungen (1826)
@@ -1121,8 +1139,8 @@ Editions:
 Related links:
 
 - <https://exhibits.library.cornell.edu/written-in-petals/feature/flora-s-dictionary-e-w-wirt> - Cornell 'Written in Petals' exhibit feature on Wirt (Isabel Zucker collection); not fetched - unverified
-- <https://biodiversitylibrary.org/bibliography/58619> - BHL bibliography that came up in a search for Ann Smith / Flora's Dictionary; may be an illustrated Wirt copy; not opened - unverified
-- <https://www.biodiversitylibrary.org/bibliography/18389> - BHL bibliography that came up in a search for Ann Smith / Flora's Dictionary; may be an illustrated Wirt copy; not opened - unverified
+- <https://biodiversitylibrary.org/bibliography/58619> - BHL bibliography that came up in a search for Ann Smith / Flora's Dictionary; may be an illustrated Wirt copy; not opened - verified
+- <https://www.biodiversitylibrary.org/bibliography/18389> - BHL bibliography that came up in a search for Ann Smith / Flora's Dictionary; may be an illustrated Wirt copy; not opened - verified
 
 <a id="dix-garland-of-flora"></a>
 ### The Garland of Flora (1829)
@@ -1145,12 +1163,14 @@ Editions:
 
 - **Language:** German; **Country:** Austria
 - **Dictionary:** likely; **id:** `thier-gesprach`
-- **Sources:** `origins-and-continental.md`
+- **Sources:** `origins-and-continental.md`, `manual-link-check-results.tsv`
 
 Editions:
 
 - **1829**
   - <http://data.onb.ac.at/ABO/%2BZ16327490X> - ÖNB (Austrian Books Online), scans, verified (ÖNB ABO link (Google-digitized ÖNB copy); redirects to the ÖNB viewer, HTTP 200)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/1321/https___id_kulturpool_at_7b341ae6_890a_4206_b8c7_fda375dd5739_cho> - Europeana, Austrian National Library, scans, verified (found in browser sweep 2026-12-11)
 
 <a id="linguaggio-dedicato-al-bel-sesso"></a>
 ### Il linguaggio de' fiori dedicato al bel sesso (c. 1830-31)
@@ -1177,7 +1197,7 @@ Editions:
 
 - **c. 1830**
   - <https://archive.org/details/langagedesfleur00duru> - Internet Archive, Cornell University Library, scans+ocr, verified
-  - <https://doi.org/10.5962/bhl.title.160246> - Biodiversity Heritage Library, scans, unverified (BHL DOI from Europeana/BHL metadata; not fetched (BHL blocks scripts). Usually the same scan as the IA copy)
+  - <https://doi.org/10.5962/bhl.title.160246> - Biodiversity Heritage Library, Cornell University Library, scans, verified (browser check 2026-12-11: OK; BHL item 268808; IA langagedesfleur00duru)
 
 <a id="latour-langage-des-fleurs-brussels"></a>
 ### Le Langage des fleurs (Brussels editions 'par M. Aimé Martin') (1830)
@@ -1194,13 +1214,13 @@ Editions:
 
 - **1830, Brussels, Louis Hauman**. 324 pp., 13 col. plates, 'par M. Aimé Martin'.
   - <https://archive.org/details/langagedesfleur00mart> - Internet Archive, Cornell University Library, scans+ocr, verified (title page and dictionary in the OCR)
-  - <https://doi.org/10.5962/bhl.title.160101> - Biodiversity Heritage Library, scans, unverified (BHL DOI from Europeana/BHL metadata; not fetched (BHL blocks scripts). Usually the same scan as the IA copy)
+  - <https://doi.org/10.5962/bhl.title.160101> - Biodiversity Heritage Library, Cornell University Library, scans, verified (browser check 2026-12-11: OK; BHL item 268541; IA langagedesfleur00mart)
 - **1842, Brussels, Société typographique belge (Wahlen)**. 338 pp., 16 plates. Google Arts & Culture / the ephemera file cite a '12th ed., Brussels 1842'.
   - <https://archive.org/details/langagedesfleur00marta> - Internet Archive, Chicago Botanic Garden, Lenhardt Library, scans+ocr, verified
-  - <https://doi.org/10.5962/bhl.title.169281> - Biodiversity Heritage Library, scans, unverified (BHL DOI from Europeana/BHL metadata; not fetched (BHL blocks scripts). Usually the same scan as the IA copy)
+  - <https://doi.org/10.5962/bhl.title.169281> - Biodiversity Heritage Library, Chicago Botanic Garden, Lenhardt Library, scans, verified (browser check 2026-12-11: OK; 12e éd.; BHL item 281276; IA langagedesfleur00marta)
 - **1848, Brussels, C. W. Froment**. xi + 275 pp.
   - <https://archive.org/details/langagedesfleur00martb> - Internet Archive, Chicago Botanic Garden, Lenhardt Library, scans+ocr, verified
-  - <https://doi.org/10.5962/bhl.title.169353> - Biodiversity Heritage Library, scans, unverified (BHL DOI from Europeana/BHL metadata; not fetched (BHL blocks scripts). Usually the same scan as the IA copy)
+  - <https://doi.org/10.5962/bhl.title.169353> - Biodiversity Heritage Library, Chicago Botanic Garden, Lenhardt Library, scans, verified (browser check 2026-12-11: OK; 20e éd., planches coloriées; BHL item 281419; IA langagedesfleur00martb)
 
 <a id="oznobishin-selam"></a>
 ### Селам, или Язык цветов (Selam, ili Iazyk tsvetov) (1830)
@@ -1299,14 +1319,18 @@ Editions:
 - **Language:** French; **Country:** Belgium
 - **Dictionary:** yes; **id:** `martin-nouveau-langage-parterre-de-flore`
 - **Adaptation of** [Le Langage des fleurs](#latour-langage-des-fleurs): Belgian adaptation issued under Aimé Martin's name
-- **Sources:** `origins-and-continental.md`, `ephemera-periodicals-and-bibliographies.md`
+- **Sources:** `origins-and-continental.md`, `ephemera-periodicals-and-bibliographies.md`, `manual-link-check-results.tsv`
 
 Editions:
 
 - **1832, Brussels, Th. Lejeune**. 298 pp., 19 plates, with 'Dictionnaire des plantes, avec leurs emblèmes'.
   - <https://archive.org/details/nouveaulangaged00mart> - Internet Archive, Chicago Botanic Garden, Lenhardt Library, scans+ocr, verified
   - <https://archive.org/details/nouveaulangagede00mart> - Internet Archive, Smithsonian Libraries, scans+ocr, verified
-  - <https://doi.org/10.5962/bhl.title.160284> - Biodiversity Heritage Library, scans, unverified (BHL DOI from Europeana/BHL metadata; not fetched (BHL blocks scripts). Usually the same scan as the IA copy)
+  - <https://doi.org/10.5962/bhl.title.160284> - Biodiversity Heritage Library, Chicago Botanic Garden, Lenhardt Library; Smithsonian Libraries and Archives, scans, verified (browser check 2026-12-11: OK; Two copies: BHL items 281263 (Chicago BG) and 268877 (Smithsonian): itempdf/268877, itemtext/268877; IA nouveaulangaged00mart)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_281263> - Europeana, Chicago Botanic Garden, Lenhardt Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_268877> - Europeana, Smithsonian Institution (via BHL), scans, verified (found in browser sweep 2026-12-11)
 
 <a id="bourne-flores-poetici"></a>
 ### Flores Poetici: The Florist's Manual (1833)
@@ -1358,13 +1382,21 @@ Editions:
 - **Language:** German; **Country:** Germany
 - **Dictionary:** yes; **id:** `eith-blumensprache-hohere-deutung`
 - **Notes:** 'By a society of scholars'; religious and moral emphasis.
-- **Sources:** `origins-and-continental.md`
+- **Sources:** `origins-and-continental.md`, `manual-link-check-results.tsv`
 
 Editions:
 
 - **1834, Augsburg and Leipzig, Jenisch & Stage**. XIV + 322 pp.
   - <https://www.digitale-sammlungen.de/view/bsb10759337> - MDZ (Bayerische Staatsbibliothek), scans, verified
   - <https://www.digitale-sammlungen.de/view/bsb11259314> - MDZ (Bayerische Staatsbibliothek), scans, verified
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/1493/item_5AC664DW5H2HDKV4GGVEN2EWDMW7K5KJ> - Europeana, Bavarian State Library, scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/362/item_GKOFW6BXBMAL2INNXARHCWGUPP5YEEKC> - Europeana, Bavarian State Library, scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/1488/item_GKOFW6BXBMAL2INNXARHCWGUPP5YEEKC> - Europeana, Bavarian State Library, scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/358/item_5AC664DW5H2HDKV4GGVEN2EWDMW7K5KJ> - Europeana, Bavarian State Library, scans, verified (found in browser sweep 2026-12-11)
 
 <a id="willcocks-flora-poetica"></a>
 ### Flora Poetica: or, Poetry on Flowers (1834)
@@ -1387,13 +1419,15 @@ Editions:
 
 - **Language:** German; **Country:** Austria
 - **Dictionary:** yes; **id:** `neue-vervollstandigte-blumensprache`
-- **Sources:** `origins-and-continental.md`
+- **Sources:** `origins-and-continental.md`, `manual-link-check-results.tsv`
 
 Editions:
 
 - **1820s**. not-found-online. 1st-4th editions implied by '5. Auflage'; not found.
 - **1834**. 5th enlarged edition.
   - <http://data.onb.ac.at/ABO/%2BZ220656508> - ÖNB (Austrian Books Online), scans, verified (ÖNB ABO link (Google-digitized ÖNB copy); redirects to the ÖNB viewer, HTTP 200)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/1321/https___id_kulturpool_at_641ae4d4_2e88_46ad_ba3c_2cfac1a791df_cho> - Europeana, Austrian National Library, scans, verified (found in browser sweep 2026-12-11)
 
 <a id="anon-language-of-flowers-ny-1834"></a>
 ### The Language of Flowers (1834)
@@ -1417,7 +1451,7 @@ Editions:
 - **Adaptation of** [Le Langage des fleurs](#latour-langage-des-fleurs): Adapted from Charlotte de La Tour [Louise Cortambert], Le Langage des fleurs (1819); the main British channel for the French tradition
 - **Cited by:** [Plant Lore, Legends, and Lyrics](#folkard-plant-lore) (English, 1884); [Flowers, the Angels' Alphabet: The Language and Poetry of Flowers with an American Floral Dictionary](#loy-flowers-angels-alphabet) (English, 2001)
 - **Notes:** Shoberl was 'the editor of Forget Me Not'. Arranged by flower, with discursive entries and poetry; calendar and dial of flowers from 1838. Dedicated to the Duchess of Kent; hand-coloured plates. Widely pirated in America (Carey, Lea & Blanchard, Philadelphia, 1836 onwards); the American reprints carry no separate American editor and are kept here as editions. Loy 2001 reproduces the 1839 US list.
-- **Sources:** `british-books.md`, `american-books.md`, `ephemera-periodicals-and-bibliographies.md`
+- **Sources:** `british-books.md`, `american-books.md`, `ephemera-periodicals-and-bibliographies.md`, `manual-link-check-results.tsv`
 
 Editions:
 
@@ -1441,13 +1475,21 @@ Editions:
   - <https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t9j46jt7n> - HathiTrust, Cornell, scans+ocr, verified (found via HathiTrust API, listed as Full view)
 - **1841, London, Saunders and Otley**. With 8 colour lithographic plates by B. George.
   - <https://archive.org/details/languageflowers00s> - Internet Archive, Chicago Botanic Garden, Lenhardt Library, scans+ocr, verified
-  - <https://www.biodiversitylibrary.org/item/290153> - Biodiversity Heritage Library, scans, unverified (possibly the same as the IA copy; unverified; BHL blocks automated access (from search results))
+  - <https://www.biodiversitylibrary.org/item/290153> - Biodiversity Heritage Library, Chicago Botanic Garden, Lenhardt Library, scans, verified (browser check 2026-12-11: OK; 8th ed., revised by the editor of 'Forget me not' (Shoberl); catalogue heading is 1834; IA languageflowers00s)
 - **1843, Philadelphia, Lea & Blanchard**. 'Sixth American edition'.
   - <https://archive.org/details/languageflowers00shobb> - Internet Archive, Chicago Botanic Garden, Lenhardt Library, scans+ocr, verified
 - **1848, Philadelphia**. American edition.
   - <https://archive.org/details/languageflowers00martgoog> - Internet Archive, scans+ocr, verified
   - <https://catalog.hathitrust.org/Record/005681869> - HathiTrust, record, unverified (URL built from the HT record number given in american-books.md; not fetched)
 - **1843-1850s, London, Saunders and Otley**. not-found-online. Later London editions not found.
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_281585> - Europeana, Chicago Botanic Garden, Lenhardt Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_257103> - Europeana, University of Toronto - Thomas Fisher Rare Book Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_268807> - Europeana, Cornell University Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_268798> - Europeana, Cornell University Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
 
 <a id="floral-telegraph"></a>
 ### The Floral Telegraph: A New Mode of Communication by Floral Signals (reissued as The Floral Telegraph; or, Affection's Signals) (1836)
@@ -1464,7 +1506,7 @@ Editions:
 - **[1850], London, Saunders and Otley**. Reissue attributed 'by the late Captain Marryat, R.N.' (disputed).
   - <https://archive.org/details/floraltelegraph00marr> - Internet Archive, Cornell University Library, scans+ocr, verified
   - <https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t3812vs0v> - HathiTrust, Cornell, scans+ocr, verified (found via HathiTrust API, listed as Full view)
-  - <https://www.biodiversitylibrary.org/bibliography/160099> - Biodiversity Heritage Library, record, unverified (unverified; BHL blocks automated access (from search results))
+  - <https://www.biodiversitylibrary.org/bibliography/160099> - Biodiversity Heritage Library, Cornell University Library, record, verified (browser check 2026-12-11: OK; BHL item 268535; Cornell digital record lists a Vocabulary section; IA floraltelegraph00marr)
 
 <a id="nelson-alphabet-of-floral-emblems"></a>
 ### The Language of Flowers: an Alphabet of Floral Emblems (before 1836)
@@ -1474,7 +1516,7 @@ Editions:
 - **Dictionary:** yes; **id:** `nelson-alphabet-of-floral-emblems`
 - **Adaptations:** [The Language of Flowers; or, Alphabet of Floral Emblems. From the last London edition; to which is added, the Emblems of American Flowers](#ash-alphabet-of-floral-emblems-american) (English, 1836)
 - **Notes:** A tiny miniature book (about 10 cm) with a coloured frontispiece; the whole book is an alphabetical flower-sentiment list. In print for 40+ years.
-- **Sources:** `british-books.md`, `ephemera-periodicals-and-bibliographies.md`
+- **Sources:** `british-books.md`, `ephemera-periodicals-and-bibliographies.md`, `manual-link-check-results.tsv`
 
 Editions:
 
@@ -1495,6 +1537,18 @@ Editions:
 - **1876, London and Edinburgh, T. Nelson & Sons**
   - <https://archive.org/details/languageflowers00g> - Internet Archive, Cornell University Library, scans+ocr, verified
   - <https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t6162b809> - HathiTrust, scans+ocr, verified (found via HathiTrust API, listed as Full view)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/9200143/BibliographicResource_2000069469894> - Europeana, Bodleian Libraries, University of Oxford, scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_82379> - Europeana, Research Library, The Getty Research Institute (via BHL), scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_268247> - Europeana, Cornell University Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_265125> - Europeana, Cornell University Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_268696> - Europeana, Cornell University Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_268705> - Europeana, Cornell University Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
 
 Related links:
 
@@ -1508,12 +1562,14 @@ Related links:
 - **Dictionary:** yes; **id:** `ash-alphabet-of-floral-emblems-american`
 - **Adaptation of** [The Language of Flowers: an Alphabet of Floral Emblems](#nelson-alphabet-of-floral-emblems): American adaptation 'from the last London edition' with an added section on native American flowers
 - **Notes:** Dictionary verified.
-- **Sources:** `american-books.md`, `british-books.md`, `ephemera-periodicals-and-bibliographies.md`
+- **Sources:** `american-books.md`, `british-books.md`, `ephemera-periodicals-and-bibliographies.md`, `manual-link-check-results.tsv`
 
 Editions:
 
 - **1836, Philadelphia, Thomas T. Ash**
   - <https://archive.org/details/languageflowers00q> - Internet Archive, Chicago Botanic Garden, Lenhardt Library, scans+ocr, verified
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_290159> - Europeana, Chicago Botanic Garden, Lenhardt Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
 
 <a id="twamley-romance-of-nature"></a>
 ### The Romance of Nature; or, The Flower-Seasons Illustrated (1836)
@@ -1559,7 +1615,7 @@ Editions:
   - <https://babel.hathitrust.org/cgi/pt?id=hvd.32044018919183> - HathiTrust, Harvard, scans+ocr, verified (found via HathiTrust API, listed as Full view (british-books.md))
 - **1841, London, R. Tyas**. 'Second Edition' of Tyas's revised text.
   - <https://archive.org/details/sentimentflower00tyas> - Internet Archive, Chicago Botanic Garden, Lenhardt Library, scans+ocr, verified
-  - <https://www.biodiversitylibrary.org/item/281561> - Biodiversity Heritage Library, scans, unverified (unverified; BHL blocks automated access (from search results))
+  - <https://www.biodiversitylibrary.org/item/281561> - Biodiversity Heritage Library, Chicago Botanic Garden, Lenhardt Library, scans, verified (browser check 2026-12-11: OK; 1841 ed.; catalogue heading is 1836. BHL also has 1837 Tilt ed. (bibliography 176214, item 290171); IA sentimentflower00tyas)
 - **1842**. Imprint conflict: british-books.md reads this copy as London, R. Tyas, 1842 (Oxford, Google scan); american-books.md lists it as the Philadelphia (Lea & Blanchard) 1842 printing.
   - <https://archive.org/details/sentimentflower01tyasgoog> - Internet Archive, Oxford (Google scan), scans+ocr, verified
 - **1853, London, Houlston & Stoneman**. not-found-online. 11th ed., cited by Elliott 2013 / Loy (ephemera file 4d #21); not found online.
@@ -1574,12 +1630,14 @@ Editions:
 
 - **Language:** German; **Country:** Germany
 - **Dictionary:** yes; **id:** `allgemeine-blumensprache`
-- **Sources:** `origins-and-continental.md`, `ephemera-periodicals-and-bibliographies.md`
+- **Sources:** `origins-and-continental.md`, `ephemera-periodicals-and-bibliographies.md`, `manual-link-check-results.tsv`
 
 Editions:
 
 - **1837, Speyer**. 36 pp.
   - <https://www.digitale-sammlungen.de/view/bsb10575759> - MDZ (Bayerische Staatsbibliothek), scans, verified
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/368/item_SKHJXX5F2WZBRHRKMHAJ7NNKVWFTIYMT> - Europeana, Bavarian State Library, scans, verified (found in browser sweep 2026-12-11)
 
 <a id="twamley-floras-gems"></a>
 ### Flora's Gems; or, The Treasures of the Parterre (1837)
@@ -1622,7 +1680,7 @@ Editions:
 Editions:
 
 - **1838**
-  - <https://gallica.bnf.fr/ark:/12148/bpt6k5814056t> - Gallica (BnF), scans, unverified (Gallica, via Europeana record; not fetched)
+  - <https://gallica.bnf.fr/ark:/12148/bpt6k5814056t> - Gallica (BnF), Bibliothèque nationale de France, Littérature et art, Z-7864, scans, verified (browser check 2026-12-11: OK; IV-94 pp.; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page)
 
 <a id="perkins-flora-and-pomonas-fete"></a>
 ### Flora and Pomona's Fête (1838)
@@ -1648,13 +1706,19 @@ Editions:
 - **Language:** German; **Country:** Germany
 - **Dictionary:** yes; **id:** `rumpf-brief-und-geschaftschule`
 - **Notes:** A letter-writing manual with a Blumensprache appendix (indexed under 'Blumensprache').
-- **Sources:** `origins-and-continental.md`
+- **Sources:** `origins-and-continental.md`, `manual-link-check-results.tsv`
 
 Editions:
 
 - **1839, Berlin, Hayn**. Also MDZ bsb11419218.
   - <https://www.digitale-sammlungen.de/view/bsb10584274> - MDZ (Bayerische Staatsbibliothek), scans, verified
   - <https://archive.org/details/bub_gb_x-NIAAAAcAAJ> - Internet Archive, scans+ocr, verified
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/368/item_WPGOMX46FYKMB32C3BNLBHW4AJFBXCHL> - Europeana, Bavarian State Library, scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/1488/item_N3CBLDB6M2AGDKJY4NLI633RXD54VE2O> - Europeana, Bavarian State Library, scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/362/item_N3CBLDB6M2AGDKJY4NLI633RXD54VE2O> - Europeana, Bavarian State Library, scans, verified (found in browser sweep 2026-12-11)
 
 <a id="perkins-floras-fancy-fete"></a>
 ### Flora's Fancy Fête: or, Floral Characteristics, a poem illustrative of the language and sentiment of flowers (1839)
@@ -1736,10 +1800,10 @@ Editions:
 
 - **1840, Paris, B. Neuhaus / P. J. Loss**. iv + 294 pp., 9 plates (Hostein).
   - <https://archive.org/details/floredesdamesou00host> - Internet Archive, Cornell University Library, scans+ocr, verified
-  - <https://doi.org/10.5962/bhl.title.160240> - Biodiversity Heritage Library, scans, unverified (BHL DOI from Europeana/BHL metadata; not fetched (BHL blocks scripts). Usually the same scan as the IA copy)
+  - <https://doi.org/10.5962/bhl.title.160240> - Biodiversity Heritage Library, Cornell University Library, scans, verified (browser check 2026-12-11: OK; BHL item 268799; IA floredesdamesou00host)
 - **1841, Paris**. Catalogued under Jacquemart; 'Septembre 1841'; 314 pp., 12 plates.
   - <https://archive.org/details/floredesdames00jacqa> - Internet Archive, Cornell University Library, scans+ocr, verified
-  - <https://doi.org/10.5962/bhl.title.160078> - Biodiversity Heritage Library, scans, unverified (BHL DOI from Europeana/BHL metadata; not fetched (BHL blocks scripts). Usually the same scan as the IA copy)
+  - <https://doi.org/10.5962/bhl.title.160078> - Biodiversity Heritage Library, Cornell University Library, scans, verified (browser check 2026-12-11: OK; nouv. éd.; BHL item 268462; IA floredesdames00jacqa)
 
 <a id="pratt-flowers-and-their-associations"></a>
 ### Flowers and their Associations (1840)
@@ -1787,7 +1851,7 @@ Editions:
 - **Dictionary:** yes; **id:** `miller-poetical-language-us-oakes-smith`
 - **Adaptation of** [The Poetical Language of Flowers; or, The Pilgrimage of Love](#miller-poetical-language-of-flowers): American edition with an American editor (HT credits Elizabeth Oakes Smith for the 1848 Riker issue)
 - **Notes:** Kept separate from the London book because it has an American editor.
-- **Sources:** `american-books.md`, `british-books.md`, `ephemera-periodicals-and-bibliographies.md`
+- **Sources:** `american-books.md`, `british-books.md`, `ephemera-periodicals-and-bibliographies.md`, `manual-link-check-results.tsv`
 
 Editions:
 
@@ -1797,6 +1861,8 @@ Editions:
   - <https://archive.org/details/poeticallanguag00mill> - Internet Archive, Cornell University Library, scans+ocr, verified
   - <https://catalog.hathitrust.org/Record/102824524> - HathiTrust, record, unverified (URL built from the HT record number given in american-books.md; not fetched)
   - <https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t8md6n84c> - HathiTrust, Cornell, scans+ocr, verified (found via HathiTrust API, listed as Full view (british-books.md))
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_269186> - Europeana, Cornell University Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
 
 <a id="langage-des-fleurs-livre-du-destin-1841"></a>
 ### (Unidentified) The Language of Flowers, or the Book of Fate... (probably '...ou le Livre du destin') (1841)
@@ -1809,7 +1875,7 @@ Editions:
 Editions:
 
 - **1841**
-  - <https://gallica.bnf.fr/ark:/12148/bpt6k1421724t> - Gallica (BnF), scans, unverified (Gallica, via Europeana record; not fetched)
+  - <https://gallica.bnf.fr/ark:/12148/bpt6k1421724t> - Gallica (BnF), Bibliothèque nationale de France, Sciences et techniques, S-29705, scans, verified (browser check 2026-12-11: OK; Identifies the 'unidentified' item: a fortune-telling 'book of fate' using flowers; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page)
 
 <a id="symanski-selam-des-orients"></a>
 ### Der Selam des Orients (1841)
@@ -1929,12 +1995,14 @@ Related links:
 
 - **Language:** German; **Country:** Germany
 - **Dictionary:** yes; **id:** `vollstandige-blumensprache-selam-occidents`
-- **Sources:** `origins-and-continental.md`
+- **Sources:** `origins-and-continental.md`, `manual-link-check-results.tsv`
 
 Editions:
 
 - **1842, Nuremberg, Zeh**
   - <https://www.digitale-sammlungen.de/view/bsb10577237> - MDZ (Bayerische Staatsbibliothek), scans, verified
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/368/item_XB47OBCVTPX4ENNSIU5W7EBMJQHSJ3G7> - Europeana, Bavarian State Library, scans, verified (found in browser sweep 2026-12-11)
 
 <a id="halbert-alphabet-des-fleurs"></a>
 ### Alphabet des fleurs pour l'instruction de la jeunesse (1843)
@@ -1950,7 +2018,7 @@ Editions:
 Editions:
 
 - **1843**
-  - <https://gallica.bnf.fr/ark:/12148/bpt6k55638313> - Gallica (BnF), scans, unverified (Gallica, via Europeana record; not fetched)
+  - <https://gallica.bnf.fr/ark:/12148/bpt6k55638313> - Gallica (BnF), Bibliothèque nationale de France, Littérature et art, X-19675 (1628), scans, verified (browser check 2026-12-11: OK; [99] pp.; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page)
 
 <a id="tauber-blumen-sprache-erzahlungen"></a>
 ### Die Blumen-Sprache, entwickelt in kleinen Erzählungen (1843)
@@ -1981,7 +2049,7 @@ Editions:
 Editions:
 
 - **1843**
-  - <https://gallica.bnf.fr/ark:/12148/bpt6k9799129m> - Gallica (BnF), scans, unverified (Gallica, via Europeana record; not fetched)
+  - <https://gallica.bnf.fr/ark:/12148/bpt6k9799129m> - Gallica (BnF), Bibliothèque nationale de France, Sciences et techniques, S-33927, scans, verified (browser check 2026-12-11: OK; 170 pp.; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page)
 
 <a id="braun-taschenbuch-deutscher-selam"></a>
 ### Taschenbuch der Blumensprache oder deutscher Selam (1843)
@@ -1991,12 +2059,16 @@ Editions:
 - **Authors:** Johann M. Braun (editor)
 - **Language:** German; **Country:** Germany
 - **Dictionary:** yes; **id:** `braun-taschenbuch-deutscher-selam`
-- **Sources:** `origins-and-continental.md`
+- **Sources:** `origins-and-continental.md`, `manual-link-check-results.tsv`
 
 Editions:
 
 - **1843, Stuttgart, Köhler**. XVI + 302 pp.
   - <https://www.digitale-sammlungen.de/view/bsb10575820> - MDZ (Bayerische Staatsbibliothek), scans, verified
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/1493/item_C4E5XFISP6VBLJ3XBCK7MJDIP4NH6X34> - Europeana, Bavarian State Library, scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/358/item_C4E5XFISP6VBLJ3XBCK7MJDIP4NH6X34> - Europeana, Bavarian State Library, scans, verified (found in browser sweep 2026-12-11)
 
 <a id="mayo-fables-of-flora"></a>
 ### Fables of Flora (1844)
@@ -2035,7 +2107,7 @@ Editions:
 - **Dictionary:** likely; **id:** `bouquet-language-of-flowers-boston`
 - **Related to** [The Flower Vase; containing the Language of Flowers and their Poetic Sentiments](#mayo-flower-vase): The 1844 subtitle is almost word for word Mayo's Flower Vase subtitle, from the same Lowell/Boston publishing circle; relationship worth checking
 - **Notes:** HT credits Benjamin Bradley, Samuel N. Dickinson and Oliver L. Perkins. Vocabulary terms appear in the OCR.
-- **Sources:** `american-books.md`, `ephemera-periodicals-and-bibliographies.md`
+- **Sources:** `american-books.md`, `ephemera-periodicals-and-bibliographies.md`, `manual-link-check-results.tsv`
 
 Editions:
 
@@ -2046,6 +2118,10 @@ Editions:
   - <https://catalog.hathitrust.org/Record/103577671> - HathiTrust, record, unverified (HathiTrust record; not fetched (HathiTrust blocked automated access))
 - **1846, Boston, B. B. Mussey**
   - <https://archive.org/details/bouquetcontainin00bost> - Internet Archive, Boston Public Library, scans+ocr, verified
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_262529> - Europeana, John Adams Library at the Boston Public Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_288890> - Europeana, Chicago Botanic Garden, Lenhardt Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
 
 <a id="mayo-flower-vase"></a>
 ### The Flower Vase; containing the Language of Flowers and their Poetic Sentiments (1844)
@@ -2056,7 +2132,7 @@ Editions:
 - **Cited by:** [Flowers, the Angels' Alphabet: The Language and Poetry of Flowers with an American Floral Dictionary](#loy-flowers-angels-alphabet) (English, 2001)
 - **Related:** [The Bouquet: containing the Language of Flowers and their Poetic Sentiments / The Bouquet: containing the Poetry and Language of Flowers](#bouquet-language-of-flowers-boston) (English, 1844); [The Language and Poetry of Flowers (Mayo)](#mayo-language-and-poetry-of-flowers-1844) (English, 1844)
 - **Notes:** Preface: 'the language and poetic sentiments of flowers in a smaller and less expensive form'. Vocabulary entries seen in OCR.
-- **Sources:** `american-books.md`, `ephemera-periodicals-and-bibliographies.md`
+- **Sources:** `american-books.md`, `ephemera-periodicals-and-bibliographies.md`, `manual-link-check-results.tsv`
 
 Editions:
 
@@ -2068,6 +2144,8 @@ Editions:
   - <https://catalog.hathitrust.org/Record/008967465> - HathiTrust, record, unverified (HT record via Online Books Page; not fetched (HathiTrust blocked automated access))
 - **1853, Lowell, Merrill & Straw**
   - <https://catalog.hathitrust.org/Record/100892224> - HathiTrust, record, unverified (HT record via Online Books Page; not fetched (HathiTrust blocked automated access))
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_281283> - Europeana, Chicago Botanic Garden, Lenhardt Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
 
 <a id="hooper-ladies-handbook-london"></a>
 ### The Ladies' Hand-book of the Language of Flowers (reissued as The Language of Flowers, and Alphabet of Floral Emblems) (1844)
@@ -2163,7 +2241,7 @@ Editions:
 - **Dictionary:** yes; **id:** `tyas-handbook-language-sentiment`
 - **Adaptation of** [The Sentiment of Flowers; or, Language of Flora](#tyas-sentiment-of-flowers): a pocket-size digest of The Sentiment of Flowers
 - **Notes:** Compact alphabetical vocabulary (e.g. 'Acacia. Platonic love. Almond Laurel. Perfidy').
-- **Sources:** `british-books.md`, `american-books.md`, `ephemera-periodicals-and-bibliographies.md`
+- **Sources:** `british-books.md`, `american-books.md`, `ephemera-periodicals-and-bibliographies.md`, `manual-link-check-results.tsv`
 
 Editions:
 
@@ -2173,6 +2251,8 @@ Editions:
 - **1842, London, Tyas**. not-found-online. Elliott 2013 Table 1 cites a London: Tyas, 1842 edition (ephemera file 4d #22); not found online.
 - **1847, Philadelphia; Baltimore, Henry F. Anners; H. Colburn**. American piracy (british-books.md). american-books.md lists it as an independent title, 'The Hand-Book of the Language & Sentiment of Flowers: containing the Name of Every Flower to which a Sentiment has been Assigned'.
   - <https://archive.org/details/handbooklanguag00> - Internet Archive, Chicago Botanic Garden, Lenhardt Library, scans+ocr, verified
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_268503> - Europeana, Cornell University Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
 
 <a id="griffin-drops-from-floras-cup"></a>
 ### Drops from Flora's Cup; or, The Poetry of Flowers, with a Floral Vocabulary (1846)
@@ -2285,7 +2365,7 @@ Editions:
 Editions:
 
 - **1847**
-  - <https://gallica.bnf.fr/ark:/12148/bpt6k11817433> - Gallica (BnF), scans, unverified (Gallica, via Europeana record; not fetched)
+  - <https://gallica.bnf.fr/ark:/12148/bpt6k11817433> - Gallica (BnF), Bibliothèque nationale de France, Sciences et techniques, S-27072, scans, verified (browser check 2026-12-11: OK; 155 pp.; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page)
 - **other**. not-found-online. Other issues to check on Gallica/HathiTrust.
 
 <a id="grandville-fleurs-animees"></a>
@@ -2312,18 +2392,18 @@ Editions:
   - <https://archive.org/details/b22017069> - Internet Archive, Wellcome Collection, scans+ocr, verified
   - <https://archive.org/details/bnf-bpt6k1057786n> - Internet Archive, Gallica mirror, scans+ocr, verified
   - <https://archive.org/details/bnf-bpt6k1057788g> - Internet Archive, Gallica mirror, scans+ocr, verified
-  - <https://gallica.bnf.fr/ark:/12148/bpt6k1057786n> - Gallica (BnF), scans, unverified (Gallica, via Europeana record; not fetched)
-  - <https://gallica.bnf.fr/ark:/12148/bpt6k1057788g> - Gallica (BnF), scans, unverified (Gallica, via Europeana record; not fetched)
-  - <https://doi.org/10.5962/bhl.title.82440> - Biodiversity Heritage Library, scans, unverified (BHL DOI from Europeana/BHL metadata; not fetched (BHL blocks scripts). Usually the same scan as the IA copy)
+  - <https://gallica.bnf.fr/ark:/12148/bpt6k1057786n> - Gallica (BnF), Bibliothèque nationale de France, Réserve des livres rares, RES-Y2-1009, scans, verified (browser check 2026-12-11: OK; 334 views; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page)
+  - <https://gallica.bnf.fr/ark:/12148/bpt6k1057788g> - Gallica (BnF), Bibliothèque nationale de France, Réserve des livres rares, RES-Y2-1010, scans, verified (browser check 2026-12-11: OK; Part 2; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page)
+  - <https://doi.org/10.5962/bhl.title.82440> - Biodiversity Heritage Library, Research Library, The Getty Research Institute, scans, verified (browser check 2026-12-11: OK; BHL item 156465 (one item listed; check if both volumes are present); IA lesfleursanimees00gran)
 - **1867, Paris, Garnier**. New edition. Heidelberg vol. 2 .../karr1867bd2, plates volume .../karr1867ga.
   - <https://archive.org/details/lesfleursanime01gran> - Internet Archive, scans+ocr, verified (vol. 1)
   - <https://archive.org/details/lesfleursanime02gran> - Internet Archive, scans+ocr, verified (vol. 2)
   - <https://digi.ub.uni-heidelberg.de/diglit/karr1867bd1> - Heidelberg University Library, Heidelberg University Library, scans, verified (vol. 1)
-  - <https://gallica.bnf.fr/ark:/12148/bpt6k6503127b> - Gallica (BnF), scans, unverified (Gallica, via Europeana record; not fetched)
-  - <https://gallica.bnf.fr/ark:/12148/bpt6k6506566r> - Gallica (BnF), scans, unverified (Gallica, via Europeana record; not fetched)
+  - <https://gallica.bnf.fr/ark:/12148/bpt6k6503127b> - Gallica (BnF), Bibliothèque nationale de France, Sciences et techniques, S-7514, scans, verified (browser check 2026-12-11: OK; 1867 edition (heading is 1847); Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page)
+  - <https://gallica.bnf.fr/ark:/12148/bpt6k6506566r> - Gallica (BnF), Bibliothèque nationale de France, Sciences et techniques, S-7515, scans, verified (browser check 2026-12-11: OK; 1867 edition (heading is 1847); Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page)
 - **1899, Paris**
-  - <https://gallica.bnf.fr/ark:/12148/bpt6k5542548g> - Gallica (BnF), scans, unverified (Gallica, via Europeana record; not fetched)
-  - <https://gallica.bnf.fr/ark:/12148/bpt6k5543797z> - Gallica (BnF), scans, unverified (Gallica, via Europeana record; not fetched)
+  - <https://gallica.bnf.fr/ark:/12148/bpt6k5542548g> - Gallica (BnF), Bibliothèque nationale de France, Sciences et techniques, 8-S-10255 (1), scans, verified (browser check 2026-12-11: OK; 1899 edition; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page)
+  - <https://gallica.bnf.fr/ark:/12148/bpt6k5543797z> - Gallica (BnF), Bibliothèque nationale de France, Sciences et techniques, 8-S-10255 (2), scans, verified (browser check 2026-12-11: OK; 1899 edition; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page)
 - **e-text**
   - <https://www.gutenberg.org/ebooks/54972> - Project Gutenberg, etext, verified (PG #54972, Tome 1)
   - <https://www.gutenberg.org/ebooks/66839> - Project Gutenberg, etext, verified (PG #66839, Tome 2)
@@ -2337,14 +2417,16 @@ Editions:
 - **Language:** French; **Country:** France
 - **Dictionary:** yes; **id:** `lachaume-fleurs-naturelles`
 - **Notes:** A Paris trade florist's manual with an appended dictionary; useful for actual practice.
-- **Sources:** `origins-and-continental.md`, `ephemera-periodicals-and-bibliographies.md`
+- **Sources:** `origins-and-continental.md`, `ephemera-periodicals-and-bibliographies.md`, `manual-link-check-results.tsv`
 
 Editions:
 
 - **1847, Paris, the author**
   - <https://archive.org/details/fleursnaturelle00lach> - Internet Archive, Cornell University Library, scans+ocr, verified
-  - <https://gallica.bnf.fr/ark:/12148/bpt6k316834h> - Gallica (BnF), scans, unverified (Gallica, via Europeana record; not fetched)
-  - <https://doi.org/10.5962/bhl.title.160198> - Biodiversity Heritage Library, scans, unverified (BHL DOI from Europeana/BHL metadata; not fetched (BHL blocks scripts). Usually the same scan as the IA copy)
+  - <https://gallica.bnf.fr/ark:/12148/bpt6k316834h> - Gallica (BnF), Bibliothèque nationale de France, Arsenal, 16-Z-19176, scans, verified (browser check 2026-12-11: OK; 175 pp. + [8] pl.; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page)
+  - <https://doi.org/10.5962/bhl.title.160198> - Biodiversity Heritage Library, Cornell University Library, scans, verified (browser check 2026-12-11: OK; BHL item 268725; IA fleursnaturelle00lach)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_268725> - Europeana, Cornell University Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
 
 <a id="mayo-floral-fortune-teller"></a>
 ### The Floral Fortune-Teller: A Game for the Season of Flowers (1847)
@@ -2414,7 +2496,7 @@ Editions:
 - **Dictionary:** likely; **id:** `adams-js-floras-album`
 - **Related:** [The Floral Wreath: An Offering of Friendship](#adams-js-floral-wreath) (English, 1851)
 - **Notes:** A verse for each flower and its sentiment.
-- **Sources:** `american-books.md`, `ephemera-periodicals-and-bibliographies.md`
+- **Sources:** `american-books.md`, `ephemera-periodicals-and-bibliographies.md`, `manual-link-check-results.tsv`
 
 Editions:
 
@@ -2425,6 +2507,12 @@ Editions:
   - <https://archive.org/details/florasalbum00adam> - Internet Archive, Chicago Botanic Garden, Lenhardt Library, scans+ocr, verified
 - **1852, New York, Leavitt & Allen**
   - <https://archive.org/details/languageflowers00adam> - Internet Archive, Chicago Botanic Garden, Lenhardt Library, scans+ocr, verified
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_265260> - Europeana, Chicago Botanic Garden, Lenhardt Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_84223> - Europeana, NCSU Libraries (via BHL), scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_290156> - Europeana, Chicago Botanic Garden, Lenhardt Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
 
 <a id="reid-language-of-flowers"></a>
 ### The Language of Flowers: being a Lexicon of the Sentiments assigned to Flowers, Plants, Fruits... (1847)
@@ -2434,12 +2522,14 @@ Editions:
 - **Dictionary:** yes; **id:** `reid-language-of-flowers`
 - **Related:** [The Language and Poetry of Flowers (J. Smith)](#smith-language-and-poetry-of-flowers) (English, [18--])
 - **Notes:** Lexicon in both directions (e.g. 'Anemone (Zephyr's Flower). Sickness; Expectation'). A rare Scottish example.
-- **Sources:** `british-books.md`, `ephemera-periodicals-and-bibliographies.md`
+- **Sources:** `british-books.md`, `ephemera-periodicals-and-bibliographies.md`, `manual-link-check-results.tsv`
 
 Editions:
 
 - **1847, Glasgow, John Morrison**
   - <https://archive.org/details/languageflowers00reid> - Internet Archive, Chicago Botanic Garden, Lenhardt Library, scans+ocr, verified
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_281496> - Europeana, Chicago Botanic Garden, Lenhardt Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
 
 <a id="white-language-of-flowers-1847"></a>
 ### The Language of Flowers: with Illustrative Poetry, and Introductory Observations (1847)
@@ -2461,7 +2551,7 @@ Editions:
 - **Dictionary:** yes; **id:** `miller-poetical-language-of-flowers`
 - **Adaptations:** [The Poetical Language of Flowers; or, The Pilgrimage of Love (American edition, ed. Elizabeth Oakes Smith) / The Romance of Nature; or, The Poetical Language of Flowers](#miller-poetical-language-us-oakes-smith) (English, 1840)
 - **Notes:** A narrative 'pilgrimage of love' told in flowers; each poem or chapter keyed to a flower and sentiment, with an emblem index. Hand-coloured plates in the early London editions.
-- **Sources:** `british-books.md`, `ephemera-periodicals-and-bibliographies.md`
+- **Sources:** `british-books.md`, `ephemera-periodicals-and-bibliographies.md`, `manual-link-check-results.tsv`
 
 Editions:
 
@@ -2478,6 +2568,20 @@ Editions:
   - <https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t55f6m94w> - HathiTrust, Cornell, scans+ocr, verified (found via HathiTrust API, listed as Full view)
 - **1868, London, Charles Griffin & Co.**
   - <https://archive.org/details/poeticallanguag00milld> - Internet Archive, Chicago Botanic Garden, Lenhardt Library, scans+ocr, verified
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_281414> - Europeana, Chicago Botanic Garden, Lenhardt Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/9200143/BibliographicResource_2000069362811> - Europeana, Bodleian Libraries, University of Oxford, scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/9200143/BibliographicResource_2000069362361> - Europeana, Bodleian Libraries, University of Oxford, scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_267961> - Europeana, Cornell University Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_268710> - Europeana, Cornell University Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_268722> - Europeana, Cornell University Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_281374> - Europeana, Chicago Botanic Garden, Lenhardt Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
 
 <a id="newman-beauties-of-flora"></a>
 ### Beauties of Flora, and Outlines of Botany, with a Language of Flowers (1848) / Illustrated Botany, containing a Floral Dictionary (1850) (1848)
@@ -2502,12 +2606,14 @@ Editions:
 
 - **Language:** German; **Country:** Germany
 - **Dictionary:** yes; **id:** `blumen-sprache-christlicher-uebersetzung`
-- **Sources:** `origins-and-continental.md`
+- **Sources:** `origins-and-continental.md`, `manual-link-check-results.tsv`
 
 Editions:
 
 - **1848, Munich, Oettl**. 127 pp.
   - <https://www.digitale-sammlungen.de/view/bsb10260357> - MDZ (Bayerische Staatsbibliothek), scans, verified
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/368/item_RXVX75NM7WXBLUR5WZ6KBL6GX57KHTHB> - Europeana, Bavarian State Library, scans, verified (found in browser sweep 2026-12-11)
 
 <a id="bacon-flowers-kindred-thoughts"></a>
 ### Flowers and their Kindred Thoughts (1848)
@@ -2557,7 +2663,7 @@ Editions:
 - **Language:** English; **Country:** United Kingdom
 - **Dictionary:** yes; **id:** `adams-hg-oriental-text-book`
 - **Notes:** A hand-coloured gift book pairing a flower with an 'Oriental' sentiment for each day or occasion; text-book of mottoes paired with flower emblems.
-- **Sources:** `british-books.md`, `ephemera-periodicals-and-bibliographies.md`
+- **Sources:** `british-books.md`, `ephemera-periodicals-and-bibliographies.md`, `manual-link-check-results.tsv`
 
 Editions:
 
@@ -2568,6 +2674,12 @@ Editions:
   - <https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t4wj0bk26> - HathiTrust, Cornell, scans+ocr, verified (found via HathiTrust API, listed as Full view)
 - **undated**
   - <https://archive.org/details/orientaltextboo00adamgoog> - Internet Archive, Oxford (Google scan), scans+ocr, verified
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_268457> - Europeana, Cornell University Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/9200143/BibliographicResource_2000069394184> - Europeana, Bodleian Libraries, University of Oxford, scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_265330> - Europeana, Chicago Botanic Garden, Lenhardt Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
 
 <a id="keese-floral-keepsake"></a>
 ### The Floral Keepsake (c. 1850)
@@ -2590,7 +2702,7 @@ Editions:
 - **Language:** English; **Country:** United Kingdom
 - **Dictionary:** yes; **id:** `adams-hg-language-and-poetry-of-flowers`
 - **Notes:** British author; heavily reprinted in America. Only US printings found online.
-- **Sources:** `american-books.md`, `british-books.md`, `ephemera-periodicals-and-bibliographies.md`
+- **Sources:** `american-books.md`, `british-books.md`, `ephemera-periodicals-and-bibliographies.md`, `manual-link-check-results.tsv`
 
 Editions:
 
@@ -2608,6 +2720,8 @@ Editions:
   - <https://catalog.hathitrust.org/Record/103441675> - HathiTrust, record, unverified (URL built from the HT record number given in american-books.md; not fetched)
 - **1870, Philadelphia, Claxton, Remsen & Haffelfinger**
   - <https://archive.org/details/languagepoetryf00adam> - Internet Archive, Chicago Botanic Garden, Lenhardt Library, scans+ocr, verified
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_268730> - Europeana, Cornell University Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
 
 <a id="tyas-flowers-and-heraldry"></a>
 ### Flowers and Heraldry; or, Floral Emblems and Heraldic Figures, combined to express Pure Sentiments, Kind Feelings, and Excellent Principles (1851)
@@ -2640,10 +2754,10 @@ Editions:
 Editions:
 
 - **1851, Paris, Victor Lecou**
-  - <https://gallica.bnf.fr/ark:/12148/bpt6k14217257> - Gallica (BnF), scans, unverified (Gallica, via Europeana record; not fetched)
+  - <https://gallica.bnf.fr/ark:/12148/bpt6k14217257> - Gallica (BnF), Bibliothèque nationale de France, Sciences et techniques, S-29709, scans, verified (browser check 2026-12-11: OK; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page)
 - **1852, Paris, Victor Lecou**. 142 pp., 16 plates.
   - <https://archive.org/details/langageembleyma00rb> - Internet Archive, Cornell University Library, scans+ocr, verified
-  - <https://doi.org/10.5962/bhl.title.160083> - Biodiversity Heritage Library, scans, unverified (BHL DOI from Europeana/BHL metadata; not fetched (BHL blocks scripts). Usually the same scan as the IA copy)
+  - <https://doi.org/10.5962/bhl.title.160083> - Biodiversity Heritage Library, Cornell University Library, scans, verified (browser check 2026-12-11: OK; BHL item 268475; IA langageembleyma00rb)
 
 <a id="adams-js-floral-wreath"></a>
 ### The Floral Wreath: An Offering of Friendship (1851)
@@ -2682,7 +2796,7 @@ Editions:
 - **Language:** English; **Country:** United States
 - **Dictionary:** yes; **id:** `dumont-floral-offering`
 - **Notes:** Dictionary verified. One of the few primary dictionaries already transcribed as e-text (PG #71779).
-- **Sources:** `american-books.md`, `ephemera-periodicals-and-bibliographies.md`
+- **Sources:** `american-books.md`, `ephemera-periodicals-and-bibliographies.md`, `manual-link-check-results.tsv`
 
 Editions:
 
@@ -2705,6 +2819,10 @@ Editions:
   - <https://archive.org/details/floraloffering00dumo> - Internet Archive, Chicago Botanic Garden, Lenhardt Library, scans+ocr, verified
 - **1863, Philadelphia, Theodore Bliss**
   - <https://catalog.hathitrust.org/Record/008594798> - HathiTrust, record, unverified (HathiTrust record; not fetched (HathiTrust blocked automated access))
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_268011> - Europeana, Cornell University Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_266027> - Europeana, Chicago Botanic Garden, Lenhardt Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
 
 <a id="clark-songs-of-the-seasons"></a>
 ### The songs of the seasons, and wild flowers of the months or, the British wild flowers familiarly described... (1851)
@@ -2741,11 +2859,13 @@ Editions:
 - **Language:** English; **Country:** United Kingdom
 - **Dictionary:** unknown; **id:** `partridge-voices-from-the-garden`
 - **Notes:** not-found-online. Cited in ephemera file section 4d #28 [Elliott].
-- **Sources:** `ephemera-periodicals-and-bibliographies.md`
+- **Sources:** `ephemera-periodicals-and-bibliographies.md`, `manual-link-check-results.tsv`
 
 Editions:
 
 - **1851, Partridge & Oakey**. not-found-online.
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/9200143/BibliographicResource_2000069432202> - Europeana, Bodleian Libraries, University of Oxford, scans, verified (found in browser sweep 2026-12-11)
 
 <a id="blismon-veritable-langage-allegorique"></a>
 ### Véritable langage allégorique des fleurs, des plantes, des fruits, etc.... édition destinée aux jeunes personnes (1851)
@@ -2761,7 +2881,7 @@ Editions:
 Editions:
 
 - **1851**
-  - <https://gallica.bnf.fr/ark:/12148/bpt6k9613321p> - Gallica (BnF), scans, unverified (Gallica, via Europeana record; not fetched)
+  - <https://gallica.bnf.fr/ark:/12148/bpt6k9613321p> - Gallica (BnF), Bibliothèque nationale de France, Sciences et techniques, S-23431, scans, verified (browser check 2026-12-11: OK; 130 pp.; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page)
 
 <a id="nus-nouveaux-jeux-floraux"></a>
 ### Les Nouveaux jeux floraux: principes d'analogie des fleurs (1852)
@@ -2777,7 +2897,7 @@ Editions:
 Editions:
 
 - **1852**
-  - <https://gallica.bnf.fr/ark:/12148/bpt6k5401105p> - Gallica (BnF), scans, unverified (Gallica, via Europeana record; not fetched)
+  - <https://gallica.bnf.fr/ark:/12148/bpt6k5401105p> - Gallica (BnF), Bibliothèque nationale de France, Réserve des livres rares, 8-S-19225, scans, verified (browser check 2026-12-11: OK; 168 pp., plates; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page)
 
 <a id="carter-lexicon-of-ladies-names"></a>
 ### Lexicon of Ladies' Names: with their Floral Emblems... also 141 Flowers with their Symbolic Language (1852)
@@ -2860,20 +2980,24 @@ Editions:
 - **Dictionary:** yes; **id:** `zaccone-nouveau-langage-des-fleurs`
 - **Translations:** [Il linguaggio dei fiori: loro valore simbolico ed impiego loro per l'espressione dei proprii pensieri](#zaccone-linguaggio-dei-fiori-1861) (Italian, 1861)
 - **Adaptations:** [Il linguaggio dei fiori... preceduto da una introduzione di Pietro Zaccone](#zaccone-linguaggio-dei-fiori-trieste-1864) (Italian, 1864)
-- **Sources:** `origins-and-continental.md`, `ephemera-periodicals-and-bibliographies.md`
+- **Sources:** `origins-and-continental.md`, `ephemera-periodicals-and-bibliographies.md`, `manual-link-check-results.tsv`
 
 Editions:
 
 - **1853, Paris, Victor Lecou**. 209 pp., 17 plates.
   - <https://archive.org/details/nouveaulangaged00zacc> - Internet Archive, Cornell University Library, scans+ocr, verified
-  - <https://doi.org/10.5962/bhl.title.160197> - Biodiversity Heritage Library, scans, unverified (BHL DOI from Europeana/BHL metadata; not fetched (BHL blocks scripts). Usually the same scan as the IA copy)
+  - <https://doi.org/10.5962/bhl.title.160197> - Biodiversity Heritage Library, Cornell University Library, scans, verified (browser check 2026-12-11: OK; BHL item 268723; IA nouveaulangaged00zacc)
   - <http://books.google.com/books/ucm?vid=UCM5324719243&printsec=frontcover> - Google Books, Universidad Complutense, scans, unverified (via Europeana record; not opened)
 - **1856, Paris, L. Hachette**
   - <https://archive.org/details/bub_gb_Ur5V3_4BSLMC> - Internet Archive, Naples copy (Google scan), scans+ocr, verified (Google Books ID Ur5V3_4BSLMC)
 - **1866**. Attribution to Zaccone inferred from the subtitle.
-  - <https://bibliotecadigital.museodelprado.es/pradobib/es/bib/10453.do> - Museo del Prado library, Museo del Prado library, scans, unverified (returned 403)
+  - <https://bibliotecadigital.museodelprado.es/pradobib/es/bib/10453.do> - Museo del Prado library, Museo del Prado library, scans, verified (browser check 2026-12-11: OK; Confirmed by Captain, who opened the page in the browser and supplied the OCR text of the PDF (Mad_501__1073030.pdf). Title page names Zaccone, which settles the catalogue's inferred attribution. Contents: Le Sélam p.1; Nomenclature des fleurs avec leurs symboles p.107 )
 - **1871**
-  - <https://gallica.bnf.fr/ark:/12148/bpt6k5686575z> - Gallica (BnF), scans, unverified (Gallica, via Europeana record; not fetched)
+  - <https://gallica.bnf.fr/ark:/12148/bpt6k5686575z> - Gallica (BnF), Bibliothèque nationale de France, Sciences et techniques, S-35808, scans, verified (browser check 2026-12-11: OK; 175 pp., col. plates; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_268723> - Europeana, Cornell University Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/9200110/BibliographicResource_1000126557188> - Europeana, Complutense University of Madrid, scans, verified (found in browser sweep 2026-12-11)
 
 <a id="greenwood-rural-wreath"></a>
 ### The Rural Wreath; or, Life among the Flowers (1853)
@@ -2926,7 +3050,7 @@ Editions:
 Editions:
 
 - **1854, Havana**
-  - <http://bdh-rd.bne.es/viewer.vm?id=0000097859&page=1> - Biblioteca Digital Hispánica (BNE), BNE, scans, unverified (via Europeana record; BNE returned 403)
+  - <http://bdh-rd.bne.es/viewer.vm?id=0000097859&page=1> - Biblioteca Digital Hispánica (BNE), BNE, scans, verified (browser check 2026-12-11: OK; Read from Captain's paste of the BNE Digital record in their own browser, 2026-12-11; 80 p.; short id 0139365882; catalogue record https://catalogo.bne.es/permalink/34BNE_INST/f0qo1i/alma991013208639708606. Captain downloaded the PDF to data/sources/1854_torre-pasatiemp)
 
 <a id="latour-symbolik-der-blumen"></a>
 ### Symbolik der Blumen: vollständigste Blumensprache, Blumenkalender, Blumenuhr... nebst einem Wörterbuche der Blumen (1854)
@@ -2989,7 +3113,7 @@ Editions:
 
 - **1855, Paris; Lyon, A. Touzet; Ballay et Conchon**. vii + 493 pp., 30 plates.
   - <https://archive.org/details/traiteydulangag00magn> - Internet Archive, Cornell University Library, scans+ocr, verified
-  - <https://doi.org/10.5962/bhl.title.159885> - Biodiversity Heritage Library, scans, unverified (BHL DOI from Europeana/BHL metadata; not fetched (BHL blocks scripts). Usually the same scan as the IA copy)
+  - <https://doi.org/10.5962/bhl.title.159885> - Biodiversity Heritage Library, Cornell University Library, scans, verified (browser check 2026-12-11: OK; BHL item 267977; IA traiteydulangag00magn)
 
 <a id="burke-illustrated-language-of-flowers"></a>
 ### The Illustrated Language of Flowers (also The Miniature Language of Flowers; The Coloured Language of Flowers) (1856)
@@ -3000,7 +3124,7 @@ Editions:
 - **Cited by:** [Floral jewelry and objects whose V&A records explain language-of-flowers meanings](#va-floral-jewelry) (English, 1816-1880)
 - **Related:** [The Language and Poetry of Flowers (Routledge)](#routledge-language-and-poetry-of-flowers) (English, [1860]); [The Language and Poetry of Flowers: with Floral Illuminations printed in Colours and Gold](#marcus-ward-language-and-poetry) (English, 1881); [Language of Flowers](#greenaway-language-of-flowers) (English, 1884)
 - **Notes:** Full alphabetical vocabulary ('Acacia - Friendship; Acacia, Rose or White - Elegance; Acacia, Yellow - Secret love') and a dial of flowers. This vocabulary is essentially the one Routledge later reused for Greenaway (1884). Cited (1856) in a V&A brooch record.
-- **Sources:** `british-books.md`, `ephemera-periodicals-and-bibliographies.md`
+- **Sources:** `british-books.md`, `ephemera-periodicals-and-bibliographies.md`, `manual-link-check-results.tsv`
 
 Editions:
 
@@ -3016,6 +3140,18 @@ Editions:
   - <https://archive.org/details/colouredlanguage00burk> - Internet Archive, University of Illinois, scans+ocr, verified
   - <https://archive.org/details/colouredlanguag00burk> - Internet Archive, Chicago Botanic Garden, Lenhardt Library, scans+ocr, verified
 - **1870s-1880s, London, Routledge**. not-found-online. Later Routledge editions of The Illustrated Language of Flowers not found.
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_265629> - Europeana, Chicago Botanic Garden, Lenhardt Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/9200143/BibliographicResource_2000069371474> - Europeana, Bodleian Libraries, University of Oxford, scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_264613> - Europeana, Chicago Botanic Garden, Lenhardt Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_265626> - Europeana, Chicago Botanic Garden, Lenhardt Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_262530> - Europeana, University Library, University of Illinois Urbana Champaign (via BHL), scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_265599> - Europeana, Chicago Botanic Garden, Lenhardt Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
 
 <a id="claudius-sprache-der-blumen"></a>
 ### Die Sprache der Blumen oder Dolmetscher für Liebe und Freundschaft (1857)
@@ -3058,7 +3194,7 @@ Editions:
 Editions:
 
 - **1858**
-  - <https://gallica.bnf.fr/ark:/12148/bpt6k96028635> - Gallica (BnF), scans, unverified (Gallica, via Europeana record; not fetched)
+  - <https://gallica.bnf.fr/ark:/12148/bpt6k96028635> - Gallica (BnF), Bibliothèque nationale de France, Sciences et techniques, S-22385, scans, verified (browser check 2026-12-11: OK; First record request gave a Gallica 500 error; the retry worked; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page)
 
 <a id="fresne-nouveau-langage-des-dames"></a>
 ### Le Nouveau langage des fleurs, des dames et des demoiselles, suivi de la Botanique à vol d'oiseau (1858)
@@ -3073,7 +3209,7 @@ Editions:
 Editions:
 
 - **1858**
-  - <https://gallica.bnf.fr/ark:/12148/bpt6k3044347c> - Gallica (BnF), scans, unverified (Gallica, via Europeana record; not fetched)
+  - <https://gallica.bnf.fr/ark:/12148/bpt6k3044347c> - Gallica (BnF), Bibliothèque nationale de France, Sciences et techniques, S-27347, scans, verified (browser check 2026-12-11: OK; 127 pp., col. plates; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page)
 
 <a id="neueste-blumensprache-1860"></a>
 ### Neueste Blumensprache oder Blumendeutungen der Liebe und Freundschaft und anderen Lebensverhältnissen (before 1860)
@@ -3082,12 +3218,16 @@ Editions:
 
 - **Language:** German; **Country:** Germany
 - **Dictionary:** yes; **id:** `neueste-blumensprache-1860`
-- **Sources:** `origins-and-continental.md`
+- **Sources:** `origins-and-continental.md`, `manual-link-check-results.tsv`
 
 Editions:
 
 - **1860, Augsburg, Jaquet**. 2nd ed., 79 pp.
   - <https://www.digitale-sammlungen.de/view/bsb10575760> - MDZ (Bayerische Staatsbibliothek), scans, verified
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/1493/item_2R5FRQQGC2CTDGUIY4QYGVFPADM3WVPT> - Europeana, Bavarian State Library, scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/358/item_2R5FRQQGC2CTDGUIY4QYGVFPADM3WVPT> - Europeana, Bavarian State Library, scans, verified (found in browser sweep 2026-12-11)
 
 <a id="routledge-language-and-poetry-of-flowers"></a>
 ### The Language and Poetry of Flowers (Routledge) ([1860])
@@ -3180,7 +3320,7 @@ Editions:
 
 - **1864, Milan, Fratelli Ferrario**. vi + 295 pp.
   - <https://archive.org/details/nuovolinguaggio00> - Internet Archive, Cornell University Library, scans+ocr, verified
-  - <https://doi.org/10.5962/bhl.title.160235> - Biodiversity Heritage Library, scans, unverified (BHL DOI from Europeana/BHL metadata; not fetched (BHL blocks scripts). Usually the same scan as the IA copy)
+  - <https://doi.org/10.5962/bhl.title.160235> - Biodiversity Heritage Library, Cornell University Library, scans, verified (browser check 2026-12-11: OK; BHL item 268789; IA nuovolinguaggio00)
 
 <a id="malling-flora-blomstersprog"></a>
 ### Flora, eller Blomster- og Bladesprog (1865)
@@ -3228,7 +3368,7 @@ Editions:
 - **Authors:** Ludwig Gemminger
 - **Language:** German; **Country:** Germany
 - **Dictionary:** yes; **id:** `gemminger-blumensprache-christlicher-deutung`
-- **Sources:** `origins-and-continental.md`
+- **Sources:** `origins-and-continental.md`, `manual-link-check-results.tsv`
 
 Editions:
 
@@ -3236,6 +3376,14 @@ Editions:
   - <https://www.digitale-sammlungen.de/view/bsb10576188> - MDZ (Bayerische Staatsbibliothek), scans, verified
 - **1874, Regensburg, New York and Cincinnati, Pustet**. 2nd ed., 256 pp.
   - <https://www.digitale-sammlungen.de/view/bsb11185921> - MDZ (Bayerische Staatsbibliothek), scans, verified
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/1488/item_HF2W6HWUW2MCFQTAJLDZ2RKRL2OLNPNJ> - Europeana, Bavarian State Library, scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/1493/item_6AUN4XQAIXE2NL5TUGI6MDTZB3EQUNZX> - Europeana, Bavarian State Library, scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/358/item_6AUN4XQAIXE2NL5TUGI6MDTZB3EQUNZX> - Europeana, Bavarian State Library, scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/362/item_HF2W6HWUW2MCFQTAJLDZ2RKRL2OLNPNJ> - Europeana, Bavarian State Library, scans, verified (found in browser sweep 2026-12-11)
 
 <a id="neuville-veritable-langage"></a>
 ### Le Véritable langage des fleurs, précédé de légendes mythologiques (1866)
@@ -3251,11 +3399,11 @@ Editions:
 Editions:
 
 - **1866**
-  - <https://gallica.bnf.fr/ark:/12148/bpt6k883877x> - Gallica (BnF), scans, unverified (Gallica, via Europeana record; not fetched)
+  - <https://gallica.bnf.fr/ark:/12148/bpt6k883877x> - Gallica (BnF), Bibliothèque nationale de France, Sciences et techniques, S-31981 (1), scans, verified (browser check 2026-12-11: OK; 248 pp.; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page)
 - **1868**
-  - <https://gallica.bnf.fr/ark:/12148/bpt6k883879p> - Gallica (BnF), scans, unverified (Gallica, via Europeana record; not fetched)
+  - <https://gallica.bnf.fr/ark:/12148/bpt6k883879p> - Gallica (BnF), Bibliothèque nationale de France, Sciences et techniques, S-31981 (2), scans, verified (browser check 2026-12-11: OK; 248 pp.; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page)
 - **1872**
-  - <https://gallica.bnf.fr/ark:/12148/bpt6k8838755> - Gallica (BnF), scans, unverified (Gallica, via Europeana record; not fetched)
+  - <https://gallica.bnf.fr/ark:/12148/bpt6k8838755> - Gallica (BnF), Bibliothèque nationale de France, Sciences et techniques, S-31981 (3), scans, verified (browser check 2026-12-11: OK; 248 pp.; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page)
 
 <a id="valentine-language-and-sentiment"></a>
 ### The Language and Sentiment of Flowers; with Floral Records and Selected Poetry (1866/67)
@@ -3313,7 +3461,7 @@ Editions:
 Editions:
 
 - **1867**
-  - <https://gallica.bnf.fr/ark:/12148/bpt6k9762957p> - Gallica (BnF), scans, unverified (Gallica, via Europeana record; not fetched)
+  - <https://gallica.bnf.fr/ark:/12148/bpt6k9762957p> - Gallica (BnF), Bibliothèque nationale de France, Sciences et techniques, S-35569, scans, verified (browser check 2026-12-11: OK; 210 pp.; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page)
 
 <a id="diccionario-linguagem-das-flores"></a>
 ### Diccionario da linguagem das flores, ornado com estampas coloridas (1868)
@@ -3344,9 +3492,9 @@ Editions:
 Editions:
 
 - **1868**
-  - <https://gallica.bnf.fr/ark:/12148/bpt6k97628669> - Gallica (BnF), scans, unverified (Gallica, via Europeana record; not fetched)
+  - <https://gallica.bnf.fr/ark:/12148/bpt6k97628669> - Gallica (BnF), Bibliothèque nationale de France, Sciences et techniques, S-32997, scans, verified (browser check 2026-12-11: OK; 117 pp.; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page)
 - **1882**. Catalogued 'The true language of flowers'; presumably a later edition of the same work.
-  - <https://gallica.bnf.fr/ark:/12148/bpt6k1156052c> - Gallica (BnF), scans, unverified (Gallica, via Europeana record; not fetched)
+  - <https://gallica.bnf.fr/ark:/12148/bpt6k1156052c> - Gallica (BnF), Bibliothèque nationale de France, Sciences et techniques, 8-S-3144, scans, verified (browser check 2026-12-11: OK; 140 pp.; no author in the BnF record, so the link to Poisle-Desgranges' 1868 work is still a guess; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page)
 
 <a id="woodward-ladies-floral-calender"></a>
 ### The ladies' floral calender, and household receipt book (1868)
@@ -3370,7 +3518,7 @@ Editions:
 - **Dictionary:** yes; **id:** `warne-bijou-language-of-flowers`
 - **Adaptation of** [The Language and Sentiment of Flowers; with Floral Records and Selected Poetry](#valentine-language-and-sentiment): 'adapted from The Language and Sentiment of Flowers'
 - **Notes:** A 10 cm miniature: dial of flowers, two-part vocabulary (flower-meaning and meaning-flower), 'Modifications of the flower language', example bouquets.
-- **Sources:** `british-books.md`, `ephemera-periodicals-and-bibliographies.md`
+- **Sources:** `british-books.md`, `ephemera-periodicals-and-bibliographies.md`, `manual-link-check-results.tsv`
 
 Editions:
 
@@ -3379,7 +3527,9 @@ Editions:
 - **undated, London, Frederick Warne & Co.**. IA placeholder date '1800'.
   - <https://archive.org/details/languageflowers00c> - Internet Archive, Cornell University Library, scans+ocr, verified
   - <https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t0rr9cw95> - HathiTrust, Cornell, scans+ocr, verified (found via HathiTrust API, listed as Full view)
-  - <https://www.biodiversitylibrary.org/item/265193> - Biodiversity Heritage Library, scans, unverified (unverified; BHL blocks automated access (from search results))
+  - <https://www.biodiversitylibrary.org/item/265193> - Biodiversity Heritage Library, Cornell University Library, scans, verified (browser check 2026-12-11: OK; BHL bibliography 158398; also Chicago BG copy item 290155. Undated; catalogue gives 1868; IA languageflowers00n)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_290155> - Europeana, Chicago Botanic Garden, Lenhardt Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
 
 <a id="blaine-emblemes-et-legendes"></a>
 ### Emblèmes et légendes des fleurs (1869)
@@ -3395,7 +3545,7 @@ Editions:
 Editions:
 
 - **1869**
-  - <https://gallica.bnf.fr/ark:/12148/bpt6k1518992g> - Gallica (BnF), scans, unverified (Gallica, via Europeana record; not fetched)
+  - <https://gallica.bnf.fr/ark:/12148/bpt6k1518992g> - Gallica (BnF), Bibliothèque nationale de France, Arsenal, 8-S-8093, scans, verified (browser check 2026-12-11: OK; [37] leaves, 35 plates in colour; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page)
 
 <a id="ingram-flora-symbolica"></a>
 ### Flora Symbolica; or, The Language and Sentiment of Flowers. Including Floral Poetry, Original and Selected (1869)
@@ -3404,7 +3554,7 @@ Editions:
 - **Language:** English; **Country:** United Kingdom
 - **Dictionary:** yes; **id:** `ingram-flora-symbolica`
 - **Notes:** The most extensive British vocabulary (flower-meaning and meaning-flower lists), cross-referenced to the discussion; the most scholarly Victorian British treatment, with chromolithograph plates. Ingram was Poe's biographer.
-- **Sources:** `british-books.md`, `ephemera-periodicals-and-bibliographies.md`
+- **Sources:** `british-books.md`, `ephemera-periodicals-and-bibliographies.md`, `manual-link-check-results.tsv`
 
 Editions:
 
@@ -3419,6 +3569,8 @@ Editions:
   - <https://archive.org/details/languageflowers00ingr> - Internet Archive, Cornell University Library (second copy), scans+ocr, verified
   - <https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t4vh63v8d> - HathiTrust, Cornell, scans+ocr, verified (found via HathiTrust API, listed as Full view)
   - <https://archive.org/details/in.ernet.dli.2015.222786> - Internet Archive, Digital Library of India, scans+ocr, verified
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_267976> - Europeana, Cornell University Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
 
 <a id="faucon-nouveau-langage-des-fleurs"></a>
 ### Nouveau langage des fleurs (1869)
@@ -3434,7 +3586,7 @@ Editions:
 Editions:
 
 - **1869**
-  - <https://gallica.bnf.fr/ark:/12148/bpt6k30444328> - Gallica (BnF), scans, unverified (Gallica, via Europeana record; not fetched)
+  - <https://gallica.bnf.fr/ark:/12148/bpt6k30444328> - Gallica (BnF), Bibliothèque nationale de France, Sciences et techniques, S-26989, scans, verified (browser check 2026-12-11: OK; 175 pp.; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page)
 - **1860s-1880s, Paris, Bernardin-Béchet**. not-found-online. Later editions probably on HathiTrust or Google Books.
 
 <a id="tyas-language-of-flowers-1869"></a>
@@ -3446,7 +3598,7 @@ Editions:
 - **Related to** [The Sentiment of Flowers; or, Language of Flora](#tyas-sentiment-of-flowers): Tyas's late, fuller synthesis
 - **Cited by:** [Flowers, the Angels' Alphabet: The Language and Poetry of Flowers with an American Floral Dictionary](#loy-flowers-angels-alphabet) (English, 2001)
 - **Notes:** Extended entries on each flower's legend and emblem, with an index; colour plates by Kronheim. Loy 2001 reproduces its list.
-- **Sources:** `british-books.md`, `ephemera-periodicals-and-bibliographies.md`
+- **Sources:** `british-books.md`, `ephemera-periodicals-and-bibliographies.md`, `manual-link-check-results.tsv`
 
 Editions:
 
@@ -3454,6 +3606,12 @@ Editions:
   - <https://archive.org/details/languageflowers00tyasgoog> - Internet Archive, Oxford (Google scan), scans+ocr, verified
   - <https://archive.org/details/languageofflower00tyas> - Internet Archive, New York Botanical Garden, scans+ocr, verified
   - <https://archive.org/details/cu31924067844120> - Internet Archive, Cornell University Library, scans+ocr, verified
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/9200143/BibliographicResource_2000069457458> - Europeana, Bodleian Libraries, University of Oxford, scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_31980> - Europeana, New York Botanical Garden (via BHL), scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_114682> - Europeana, Cornell University Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
 
 <a id="deutsche-blumensprache-sommersaison"></a>
 ### Deutsche Blumensprache für alle Monate der Sommersaison ([1870])
@@ -3462,12 +3620,16 @@ Editions:
 
 - **Language:** German; **Country:** Germany
 - **Dictionary:** yes; **id:** `deutsche-blumensprache-sommersaison`
-- **Sources:** `origins-and-continental.md`
+- **Sources:** `origins-and-continental.md`, `manual-link-check-results.tsv`
 
 Editions:
 
 - **[1870], Munich, Finsterlin**. 40 pp.
   - <https://www.digitale-sammlungen.de/view/bsb10575761> - MDZ (Bayerische Staatsbibliothek), scans, verified
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/1493/item_6JSE6MQ55B7J24YSI4C52WD3XHIIEQTW> - Europeana, Bavarian State Library, scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/358/item_6JSE6MQ55B7J24YSI4C52WD3XHIIEQTW> - Europeana, Bavarian State Library, scans, verified (found in browser sweep 2026-12-11)
 
 <a id="porter-coates-floras-pocket-dictionary"></a>
 ### Flora's Pocket Dictionary: A Lexicon of the Language and Sentiment of Flowers (1870)
@@ -3485,7 +3647,7 @@ Editions:
   - <https://archive.org/details/floraspocketdic00> - Internet Archive, Cornell University Library, scans+ocr, verified
   - <https://archive.org/details/floraspocketdic00a> - Internet Archive, Chicago Botanic Garden, Lenhardt Library, scans+ocr, verified
   - <https://catalog.hathitrust.org/Record/102824555> - HathiTrust, record, unverified (HathiTrust record; not fetched (HathiTrust blocked automated access))
-  - <https://biodiversitylibrary.org/item/281647> - Biodiversity Heritage Library, scans, unverified (found in search only; BHL blocks automated access)
+  - <https://biodiversitylibrary.org/item/281647> - Biodiversity Heritage Library, Chicago Botanic Garden, Lenhardt Library, scans, verified (browser check 2026-12-11: OK; BHL bibliography 160089; also Cornell copy item 268497; IA floraspocketdic00a)
 
 <a id="porter-coates-flowers-their-language"></a>
 ### Flowers, their Language, Poetry, and Sentiment... a Dictionary of the Sentiment of Every Flower (1870)
@@ -3512,7 +3674,7 @@ Editions:
 - **Authors:** C. F. Bürger
 - **Language:** German; **Country:** Germany
 - **Dictionary:** yes; **id:** `burger-blumensprache-neueste-deutung`
-- **Sources:** `origins-and-continental.md`
+- **Sources:** `origins-and-continental.md`, `manual-link-check-results.tsv`
 
 Editions:
 
@@ -3520,7 +3682,13 @@ Editions:
   - <https://www.digitale-sammlungen.de/view/bsb11009750> - MDZ (Bayerische Staatsbibliothek), scans, verified
   - <https://archive.org/details/bub_gb_f6xYAAAAcAAJ> - Internet Archive, scans+ocr, verified
 - **1850?**. An '1850' copy recorded in a Hungarian parish library; not verified.
-  - <https://mandadb.hu/tetel/158631/> - MANDA (Hungary), MANDA (Hungary), record, unverified (not verified)
+  - <https://mandadb.hu/tetel/158631/> - MANDA (Hungary), MANDA (Hungary), record, unverified (browser check 2026-12-11: BROKEN; Page did not finish loading in 50 s+ (timed out again))
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/2048128/158631> - Europeana, Pastoral Office of the Lutheran Parish of Miskolc, scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/362/item_I2HVR6ZVSFO2PFO2WOEFP2KDRRXNQBHH> - Europeana, Bavarian State Library, scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/1488/item_I2HVR6ZVSFO2PFO2WOEFP2KDRRXNQBHH> - Europeana, Bavarian State Library, scans, verified (found in browser sweep 2026-12-11)
 
 <a id="lily-of-the-field-flowers-emblems"></a>
 ### Flowers and their Emblems (1872)
@@ -3549,7 +3717,7 @@ Editions:
 Editions:
 
 - **1872**
-  - <https://gallica.bnf.fr/ark:/12148/bpt6k9685401t> - Gallica (BnF), scans, unverified (Gallica, via Europeana record; not fetched)
+  - <https://gallica.bnf.fr/ark:/12148/bpt6k9685401t> - Gallica (BnF), Bibliothèque nationale de France, Sciences et techniques, S-35296, scans, verified (browser check 2026-12-11: OK; 108 pp.; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page)
 
 <a id="kvetomluva"></a>
 ### Květomluva (by 1873)
@@ -3560,7 +3728,7 @@ Editions:
 - **Language:** Czech; **Country:** Bohemia
 - **Dictionary:** yes; **id:** `kvetomluva`
 - **Notes:** The 1873, 1881 and c. 1900 items share a title and may be distinct works; kept together as in the report. Europeana lists a 1900 Květomluva (ephemera file X13).
-- **Sources:** `origins-and-continental.md`, `ephemera-periodicals-and-bibliographies.md`
+- **Sources:** `origins-and-continental.md`, `ephemera-periodicals-and-bibliographies.md`, `manual-link-check-results.tsv`
 
 Editions:
 
@@ -3570,6 +3738,8 @@ Editions:
   - <http://data.onb.ac.at/ABO/%2BZ297701209> - ÖNB (Austrian Books Online), scans, verified (ÖNB ABO link (Google-digitized ÖNB copy); redirects to the ÖNB viewer, HTTP 200)
 - **c. 1900**. By Jindřich Káan z Albestů.
   - <https://cdk.lib.cas.cz/search/handle/uuid:98b67853-ff43-463e-8f99-079925ebb58a> - Czech Digital Library, Czech Digital Library, scans, verified (returned HTTP 200)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/118/uuid_98b67853> - Europeana, Municipal Library of Prague, scans, verified (found in browser sweep 2026-12-11)
 
 <a id="marcus-ward-garland-of-the-year"></a>
 ### The Garland of the Year, or, The Months: their Poetry and Flowers ([1873])
@@ -3592,7 +3762,7 @@ Editions:
 - **Language:** English; **Country:** United States
 - **Dictionary:** yes; **id:** `seelye-language-of-flowers`
 - **Notes:** Preface claims the largest list of any similar work; gives common and botanical names.
-- **Sources:** `american-books.md`, `ephemera-periodicals-and-bibliographies.md`
+- **Sources:** `american-books.md`, `ephemera-periodicals-and-bibliographies.md`, `manual-link-check-results.tsv`
 
 Editions:
 
@@ -3602,6 +3772,12 @@ Editions:
   - <https://archive.org/details/languageflowers00seela> - Internet Archive, Chicago Botanic Garden, Lenhardt Library, scans+ocr, verified
 - **1893, Springfield, OH, Mast, Crowell & Kirkpatrick**. 'Also floral decorations'.
   - <https://archive.org/details/languageflowers00seel> - Internet Archive, Chicago Botanic Garden, Lenhardt Library, scans+ocr, verified
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_281577> - Europeana, Chicago Botanic Garden, Lenhardt Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_281560> - Europeana, Chicago Botanic Garden, Lenhardt Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_281594> - Europeana, Chicago Botanic Garden, Lenhardt Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
 
 <a id="dick-fitzgerald-complete-alphabet"></a>
 ### The Language of Flowers: A Complete Alphabet of Floral Emblems (1875)
@@ -3615,7 +3791,7 @@ Editions:
 
 - **1875, New York, Dick & Fitzgerald**
   - <https://archive.org/details/languageflowers00o> - Internet Archive, Chicago Botanic Garden, Lenhardt Library, scans+ocr, verified
-  - <https://biodiversitylibrary.org/item/290157> - Biodiversity Heritage Library, scans, unverified (found in search only; BHL blocks automated access)
+  - <https://biodiversitylibrary.org/item/290157> - Biodiversity Heritage Library, Chicago Botanic Garden, Lenhardt Library, scans, verified (browser check 2026-12-11: OK; BHL bibliography 176209; IA languageflowers00o)
 
 <a id="lovers-language-of-flowers"></a>
 ### The Lover's Language of Flowers: expressive of the Sentiments of the Heart; with Floral Poetry, Letters, &c. (c. 1875-1895)
@@ -3624,13 +3800,15 @@ Editions:
 - **Language:** English; **Country:** United Kingdom
 - **Dictionary:** yes; **id:** `lovers-language-of-flowers`
 - **Notes:** Extended vocabulary; includes model floral love-letters.
-- **Sources:** `british-books.md`, `ephemera-periodicals-and-bibliographies.md`
+- **Sources:** `british-books.md`, `ephemera-periodicals-and-bibliographies.md`, `manual-link-check-results.tsv`
 
 Editions:
 
 - **undated, London; Wakefield, W. Nicholson & Sons**
   - <https://archive.org/details/loverslanguagef00> - Internet Archive, Cornell University Library, scans+ocr, verified
   - <https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t8x99zz4z> - HathiTrust, Cornell, scans+ocr, verified (found via HathiTrust API, listed as Full view)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_268470> - Europeana, Cornell University Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
 
 <a id="sks-jezyk-kwiatow"></a>
 ### Język kwiatów: zabawa towarzyska dla dorosłych osób (1876)
@@ -3659,12 +3837,16 @@ Editions:
 - **Language:** German; **Country:** Germany
 - **Dictionary:** yes; **id:** `holl-deutsche-hausfreund`
 - **Notes:** Blumensprache in a section (indexed under 'Blumensprache').
-- **Sources:** `origins-and-continental.md`
+- **Sources:** `origins-and-continental.md`, `manual-link-check-results.tsv`
 
 Editions:
 
 - **1877**
   - <https://www.digitale-sammlungen.de/view/bsb11355485> - MDZ (Bayerische Staatsbibliothek), scans, verified
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/1493/item_7T5V2YKDZ6FYMQ4DCZGS66G22CKEUDJI> - Europeana, Bavarian State Library, scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/358/item_7T5V2YKDZ6FYMQ4DCZGS66G22CKEUDJI> - Europeana, Bavarian State Library, scans, verified (found in browser sweep 2026-12-11)
 
 <a id="jhs-floral-poetry"></a>
 ### Floral Poetry and the Language of Flowers (1877)
@@ -3673,7 +3855,7 @@ Editions:
 - **Language:** English; **Country:** United Kingdom
 - **Dictionary:** yes; **id:** `jhs-floral-poetry`
 - **Notes:** Vocabulary with an anthology; Marcus Ward chromolithographs. Cited in Hilderic Friend's 1884 bibliography; Elliott dates it [1876].
-- **Sources:** `british-books.md`, `ephemera-periodicals-and-bibliographies.md`
+- **Sources:** `british-books.md`, `ephemera-periodicals-and-bibliographies.md`, `manual-link-check-results.tsv`
 
 Editions:
 
@@ -3682,6 +3864,22 @@ Editions:
   - <https://archive.org/details/cu31924068941578> - Internet Archive, Cornell University Library (second copy), scans+ocr, verified
   - <https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t61555731> - HathiTrust, scans+ocr, verified (found via HathiTrust API, listed as Full view)
   - <https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t2995zq23> - HathiTrust, scans+ocr, verified (found via HathiTrust API, listed as Full view)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_268282> - Europeana, Cornell University Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/2059209/3804_11119117115_7d4be7d51a_o_jpg> - Europeana, The British Library, scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/2059209/5496_11118150225_8c0c4c9052_o_jpg> - Europeana, The British Library, scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/2059209/5532_11119058216_e024721c32_o_jpg> - Europeana, The British Library, scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/2059209/7322_11118051174_7333dded36_o_jpg> - Europeana, The British Library, scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/2059209/7336_11118016465_ceb36cab51_o_jpg> - Europeana, The British Library, scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/2059209/2880_11119627054_25589de235_o_jpg> - Europeana, The British Library, scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/2059209/3818_11120993444_40d83ddc31_o_jpg> - Europeana, The British Library, scans, verified (found in browser sweep 2026-12-11)
 
 <a id="turner-floral-kingdom"></a>
 ### The Floral Kingdom: Its History, Sentiment and Poetry. A Dictionary of more than Three Hundred Plants (1877)
@@ -3706,13 +3904,15 @@ Editions:
 - **Authors:** Ward, Lock and Tyler (publisher)
 - **Language:** English; **Country:** United Kingdom
 - **Dictionary:** yes; **id:** `ward-lock-language-of-flowers-1877`
-- **Sources:** `british-books.md`, `ephemera-periodicals-and-bibliographies.md`
+- **Sources:** `british-books.md`, `ephemera-periodicals-and-bibliographies.md`, `manual-link-check-results.tsv`
 
 Editions:
 
 - **1877, London, Ward, Lock and Tyler**
   - <https://archive.org/details/languageflowers00f> - Internet Archive, Cornell University Library, scans+ocr, verified
   - <https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t0201xz5x> - HathiTrust, Cornell, scans+ocr, verified (found via HathiTrust API, listed as Full view)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_268338> - Europeana, Cornell University Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
 
 <a id="preisberg-kleider-sprache"></a>
 ### Die Kleider-Sprache. Ein Pendant zur Blumen-Sprache (1878)
@@ -3728,7 +3928,7 @@ Editions:
 Editions:
 
 - **1878**
-  - <http://data.onb.ac.at/ABO/%2BZ256300402> - ÖNB (Austrian Books Online), scans, verified (ÖNB ABO link (Google-digitized ÖNB copy); redirects to the ÖNB viewer, HTTP 200)
+  - <http://data.onb.ac.at/ABO/%2BZ256300402> - ÖNB (Austrian Books Online), Österreichische Nationalbibliothek (146797-A NEU MAG), scans, verified (browser check 2026-12-11: OK; 16 pp. Viewer 113237A6; IIIF https://api.onb.ac.at/iiif/presentation/v3/manifest/113237A6)
 
 <a id="jazmin-lenguaje-de-las-flores"></a>
 ### El lenguaje de las flores y el de las frutas, con algunos emblemas de las piedras y los colores (1878)
@@ -3739,24 +3939,26 @@ Editions:
 - **Language:** Spanish; **Country:** Spain
 - **Dictionary:** yes; **id:** `jazmin-lenguaje-de-las-flores`
 - **Notes:** The only D. Appleton language-of-flowers book found online. The standard Spanish-language work.
-- **Sources:** `american-books.md`, `origins-and-continental.md`, `ephemera-periodicals-and-bibliographies.md`
+- **Sources:** `american-books.md`, `origins-and-continental.md`, `ephemera-periodicals-and-bibliographies.md`, `manual-link-check-results.tsv`
 
 Editions:
 
 - **1882, Nueva York, D. Appleton y Compañía**. Spanish-language US export edition for Appleton's Latin American market.
   - <https://archive.org/details/lenguajedelasfl00> - Internet Archive, Chicago Botanic Garden, Lenhardt Library, scans+ocr, verified
-  - <https://doi.org/10.5962/bhl.title.169399> - Biodiversity Heritage Library, scans, unverified (BHL DOI from Europeana/BHL metadata; not fetched (BHL blocks scripts). Usually the same scan as the IA copy)
+  - <https://doi.org/10.5962/bhl.title.169399> - Biodiversity Heritage Library, Chicago Botanic Garden, Lenhardt Library, scans, verified (browser check 2026-12-11: OK; Última edición, notablemente aumentada y corregida; BHL item 281621; IA lenguajedelasfl00)
 - **1878**
-  - <https://bvpb.mcu.es/es/consulta/registro.do?id=577730> - Biblioteca Virtual del Patrimonio Bibliográfico, scans, unverified (via Europeana record; the site returned 429)
+  - <https://bvpb.mcu.es/es/consulta/registro.do?id=577730> - Biblioteca Virtual del Patrimonio Bibliográfico, scans, unverified (browser check 2026-12-11: BLOCKED; 429 Too Many Requests on every load (tried 3 times). Europeana mirrors this record: https://www.europeana.eu/item/109/https___hispana_mcu_es_lod_oai_bvpb_mcu_es_577730_ent0 (NEW row, from search page 9))
 - **1879**
-  - <http://bdh-rd.bne.es/viewer.vm?id=0000207081&page=1> - Biblioteca Digital Hispánica (BNE), BNE, scans, unverified (via Europeana record; not fetched)
+  - <http://bdh-rd.bne.es/viewer.vm?id=0000207081&page=1> - Biblioteca Digital Hispánica (BNE), BNE, scans, unverified (browser check 2026-12-11: BLOCKED; BNE security challenge page)
 - **1882, Barcelona, M. Saurí**. 204 pp.
   - <https://archive.org/details/lenguajedelasfl00jazm> - Internet Archive, Cornell University Library, scans+ocr, verified
-  - <https://doi.org/10.5962/bhl.title.160189> - Biodiversity Heritage Library, scans, unverified (BHL DOI from Europeana/BHL metadata; not fetched (BHL blocks scripts). Usually the same scan as the IA copy)
+  - <https://doi.org/10.5962/bhl.title.160189> - Biodiversity Heritage Library, Cornell University Library, scans, verified (browser check 2026-12-11: OK; 3. ed. aumentada con varias poesías, el lenguaje del pañuelo y el del abanico; BHL item 268706; IA lenguajedelasfl00jazm)
 - **1889, Paris, Bouret**
   - <https://archive.org/details/mobot31753000635232> - Internet Archive, Missouri Botanical Garden, scans+ocr, verified
-  - <https://doi.org/10.5962/bhl.title.132582> - Biodiversity Heritage Library, scans, unverified (BHL DOI from Europeana/BHL metadata; not fetched (BHL blocks scripts). Usually the same scan as the IA copy)
+  - <https://doi.org/10.5962/bhl.title.132582> - Biodiversity Heritage Library, Missouri Botanical Garden, Peter H. Raven Library, scans, verified (browser check 2026-12-11: OK; 8a. ed. notablemente aumentada y corregida; BHL item 228084; IA mobot31753000635232; IA mobot31753000635232)
 - **1894, Barcelona, Saurí y Sabater**. not-found-online. 4th ed., retitled expansion ('...y el de los colores adicionado con el de la sombrilla y pañuelo'). Known only from a bibliographic citation.
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/109/https___hispana_mcu_es_lod_oai_bvpb_mcu_es_577730_ent0> - Europeana, Virtual Library of Bibliographical Heritage, scans, verified (found in browser sweep 2026-12-11)
 
 <a id="hurst-language-and-poetry-of-flowers"></a>
 ### The Language and Poetry of Flowers, and Poetic Handbook of Wedding Anniversary Pieces, Album Verses, and Valentines (1878)
@@ -3784,7 +3986,7 @@ Editions:
 - **Adaptations:** [The Language of Flowers and Floral Poesy: A Book for All Seasons](#lovell-language-of-flowers-floral-poesy) (English, 1881)
 - **Related:** [Poetry of the Flowers / Language and Poetry of Flowers](#kirtland-poetry-of-flowers) (English, 1880s)
 - **Notes:** Includes mythology, 'floral dialogues' and a parlour game; original illustrations printed in colours.
-- **Sources:** `british-books.md`, `american-books.md`, `ephemera-periodicals-and-bibliographies.md`
+- **Sources:** `british-books.md`, `american-books.md`, `ephemera-periodicals-and-bibliographies.md`, `manual-link-check-results.tsv`
 
 Editions:
 
@@ -3797,6 +3999,12 @@ Editions:
 - **1884, New York, R. Worthington**. American issue.
   - <https://archive.org/details/languageflowers00l> - Internet Archive, Cornell University Library, scans+ocr, verified
   - <https://catalog.hathitrust.org/Record/102824540> - HathiTrust, record, unverified (URL built from the HT record number given in american-books.md; not fetched)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_268313> - Europeana, Cornell University Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_268342> - Europeana, Cornell University Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_268748> - Europeana, Cornell University Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
 
 <a id="ward-lock-language-of-flowers-1878"></a>
 ### The Language of Flowers: an Explanation of the Ideas and Sentiments conveyed by the various Members of the Floral World ([1878])
@@ -3811,7 +4019,7 @@ Editions:
 
 - **[1878], London, Ward, Lock, & Tyler**
   - <https://archive.org/details/languageflowers00p> - Internet Archive, Chicago Botanic Garden, Lenhardt Library, scans+ocr, verified
-  - <https://www.biodiversitylibrary.org/item/290158> - Biodiversity Heritage Library, scans, unverified (unverified; BHL blocks automated access (from search results))
+  - <https://www.biodiversitylibrary.org/item/290158> - Biodiversity Heritage Library, Chicago Botanic Garden, Lenhardt Library, scans, verified (browser check 2026-12-11: OK; BHL bibliography 176210; IA languageflowers00p)
 
 <a id="vollstandigste-blumensprache-1878"></a>
 ### Vollständigste Blumensprache oder die Deutung der Blumen (1878)
@@ -3820,12 +4028,16 @@ Editions:
 
 - **Language:** German; **Country:** Germany
 - **Dictionary:** yes; **id:** `vollstandigste-blumensprache-1878`
-- **Sources:** `origins-and-continental.md`
+- **Sources:** `origins-and-continental.md`, `manual-link-check-results.tsv`
 
 Editions:
 
 - **1878, Regensburg, Coppenrath**. 96 pp.
   - <https://www.digitale-sammlungen.de/view/bsb11373630> - MDZ (Bayerische Staatsbibliothek), scans, verified
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/362/item_ICTHNFDERTSHZPNEOEGOEHSYDDTFZOD3> - Europeana, Bavarian State Library, scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/1488/item_ICTHNFDERTSHZPNEOEGOEHSYDDTFZOD3> - Europeana, Bavarian State Library, scans, verified (found in browser sweep 2026-12-11)
 
 <a id="carruthers-flower-lore"></a>
 ### Flower Lore: the Teachings of Flowers, Historical, Legendary, Poetical & Symbolical (1879)
@@ -3870,13 +4082,15 @@ Editions:
 - **Language:** English; **Country:** United Kingdom
 - **Dictionary:** partial; **id:** `bramald-bible-language-of-flowers`
 - **Notes:** A devotional reinterpretation: each flower matched to scripture and a spiritual meaning; illuminated in colour.
-- **Sources:** `british-books.md`, `ephemera-periodicals-and-bibliographies.md`
+- **Sources:** `british-books.md`, `ephemera-periodicals-and-bibliographies.md`, `manual-link-check-results.tsv`
 
 Editions:
 
 - **[1880], Belfast and New York (title page); London (catalogue), Marcus Ward & Co.**
   - <https://archive.org/details/biblelanguagefl00bram> - Internet Archive, Cornell University Library, scans+ocr, verified
   - <https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t11p5tt1b> - HathiTrust, Cornell, scans+ocr, verified (found via HathiTrust API, listed as Full view)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_268334> - Europeana, Cornell University Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
 
 <a id="delacroix-nouveau-vocabulaire-de-flore"></a>
 ### Le Langage des fleurs, nouveau vocabulaire de Flore (1881)
@@ -3891,7 +4105,7 @@ Editions:
 Editions:
 
 - **1881**
-  - <https://gallica.bnf.fr/ark:/12148/bpt6k1266012c> - Gallica (BnF), scans, unverified (Gallica, via Europeana record; not fetched)
+  - <https://gallica.bnf.fr/ark:/12148/bpt6k1266012c> - Gallica (BnF), Bibliothèque nationale de France, Sciences et techniques, 8-S-2363, scans, verified (browser check 2026-12-11: OK; 108 pp.; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page)
 
 <a id="marcus-ward-language-and-poetry"></a>
 ### The Language and Poetry of Flowers: with Floral Illuminations printed in Colours and Gold (1881)
@@ -3921,12 +4135,14 @@ Editions:
 - **Language:** English; **Country:** United States
 - **Dictionary:** yes; **id:** `lovell-language-of-flowers-floral-poesy`
 - **Adaptation of** [The Language of Flowers, including Floral Poetry](#warne-language-of-flowers-floral-poetry): Preface is the same as Warne's London 'Language of Flowers including Floral Poetry' and Kirtland's book: 'the same text in American dress'
-- **Sources:** `american-books.md`, `ephemera-periodicals-and-bibliographies.md`
+- **Sources:** `american-books.md`, `ephemera-periodicals-and-bibliographies.md`, `manual-link-check-results.tsv`
 
 Editions:
 
 - **1881, New York, John W. Lovell**
   - <https://archive.org/details/languageflowers00r> - Internet Archive, Chicago Botanic Garden, Lenhardt Library, scans+ocr, verified
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_290160> - Europeana, Chicago Botanic Garden, Lenhardt Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
 
 <a id="robinson-colliers-cyclopedia"></a>
 ### Collier's Cyclopedia of Commercial and Social Information (1882)
@@ -3968,7 +4184,7 @@ Editions:
 - **Cited by:** [Flowers, the Angels' Alphabet: The Language and Poetry of Flowers with an American Floral Dictionary](#loy-flowers-angels-alphabet) (English, 2001)
 - **Related:** [The Artistic Language of Flowers](#routledge-artistic-language-of-flowers) (English, 1888); [Greenaway original drawings for The Language of Flowers](#greenaway-original-drawings) (English, ca. 1884)
 - **Notes:** The most famous English floriography: complete alphabetical vocabulary from 'Abecedary - Volubility' onward, colour vignettes, a calendar of flowers and poetry. The only British language-of-flowers book found with a proofread transcription. Loy 2001 reproduces its list.
-- **Sources:** `british-books.md`, `ephemera-periodicals-and-bibliographies.md`
+- **Sources:** `british-books.md`, `ephemera-periodicals-and-bibliographies.md`, `manual-link-check-results.tsv`
 
 Editions:
 
@@ -3978,9 +4194,15 @@ Editions:
   - <https://archive.org/details/languageofflower00gree_202506> - Internet Archive, scans+ocr, verified (Routledge issue; re-upload of a 2007 Microsoft scan; IA catalogues it as 1880)
   - <https://www.gutenberg.org/ebooks/31591> - Project Gutenberg, etext, verified (PG #31591, proofread transcribed e-text with images)
   - <https://archive.org/details/languageofflower31591gut> - Internet Archive, etext, verified (IA mirror of PG #31591)
-  - <https://www.metmuseum.org/art/collection/search/351163> - The Met, The Met, record, verified (The Met 21.36.100 (book as art object, color wood engraving) [V] Met API)
+  - <https://www.metmuseum.org/art/collection/search/351163> - The Met, The Met, record, verified (browser check 2026-12-11: OK; Book as art object; no image online)
 - **[190-], London & New York, F. Warne**. Reissue.
   - <https://archive.org/details/languageofflower00gree> - Internet Archive, New York Public Library, scans+ocr, verified
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_269449> - Europeana, Smithsonian Institution (via BHL), scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/9200143/BibliographicResource_2000069341179> - Europeana, Bodleian Libraries, University of Oxford, scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/9200143/BibliographicResource_2000069460384> - Europeana, Bodleian Libraries, University of Oxford, scans, verified (found in browser sweep 2026-12-11)
 
 <a id="davenport-adams-floral-text-book"></a>
 ### The Illustrated Floral Text Book: being a birthday book of flowers and their language (1885)
@@ -4004,7 +4226,7 @@ Editions:
 - **Dictionary:** yes; **id:** `routledge-artistic-language-of-flowers`
 - **Related to** [Language of Flowers](#greenaway-language-of-flowers): uses the Burke/Greenaway vocabulary
 - **Notes:** A chromolithographed gift book (German colour printing for the British market).
-- **Sources:** `british-books.md`, `ephemera-periodicals-and-bibliographies.md`
+- **Sources:** `british-books.md`, `ephemera-periodicals-and-bibliographies.md`, `manual-link-check-results.tsv`
 
 Editions:
 
@@ -4014,6 +4236,12 @@ Editions:
   - <https://babel.hathitrust.org/cgi/pt?id=osu.32435068614197> - HathiTrust, scans+ocr, verified (found via HathiTrust API, listed as Full view)
 - **[1890]**
   - <https://archive.org/details/artisticlanguag00> - Internet Archive, Chicago Botanic Garden, Lenhardt Library, scans+ocr, verified
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_262527> - Europeana, Cornell University Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_281644> - Europeana, Chicago Botanic Garden, Lenhardt Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/2059209/3800_11290805083_b8bee64267_o_jpg> - Europeana, The British Library, scans, verified (found in browser sweep 2026-12-11)
 
 <a id="trist-language-of-flowers-in-verse"></a>
 ### The Language of Flowers, in Verse, and Other Poems (1888)
@@ -4054,13 +4282,15 @@ Editions:
 - **Language:** English; **Country:** United States
 - **Dictionary:** yes; **id:** `dodge-language-of-flowers-birthday-book`
 - **Notes:** Gives a flower and sentiment for each day.
-- **Sources:** `american-books.md`, `ephemera-periodicals-and-bibliographies.md`
+- **Sources:** `american-books.md`, `ephemera-periodicals-and-bibliographies.md`, `manual-link-check-results.tsv`
 
 Editions:
 
 - **n.d. (about 1890s-1900s), New York, Dodge Publishing Co.**
   - <https://archive.org/details/languageflowers00b> - Internet Archive, Cornell University Library, scans+ocr, verified
   - <https://catalog.hathitrust.org/Record/102824556> - HathiTrust, record, unverified (HathiTrust record; not fetched (HathiTrust blocked automated access))
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_265353> - Europeana, Cornell University Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
 
 <a id="pratt-miller-language-associations-tales"></a>
 ### The Language of Flowers; The Associations of Flowers; Popular Tales of Flowers (c. 1890-1910)
@@ -4070,12 +4300,14 @@ Editions:
 - **Dictionary:** yes; **id:** `pratt-miller-language-associations-tales`
 - **Related to** [Flowers and their Associations](#pratt-flowers-and-their-associations): combines Pratt's 'Flowers and their Associations' material with Miller's flower writing
 - **Notes:** A posthumous omnibus. Elliott 2013 dates a Simpkin Marshall issue to the 1870s.
-- **Sources:** `british-books.md`, `ephemera-periodicals-and-bibliographies.md`
+- **Sources:** `british-books.md`, `ephemera-periodicals-and-bibliographies.md`, `manual-link-check-results.tsv`
 
 Editions:
 
 - **undated, London; Glasgow, Simpkin, Marshall, Hamilton, Kent & Co.; T. D. Morison**. Firm name dates it to c. 1890-1910.
   - <https://archive.org/details/languageofflower00prat> - Internet Archive, Smithsonian Libraries, scans+ocr, verified
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_229894> - Europeana, Smithsonian Institution (via BHL), scans, verified (found in browser sweep 2026-12-11)
 
 <a id="latour-lenguaje-de-las-flores"></a>
 ### El Lenguaje de las flores, por Mme Charlotte de La Tour (Mme E. Cortambert) (1891)
@@ -4091,7 +4323,7 @@ Editions:
 Editions:
 
 - **1891, Paris, (presumably Garnier)**
-  - <https://gallica.bnf.fr/ark:/12148/bpt6k147592g> - Gallica (BnF), scans, unverified (Gallica, via Europeana record; not fetched)
+  - <https://gallica.bnf.fr/ark:/12148/bpt6k147592g> - Gallica (BnF), Bibliothèque nationale de France, Sciences et techniques, 8-S-6710, scans, verified (browser check 2026-12-11: OK; 248 pp.; BnF record gives no text mode, so OCR may be missing; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page)
 
 <a id="grant-language-of-flowers-birthday-book"></a>
 ### The Language of Flowers Birthday Book (1895)
@@ -4100,12 +4332,14 @@ Editions:
 - **Language:** English; **Country:** United Kingdom
 - **Dictionary:** yes; **id:** `grant-language-of-flowers-birthday-book`
 - **Notes:** Each birthday page carries a flower and its meaning; also a vocabulary.
-- **Sources:** `british-books.md`, `ephemera-periodicals-and-bibliographies.md`
+- **Sources:** `british-books.md`, `ephemera-periodicals-and-bibliographies.md`, `manual-link-check-results.tsv`
 
 Editions:
 
 - **1895, London, H. J. Drane**
   - <https://archive.org/details/languageflowers00gran> - Internet Archive, Chicago Botanic Garden, Lenhardt Library, scans+ocr, verified
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_264617> - Europeana, Chicago Botanic Garden, Lenhardt Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
 
 <a id="walser-bouquet"></a>
 ### The Bouquet: A Poetic Treasury of Flowers, their Classics and Vocabulary (1897)
@@ -4183,7 +4417,7 @@ Editions:
 Editions:
 
 - **1898**
-  - <https://gallica.bnf.fr/ark:/12148/bpt6k1269029k> - Gallica (BnF), scans, unverified (Gallica, via Europeana record; not fetched)
+  - <https://gallica.bnf.fr/ark:/12148/bpt6k1269029k> - Gallica (BnF), Bibliothèque nationale de France, Sciences et techniques, 8-S-9815, scans, verified (browser check 2026-12-11: OK; 119 pp.; Metadata from Gallica's OAI record. Gallica's OCR text (.texteBrut) is an HTML page)
 
 <a id="klickmann-language-of-flowers-journal"></a>
 ### The Language of Flowers: a Journal and Record for Birthdays ([1899])
@@ -4350,12 +4584,14 @@ Editions:
 - **Language:** German; **Country:** unknown
 - **Dictionary:** no; **id:** `klaehr-blumensprache-lustspiel`
 - **Notes:** Related German item, not core (a comedy).
-- **Sources:** `origins-and-continental.md`
+- **Sources:** `origins-and-continental.md`, `manual-link-check-results.tsv`
 
 Editions:
 
 - **unknown**
-  - <http://data.onb.ac.at/ABO/%2BZ136762308> - ÖNB (Austrian Books Online), scans, verified (ÖNB ABO link (Google-digitized ÖNB copy); redirects to the ÖNB viewer, HTTP 200)
+  - <http://data.onb.ac.at/ABO/%2BZ136762308> - ÖNB (Austrian Books Online), Österreichische Nationalbibliothek (3904-A ALT MAG), scans, verified (browser check 2026-12-11: OK; A comedy, as the catalogue says. Viewer 1026E7D7; PDF-Service and IIIF https://api.onb.ac.at/iiif/presentation/v3/manifest/1026E7D7; 264 scans)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/1321/https___id_kulturpool_at_b9fbe048_a455_43df_aaab_47f5ebfbbcb7_cho> - Europeana, Austrian National Library, scans, verified (found in browser sweep 2026-12-11)
 
 <a id="correo-del-amor"></a>
 ### El correo del amor: nuevos modelos para escribir cartas amorosas; adicionado con El lenguaje de las flores (undated (19th c.))
@@ -4730,6 +4966,9 @@ Editions:
 
 - **1868-04, Godey's Lady's Book**. Begins 'Absence'; p. 81 of the Arm-Chair section per OCR.
   - <https://archive.org/details/sim_godeys-magazine_1868-04_76_454> - Internet Archive, scans+ocr, verified
+  - <https://archive.org/details/sim_godeys-magazine_1868-06_76_456> - Internet Archive, Internet Archive, scans+ocr, verified (browser check 2026-12-11: OK; Part 2 check: no 'Language of Flowers' heading in the OCR, so the series seems to skip June)
+  - <https://archive.org/details/sim_godeys-magazine_1868-11_77_461> - Internet Archive, Internet Archive, scans+ocr, verified (browser check 2026-12-11: OK; Part 2 check: no 'Language of Flowers' heading in the OCR. The October instalment ends at S-words (Sharpness to Stratagem…), so T to Z may be in Nov/Dec under an OCR-garbled heading; read Arm-Chair pages by eye)
+  - <https://archive.org/details/sim_godeys-magazine_1868-12_77_462> - Internet Archive, Internet Archive, scans+ocr, verified (browser check 2026-12-11: OK; Part 2 check: no 'Language of Flowers' heading in the OCR; same caveat as November)
 - **1868-05, Godey's Lady's Book**. Continuation.
   - <https://archive.org/details/sim_godeys-magazine_1868-05_76_455> - Internet Archive, scans+ocr, verified
 - **1868-07, Godey's Lady's Book**. OCR p. 91; entries around 'Gaiety'.
@@ -4830,7 +5069,7 @@ Editions:
 Editions:
 
 - **ca. 1815**. The Met 1984.1164.855; lithograph + watercolor.
-  - <https://www.metmuseum.org/art/collection/search/789557> - The Met, The Met, record, verified ([V] Met API)
+  - <https://www.metmuseum.org/art/collection/search/789557> - The Met, The Met, record, verified (browser check 2026-12-11: OK; No image online)
 
 <a id="va-floral-jewelry"></a>
 ### Floral jewelry and objects whose V&A records explain language-of-flowers meanings (1816-1880)
@@ -4960,7 +5199,7 @@ Editions:
 - **Language:** English; **Country:** United States
 - **Dictionary:** yes; **id:** `burnett-floral-hand-book`
 - **Notes:** An advertising booklet from a Boston perfume and flavouring firm (borderline ephemera). Patent-medicine/flavoring advertising almanac with a full flower dictionary interspersed with product ads; subject heading 'Flower language'. The Cornell bibliography also cites an 1870 edition.
-- **Sources:** `american-books.md`, `ephemera-periodicals-and-bibliographies.md`
+- **Sources:** `american-books.md`, `ephemera-periodicals-and-bibliographies.md`, `manual-link-check-results.tsv`
 
 Editions:
 
@@ -4975,6 +5214,8 @@ Editions:
   - <https://www.digitalcommonwealth.org/search/commonwealth-oai:k643c7757> - Digital Commonwealth, Historic New England, record, verified ([V] Digital Commonwealth API)
 - **1880, Boston, Joseph Burnett & Co.**
   - <https://www.digitalcommonwealth.org/search/commonwealth-oai:cf95mz632> - Digital Commonwealth, Historic New England, record, verified ([V] Digital Commonwealth API)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/08711/https___www_biodiversitylibrary_org_item_268428> - Europeana, Cornell University Library (via BHL), scans, verified (found in browser sweep 2026-12-11)
 
 <a id="flora-unterhaltungsspiel"></a>
 ### Flora: Unterhaltungsspiel... Die Blumensprache ((1865))
@@ -4984,12 +5225,14 @@ Editions:
 - **Language:** German; **Country:** Germany
 - **Dictionary:** yes; **id:** `flora-unterhaltungsspiel`
 - **Notes:** Borderline ephemera (a game).
-- **Sources:** `origins-and-continental.md`
+- **Sources:** `origins-and-continental.md`, `manual-link-check-results.tsv`
 
 Editions:
 
 - **(1865), Nuremberg, Huth (artistic games publisher)**. 4 leaves.
   - <https://www.digitale-sammlungen.de/view/bsb10522762> - MDZ (Bayerische Staatsbibliothek), scans, verified
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/1488/item_MMKCLGJLXPSWZHR27KH36EP2YXCFYVT2> - Europeana, Bavarian State Library, scans, verified (found in browser sweep 2026-12-11)
 
 <a id="floral-album-ladies-companion"></a>
 ### Floral Album and Ladies' Companion (1868)
@@ -5018,7 +5261,7 @@ Editions:
 Editions:
 
 - **1869**
-  - <https://mandadb.hu/tetel/434545/Magyar_viragnyelv_1869> - MANDA (Hungary), Budapest History Museum, record, unverified (link timed out)
+  - <https://mandadb.hu/tetel/434545/Magyar_viragnyelv_1869> - MANDA (Hungary), Budapest History Museum, record, unverified (browser check 2026-12-11: BROKEN; Page did not finish loading in 50 s (timed out twice; same as the other mandadb link))
 
 <a id="besancon-langage-des-fleurs-valse"></a>
 ### Langage des fleurs: valse brillante pour piano, op. 30 (1875)
@@ -5031,7 +5274,7 @@ Editions:
 Editions:
 
 - **1875**. BnF Gallica via Europeana; illustrated cover.
-  - <https://www.europeana.eu/item/9200522/ark__12148_btv1b9074944r> - Europeana, record, verified ([V] Europeana API)
+  - <https://www.europeana.eu/item/9200522/ark__12148_btv1b9074944r> - Europeana, Bibliothèque nationale de France, record, verified (browser check 2026-12-11: OK; Read from Captain's paste of the item page in their own browser, 2026-12-11. Sheet music with illustrated cover; source record http://gallica.bnf.fr/ark:/12148/btv1b9074944r. Catalogue entry besancon-langage-des-fleurs-valse)
 
 <a id="rimmel-valentines"></a>
 ### Rimmel 'Language of Flowers' valentines and sachets (ca. 1875-1880)
@@ -5048,9 +5291,9 @@ Editions:
 - **ca. 1880**. Paper-lace valentine with a man presenting forget-me-nots (V&A O1025288); part of Rimmel's 1870s-80s 'Language of Flowers' valentines.
   - <https://collections.vam.ac.uk/item/O1025288/valentine-cheret-jules> - V&A, V&A, record, verified
 - **ca. 1875**. Rimmel sachet valentine (The Met 1981.1136.888).
-  - <https://www.metmuseum.org/art/collection/search/785710> - The Met, The Met, record, verified ([V] Met API)
+  - <https://www.metmuseum.org/art/collection/search/785710> - The Met, The Met, record, verified (browser check 2026-12-11: OK; No image online)
 - **19th c.**. Rimmel sachet envelope, Fitzwilliam Museum.
-  - <https://data.fitzmuseum.cam.ac.uk/id/object/214234> - Fitzwilliam Museum, Fitzwilliam Museum, record, unverified ([S] found through search-engine indexing only; site blocks automated fetches; server timed out)
+  - <https://data.fitzmuseum.cam.ac.uk/id/object/214234> - Fitzwilliam Museum, Fitzwilliam Museum, record, unverified (browser check 2026-12-11: BROKEN; TLS certificate name mismatch (ERR_CERT_COMMON_NAME_INVALID); site may have moved)
 
 <a id="aubry-langage-des-fleurs-cards"></a>
 ### Langage des fleurs (Aubry chromolithograph figurines / trade cards, Série 372 etc.) (1876-1885)
@@ -5059,15 +5302,37 @@ Editions:
 - **Language:** French; **Country:** France
 - **Dictionary:** yes; **id:** `aubry-langage-des-fleurs-cards`
 - **Notes:** French commercial card vocabulary (e.g. Bluet = Délicatesse; Rose = Beauté; Myosotis = Ne m'oubliez pas).
-- **Sources:** `ephemera-periodicals-and-bibliographies.md`
+- **Sources:** `ephemera-periodicals-and-bibliographies.md`, `manual-link-check-results.tsv`
 
 Editions:
 
 - **1876-1885, Paris, Aubry**. IMAGO (Emilia-Romagna) via Europeana, 26 items. Rights: NoC-OKLR.
   - <https://imago.regione.emilia-romagna.it/opac/resource/IMA00035992> - IMAGO (Emilia-Romagna), IMAGO (Emilia-Romagna), record, verified ([V] Europeana API)
-  - <https://www.europeana.eu/item/1542/IMA00035992> - Europeana, record, verified ([V] Europeana API)
+  - <https://www.europeana.eu/item/1542/IMA00035992> - Europeana, Catalogo Collettivo digitale IMAGO, Italy (Museo della Figurina, Comune di Modena), record, verified (browser check 2026-12-11: OK; Europeana record confirmed by Captain in their own browser (the pane hit a Cloudflare loop). Source record, read in the browser: https://imago.regione.emilia-romagna.it/opac/resource/langage-des-fleurs-bluet-delicatesse/IMA00035992 : 1 chromolithograph trade card, 115x7)
+  - <https://www.europeana.eu/item/1542/IMA00035996> - Europeana, Catalogo Collettivo digitale IMAGO, Italy, scans, verified (found in browser sweep 2026-12-11)
+  - <https://www.europeana.eu/item/1542/IMA00036011> - Europeana, Catalogo Collettivo digitale IMAGO, Italy, scans, verified (found in browser sweep 2026-12-11)
+  - <https://www.europeana.eu/item/1542/IMA00036013> - Europeana, Catalogo Collettivo digitale IMAGO, Italy, scans, verified (found in browser sweep 2026-12-11)
+  - <https://www.europeana.eu/item/1542/IMA00036008> - Europeana, Catalogo Collettivo digitale IMAGO, Italy, scans, verified (found in browser sweep 2026-12-11)
+  - <https://www.europeana.eu/item/1542/IMA00035985> - Europeana, Catalogo Collettivo digitale IMAGO, Italy, scans, verified (found in browser sweep 2026-12-11)
+  - <https://www.europeana.eu/item/1542/IMA00036000> - Europeana, Catalogo Collettivo digitale IMAGO, Italy, scans, verified (found in browser sweep 2026-12-11)
+  - <https://www.europeana.eu/item/1542/IMA00035989> - Europeana, Catalogo Collettivo digitale IMAGO, Italy, scans, verified (found in browser sweep 2026-12-11)
+  - <https://www.europeana.eu/item/1542/IMA00035991> - Europeana, Catalogo Collettivo digitale IMAGO, Italy, scans, verified (found in browser sweep 2026-12-11)
+  - <https://www.europeana.eu/item/1542/IMA00036007> - Europeana, Catalogo Collettivo digitale IMAGO, Italy, scans, verified (found in browser sweep 2026-12-11)
+  - <https://www.europeana.eu/item/1542/IMA00036003> - Europeana, Catalogo Collettivo digitale IMAGO, Italy, scans, verified (found in browser sweep 2026-12-11)
 - **19th c.**. Aubry (Paris) lithographed hand-colored flower bouquet valentine, Fitzwilliam Museum.
-  - <https://data.fitzmuseum.cam.ac.uk/id/object/214259> - Fitzwilliam Museum, Fitzwilliam Museum, record, unverified ([S] found through search-engine indexing only; site blocks automated fetches; server timed out)
+  - <https://data.fitzmuseum.cam.ac.uk/id/object/214259> - Fitzwilliam Museum, Fitzwilliam Museum, record, unverified (browser check 2026-12-11: BROKEN; TLS certificate name mismatch (ERR_CERT_COMMON_NAME_INVALID))
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/1542/IMA00035979> - Europeana, Catalogo Collettivo digitale IMAGO, scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/1542/IMA00035977> - Europeana, Catalogo Collettivo digitale IMAGO, scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/1542/IMA00035980> - Europeana, Catalogo Collettivo digitale IMAGO, scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/1542/IMA00035981> - Europeana, Catalogo Collettivo digitale IMAGO, scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/1542/IMA00035982> - Europeana, Catalogo Collettivo digitale IMAGO, scans, verified (found in browser sweep 2026-12-11)
+- **undated**. added from browser sweep 2026-12-11
+  - <https://www.europeana.eu/item/1542/IMA00035978> - Europeana, Catalogo Collettivo digitale IMAGO, scans, verified (found in browser sweep 2026-12-11)
 
 <a id="cowen-language-of-flowers-suite"></a>
 ### The Language of Flowers (orchestral suite, Set 1) (1880)
@@ -5108,7 +5373,7 @@ Editions:
 Editions:
 
 - **1885**. Biblioteca Nacional de España via Europeana.
-  - <https://www.europeana.eu/item/2022717/bnesearch_detalle_bdh0000164750> - Europeana, record, verified ([V] Europeana API)
+  - <https://www.europeana.eu/item/2022717/bnesearch_detalle_bdh0000164750> - Europeana, Biblioteca Nacional de España, record, verified (browser check 2026-12-11: OK; Read from Captain's paste of the item page in their own browser, 2026-12-11. Sheet music; No 7070 in 'La música en el Boletín de la Propiedad Intelectual' (BNE 1997). Source viewer http://bdh-rd.bne.es/viewer.vm?id=0000164750&page=1)
 
 <a id="boudoir-calendar-1886"></a>
 ### The Boudoir Calendar and Language of Flowers, 1886 ([1885])
@@ -5152,7 +5417,7 @@ Editions:
 Editions:
 
 - **1888**. The Met 63.350.224.366.x.
-  - <https://www.metmuseum.org/art/collection/search/895589> - The Met, The Met, record, verified ([V] Met API)
+  - <https://www.metmuseum.org/art/collection/search/895589> - The Met, The Met, record, verified (browser check 2026-12-11: OK; Series title on back: 'Language of Flowers or Courtship Made Easy', 50 cards)
   - <https://www.metmuseum.org/art/collection/search/895610> - The Met, The Met, record, verified ([V] Met API)
   - <https://www.metmuseum.org/art/collection/search/664545> - The Met, The Met, record, verified ([V] Met API)
   - <https://www.metmuseum.org/art/collection/search/664544> - The Met, The Met, record, verified ([V] Met API)
@@ -5202,7 +5467,7 @@ Editions:
 Editions:
 
 - **1892**. The Met, Burdick Collection 63.350.204.75.x (public domain); the Met API returns about 50 object IDs (423332-423407).
-  - <https://www.metmuseum.org/art/collection/search/423338> - The Met, The Met, record, verified ([V] Met API)
+  - <https://www.metmuseum.org/art/collection/search/423338> - The Met, The Met, record, verified (browser check 2026-12-11: OK; Public domain image download)
   - <https://www.metmuseum.org/art/collection/search/423401> - The Met, The Met, record, verified ([V] Met API)
   - <https://www.metmuseum.org/art/collection/search/423407> - The Met, The Met, record, verified ([V] Met API)
   - <https://www.metmuseum.org/art/collection/search/423384> - The Met, The Met, record, verified ([V] Met API)
@@ -5247,8 +5512,8 @@ Editions:
 Editions:
 
 - **19th c.**. The server returned 202 (bot wall), so content is unconfirmed.
-  - <https://collections.mfa.org/objects/250546/language-of-flowers> - MFA Boston, MFA Boston, record, unverified ([S] found through search-engine indexing only; site blocks automated fetches)
-  - <https://collections.mfa.org/objects/168146/language-of-flowers> - MFA Boston, MFA Boston, record, unverified ([S] found through search-engine indexing only; site blocks automated fetches)
+  - <https://collections.mfa.org/objects/250546/language-of-flowers> - MFA Boston, MFA Boston, record, verified (browser check 2026-12-11: OK; 80 pp., Sargent bequest)
+  - <https://collections.mfa.org/objects/168146/language-of-flowers> - MFA Boston, MFA Boston, record, verified (browser check 2026-12-11: OK; Printed boards; MFA page offers image download)
 
 <a id="moore-language-of-flowers-song"></a>
 ### The Language of Flowers (song adapted to Thalberg's Andante) (n.d. (19th c.))
@@ -5315,7 +5580,7 @@ Editions:
 Editions:
 
 - **1633**
-  - <https://ota.bodleian.ox.ac.uk/repository/xmlui/handle/20.500.12024/A02823> - Oxford Text Archive, Oxford Text Archive, etext, unverified ([S] found through search-engine indexing only; site blocks automated fetches; EEBO-TCP TEI text (CC0), A02823; OTA blocked bots)
+  - <https://ota.bodleian.ox.ac.uk/repository/xmlui/handle/20.500.12024/A02823> - Oxford Text Archive, Oxford Text Archive, etext, unverified (browser check 2026-12-11: BROKEN; Page did not finish loading in 50 s (timed out))
   - <https://wellcomecollection.org/works/h34g56aw> - Wellcome Collection, Wellcome Collection, record, unverified ([S] found through search-engine indexing only; site blocks automated fetches)
 
 <a id="culpeper-complete-herbal"></a>
@@ -5461,7 +5726,7 @@ Editions:
   - <https://archive.org/details/b24876185_0001> - Internet Archive, Wellcome Collection, scans+ocr, verified
   - <https://archive.org/details/b24876185_0002> - Internet Archive, Wellcome Collection, scans+ocr, verified
   - <https://wellcomecollection.org/works/gedka67b> - Wellcome Collection, Wellcome Collection, record, unverified ([S] found through search-engine indexing only; site blocks automated fetches)
-  - <https://www.biodiversitylibrary.org/bibliography/217214> - Biodiversity Heritage Library, record, unverified ([S] found through search-engine indexing only; site blocks automated fetches; edition not stated)
+  - <https://www.biodiversitylibrary.org/bibliography/217214> - Biodiversity Heritage Library, University Library, University of Illinois Urbana-Champaign, record, verified (browser check 2026-12-11: OK; 3d ed.; BHL lists one item (347864); catalogue says 2 vols; IA flowersflowerlor00frie)
 - **1886, London, Sonnenschein, Le Bas & Lowrey**. 3rd ed.
   - <https://archive.org/details/flowersflowerlor00frie> - Internet Archive, scans+ocr, verified
 - **1889**. not-found-online. An 1889 edition is mentioned in the ephemera file (R2); no copy link.
@@ -5482,7 +5747,7 @@ Editions:
   - <https://archive.org/details/plantlorelegends00folk> - Internet Archive, New York Botanical Garden, scans+ocr, verified
   - <https://archive.org/details/cu31924067949028> - Internet Archive, Cornell University Library, scans+ocr, verified
   - <https://archive.org/details/b24856745> - Internet Archive, Wellcome Collection, scans+ocr, verified
-  - <https://www.biodiversitylibrary.org/bibliography/13215> - Biodiversity Heritage Library, record, unverified ([S] found through search-engine indexing only; site blocks automated fetches; edition not stated)
+  - <https://www.biodiversitylibrary.org/bibliography/13215> - Biodiversity Heritage Library, New York Botanical Garden, LuEsther T. Mertz Library, record, verified (browser check 2026-12-11: OK; BHL item 47367 (1884 ed.); IA plantlorelegends00folk)
   - <https://catalog.hathitrust.org/Record/001999752> - HathiTrust, record, unverified ([S] found through search-engine indexing only; site blocks automated fetches; edition not stated)
 - **1892, London**. 2nd ed.
   - <https://archive.org/details/cu31924062766666> - Internet Archive, scans+ocr, verified
@@ -5995,8 +6260,8 @@ Related links:
 
 Related links:
 
-- <https://www.biodiversitylibrary.org/browse/collection/109> - collection 109 [S] - unverified
-- <https://www.biodiversitylibrary.org/subject/Flower+language> - subject browse 'Flower language' (BHL blocks bots; cited in all three book files) [S] - unverified
+- <https://www.biodiversitylibrary.org/browse/collection/109> - collection 109 [S] - verified
+- <https://www.biodiversitylibrary.org/subject/Flower+language> - subject browse 'Flower language' (BHL blocks bots; cited in all three book files) [S] - verified
 
 <a id="bhl-flickr"></a>
 ### Biodiversity Heritage Library Flickr albums (modern)
@@ -6030,8 +6295,8 @@ Related links:
 
 Related links:
 
-- <https://digital.library.cornell.edu/collections/flowers> - 92 rare texts, early 19th c.-1950s [S] - unverified
-- <https://digital.library.cornell.edu/catalog/flow2655837> - example 'flow' item ID (british-books.md); unverified (403) - unverified
+- <https://digital.library.cornell.edu/collections/flowers> - 92 rare texts, early 19th c.-1950s [S] - verified
+- <https://digital.library.cornell.edu/catalog/flow2655837> - example 'flow' item ID (british-books.md); unverified (403) - verified
 
 <a id="digital-commonwealth-search"></a>
 ### Digital Commonwealth (MA) search, subject 'Flower language' (modern)
@@ -6138,7 +6403,7 @@ Related links:
 Related links:
 
 - <https://www.loc.gov/search/?q=%22language+of+flowers%22&fa=original-format:notated+music> - re-run this search in a browser (LoC blocked automated access) [U] - unverified
-- <https://www.loc.gov/item/2023790784/> - Westendorf, 'Birth of the Flower' (1880): the only floral-themed LoC sheet music found; not LoF - unverified
+- <https://www.loc.gov/item/2023790784/> - Westendorf, 'Birth of the Flower' (1880): the only floral-themed LoC sheet music found; not LoF - verified
 
 <a id="obp-flower-language-subject"></a>
 ### Online Books Page subject 'Flower language' (modern)
@@ -6173,7 +6438,7 @@ Related links:
 
 Related links:
 
-- <https://gardens.si.edu/exhibitions/current-exhibitions/floral-fashions-from-bouquets-to-buttonholes> - exhibit; site was down when checked [S] - unverified
+- <https://gardens.si.edu/exhibitions/current-exhibitions/floral-fashions-from-bouquets-to-buttonholes> - exhibit; site was down when checked [S] - verified
 
 <a id="met-rose-floriography-essay"></a>
 ### The Met essay 'Rose: floriography in valentines' (modern)
@@ -6185,7 +6450,7 @@ Related links:
 
 Related links:
 
-- <https://www.metmuseum.org/essays/rose-floriography-valentine> - search-indexed; Met HTML returns 429 to bots [S] - unverified
+- <https://www.metmuseum.org/essays/rose-floriography-valentine> - search-indexed; Met HTML returns 429 to bots [S] - verified
 
 <a id="va-victorian-valentines-blog"></a>
 ### V&A blog 'Victorian Valentines' (modern)
@@ -6209,7 +6474,7 @@ Related links:
 Related links:
 
 - <https://exhibitions.library.vanderbilt.edu/grandville/section/les-fleurs> - exhibit section - verified
-- <https://digitalcollections.nypl.org/collections/les-roses> - NYPL 'Les Roses' collection (Redouté), noted alongside [S] - unverified
+- <https://digitalcollections.nypl.org/collections/les-roses> - NYPL 'Les Roses' collection (Redouté), noted alongside [S] - verified
 
 <a id="winterthur-grossman-collection"></a>
 ### Winterthur Library, John & Carolyn Grossman Collection (valentines, ephemera) (19th c.)
