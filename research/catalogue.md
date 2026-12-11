@@ -8,7 +8,7 @@ The catalogue merges four research reports: `american-books.md`, `british-books.
 
 ## Summary
 
-- Works: **355**; editions: **551**; online copies: **810** (593 verified).
+- Works: **355**; editions: **551**; online copies: **810** (594 verified).
 - Works with no copy online (`not-found-online`): **35**.
 - Relations: adaptation-of 10, cites 15, plagiarism-of 1, related-to 28, translation-of 6.
 
@@ -2082,7 +2082,7 @@ Editions:
 Editions:
 
 - **1844, London, H. G. Clarke**. Edited by 'L. H.'; 59 pp.
-  - <https://books.google.com/books?id=qeZhAAAAcAAJ> - Google Books, British Library, scans, unchecked (full view per search; downloads behind a CAPTCHA, so the title page was not seen)
+  - <https://books.google.com/books?id=qeZhAAAAcAAJ> - Google Books, British Library, scans, verified (PDF downloaded by hand (CAPTCHA); title page confirms London: H. G. Clarke and Co., 1844, ed. Lucy Hooper)
 - **1849, London, T. Noble**. Reissued as 'The Language of Flowers, and Alphabet of Floral Emblems'; stereotype reprint of 1844, 59 pp.
   - <https://dl.ndl.go.jp/pid/3947838> - National Diet Library (Japan), National Diet Library, scans, verified (42 images, IIIF manifest; no OCR)
 

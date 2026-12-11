@@ -65,5 +65,13 @@ catholic-1861:
     pages: [a.html, b.html, c.html, d.html, e.html, f.html, g.html, h.html, i.html, j.html, l.html, m.html,
             n.html, o.html, p.html, r.html, s.html, t.html, u.html, v.html, w.html, y.html]
 
-# hooper-1844: scanned (Google Books qeZhAAAAcAAJ, 1844; NDL 3947838, 1849 reissue) but no OCR text
-# can be fetched by script; see research/manual-link-check-prompt.md.
+hooper-1844:
+  - kind: pdf
+    id: hooper-1844-google
+    path: data/sources/The_Ladies_Hand_Book_of_the_Language_of.pdf
+    url: "https://books.google.com/books?id=qeZhAAAAcAAJ"
+    edition: "1844, London: H. G. Clarke and Co. (British Library copy, Google Books)"
+    same_edition: true
+    nospace: true
+    note: "Downloaded by hand from Google Books (CAPTCHA). Its text layer drops most spaces between words."
+# Also scanned: NDL 3947838 (1849 Noble reissue; images only).

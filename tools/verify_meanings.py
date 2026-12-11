@@ -162,6 +162,11 @@ class Copy:
         raw = (d / f"{variant}.txt").read_text(encoding="utf-8")
         self.pages = json.loads((d / ("pages.json" if variant == "text" else "rows_pages.json")).read_text())
         self.text, self.idx = normalise(raw)
+        self.nospace = bool(meta.get("nospace"))
+        if self.nospace:  # text layer without word spaces: match on letters only
+            keep = [k for k, ch in enumerate(self.text) if ch != " "]
+            self.text = "".join(self.text[k] for k in keep)
+            self.idx = [self.idx[k] for k in keep]
         self.raw = raw
         self.word_pos = defaultdict(list)
         words = list(re.finditer(r"[a-z0-9]+", self.text))
@@ -178,6 +183,8 @@ class Copy:
         return None
 
     def url(self, page):
+        if self.meta["kind"] == "pdf":
+            return self.meta["url"] + (f"&pg=PA{page['page']}" if page and page.get("page") else "")
         if self.meta["kind"] == "gutenberg":
             return f"https://www.gutenberg.org/ebooks/{self.meta['id']}"
         if self.meta["kind"] == "wayback":
@@ -188,6 +195,8 @@ class Copy:
 
     def find(self, name_toks, meaning):
         """Best fuzzy score for `meaning` near an occurrence of all the name tokens."""
+        if self.nospace:
+            return self.find_nospace(name_toks, meaning.replace(" ", ""))
         anchor = max(name_toks, key=len)
         best = (0, None, "")
         for pos in self.word_pos.get(anchor, []):
@@ -212,6 +221,25 @@ class Copy:
             best = (al.score, at, window[max(0, al.dest_start - 60): al.dest_end + 20])
         return best
 
+    def find_nospace(self, name_toks, meaning):
+        anchor = max(name_toks, key=len)
+        best = (0, None, "")
+        for m in re.finditer(re.escape(anchor), self.text):
+            pos = m.start()
+            lo, hi = max(0, pos - 100), pos + len(anchor) + 140
+            window = self.text[lo:hi]
+            if not all(t in window for t in name_toks):
+                continue
+            al = fuzz.partial_ratio_alignment(meaning, window, score_cutoff=best[0])
+            if not al or al.score <= best[0]:
+                continue
+            at, end = lo + al.dest_start, lo + al.dest_end
+            gap = at - (pos + len(anchor)) if at >= pos else pos - end
+            if gap > (25 if len(meaning) < 12 else 100):
+                continue
+            best = (al.score, at, window[max(0, al.dest_start - 40): al.dest_end + 15])
+        return best
+
     def find_by_meaning(self, meaning, name_hints):
         """Second pass: locate the meaning first, then read the name printed beside it.
 
@@ -220,6 +248,18 @@ class Copy:
         blossom' for 'Apple, crab')."""
         if len(meaning) < 4:
             return 0, None, "", 0, 0
+        if self.nospace:
+            meaning = meaning.replace(" ", "")
+            hits = [m.start() for m in re.finditer(re.escape(meaning), self.text)]
+            best = (0, None, "", 0)
+            for pos in hits[:40]:
+                near = self.text[max(0, pos - 30): pos] + " " + self.text[pos + len(meaning): pos + len(meaning) + 30]
+                sim = max((fuzz.partial_ratio(h, near) for h in name_hints if len(h) >= 5), default=0)
+                if sim > best[3]:
+                    best = (100, pos, self.text[max(0, pos - 50): pos + len(meaning) + 30], sim)
+            if hits and best[1] is None:
+                best = (100, hits[0], self.text[max(0, hits[0] - 50): hits[0] + len(meaning) + 30], 0)
+            return best + (len(hits),)
         hits = [m.start() for m in re.finditer(rf"\b{re.escape(meaning)}\b", self.text)]
         best = (0, None, "", 0)
         for pos in hits[:40]:

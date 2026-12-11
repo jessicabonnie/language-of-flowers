@@ -131,6 +131,21 @@ def fetch_wayback(meta, dest):
     (dest / "pages.json").write_text(json.dumps(pages))
 
 
+def fetch_pdf(meta, dest):
+    """A PDF saved by hand in data/sources/ (e.g. a Google Books download), using its text layer."""
+    import pdfplumber
+    text, pages = "", []
+    with pdfplumber.open(ROOT / meta["path"]) as pdf:
+        for n, page in enumerate(pdf.pages):
+            t = (page.extract_text() or "") + "\n"
+            m = re.match(r"\s*(\d{1,3})\b|.*?\b(\d{1,3})\s*$", t.split("\n")[0])
+            printed = (m.group(1) or m.group(2)) if m else None
+            pages.append({"n": n, "start": len(text), "end": len(text) + len(t), "page": printed})
+            text += t
+    (dest / "text.txt").write_text(text, encoding="utf-8")
+    (dest / "pages.json").write_text(json.dumps(pages))
+
+
 def main():
     copies = yaml.safe_load((ROOT / "kb/seed/source_copies.yaml").read_text())
     for source, items in copies.items():
@@ -153,6 +168,8 @@ def main():
             try:
                 if c["kind"] == "wayback":
                     fetch_wayback(c, dest)
+                elif c["kind"] == "pdf":
+                    fetch_pdf(c, dest)
                 else:
                     (fetch_ia if c["kind"] == "ia" else fetch_gutenberg)(c["id"], dest)
                 size = (dest / "text.txt").stat().st_size

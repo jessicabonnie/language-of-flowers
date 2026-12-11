@@ -12653,9 +12653,9 @@
         - repository: "Google Books"
           url: "https://books.google.com/books?id=qeZhAAAAcAAJ"
           format: "scans"
-          verified: "unknown"
+          verified: true
           holding_library: "British Library"
-          check_note: "full view per search; downloads behind a CAPTCHA, so the title page was not seen"
+          check_note: "PDF downloaded by hand (CAPTCHA); title page confirms London: H. G. Clarke and Co., 1844, ed. Lucy Hooper"
     - year: "1849"
       place: "London"
       publisher: "T. Noble"

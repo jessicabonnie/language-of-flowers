@@ -36,7 +36,7 @@ How `verify_meanings.py` works:
 
 A hand check of a random sample of 40 verified claims found no clear errors, after requiring that short meanings sit within 40 characters of the name.
 
-Status (2026-12-11): 3,830 of 4,871 claims are verified (87% of the claims that have an online copy). Pages set in two columns (La Tour, Delachénaye, Bourne) are rebuilt as rows from the OCR word coordinates. French and older English plant names come from Wikidata common names, looked up by Elliott's Latin identifications (`tools/fetch_wikidata_names.py`, local).
+Status (2026-12-11): 4,268 of 4,871 claims are verified (88%). Pages set in two columns (La Tour, Delachénaye, Bourne) are rebuilt as rows from the OCR word coordinates. French and older English plant names come from Wikidata common names, looked up by Elliott's Latin identifications (`tools/fetch_wikidata_names.py`, local).
 
 | Source | Verified / claims | Notes |
 |---|---|---|
@@ -52,9 +52,9 @@ Status (2026-12-11): 3,830 of 4,871 claims are verified (87% of the claims that 
 | Delachénaye 1811 | 152 / 184 | |
 | La Tour [1819] | 201 / 250 | |
 | Bourne 1833 | 40 / 72 | index table OCR is poor |
-| Hooper 1844 | 0 / 461 | scans exist (Google Books, NDL 1849 reissue) but no fetchable OCR |
+| Hooper 1844 | 438 / 461 | Google Books PDF, downloaded by hand into `data/sources/` (CAPTCHA); its text layer has no word spaces, so it is matched on letters only |
 
-Two random samples were checked by hand: 40 English and 30 French verified claims. Neither showed a clear error, and only one French claim looked doubtful.
+Random samples were checked by hand: 40 English, 30 French and 30 Hooper verified claims. None showed a clear error, and only one French claim looked doubtful.
 
 ## Model
 - **`source`:** a historical work. **Profiles** are sets of sources (e.g. Victorian English, French, Catholic). Meanings are only read within a profile, because sources disagree.
@@ -78,7 +78,6 @@ Two uses:
 
 ## Not done yet
 - **Remaining claims:**
-  - **Hooper:** get the text by hand, or OCR the scans.
   - **Probable and not-found claims:** check the rest by hand. `data/derived/verification.csv` has a scan link for each.
 - **Plant identifications:** the committed data has none yet, because Elliott's are his work. Identify plants independently, e.g. via Wikidata or POWO by name.
 - **Synonyms:** Elliott's cross-references ("Achillea, see Milfoil") are extracted locally, for matching only.
