@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Environment / secrets
+.env
+.env.*
+
+# Local data: downloaded scans, OCR text, generated images, databases
+data/
+outputs/
+*.sqlite
+*.sqlite3
+*.db
+
+# Model weights (live in ~/.cache/huggingface and ~/.ollama)
+models/
+*.safetensors
+*.gguf
+
+# macOS
+.DS_Store
+
+# Claude Code local settings
+.claude/settings.local.json

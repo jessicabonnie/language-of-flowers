@@ -1,0 +1,46 @@
+# Language of Flowers — project context for Claude
+
+## What this project is
+Two strands:
+1. **Historical catalogue**: older (mostly 19th-century) "language of flowers" (floriography) books, periodicals, ephemera and related plant-lore that are freely available online, with links to each digitized edition.
+2. **Bouquet app**: a user enters a message or emotion on a website. The app picks flowers whose *historical* meanings convey it, renders a realistic bouquet of those specific species with a local image model, and explains each flower with citations to the historical sources.
+
+**v1 runs entirely locally**: no hosted model APIs. Keep model backends behind small interfaces (`LLMProvider`, `Embedder`, `ImageGenerator`, `BlobStore`) so hosted options can be swapped in later.
+
+## Hardware
+- **Target dev machine: Apple Silicon Mac.** Prefer MLX-native tooling: `mflux` for image generation, Ollama `-mlx` model tags or `mlx-lm` for the LLM. Use PyTorch/MPS only when a tool has no MLX path. Check memory with `sysctl -n hw.memsize` and size models to it (table in `research/app-architecture.md` §LLM):
+  - **16 GB:** run the LLM and the image model one at a time. Unload the LLM before rendering (Ollama `keep_alive: 0`).
+  - **32 GB:** recommended.
+  - **64 GB+:** both models can stay loaded.
+- The original machine was a 2019 **Intel** MacBook Pro (16 GB). There, MLX, mflux and current PyTorch don't work and Ollama is CPU-only. On Intel, work on the web app, knowledge base and LLM selection with a fake image generator, and don't attempt image generation.
+- Run `scripts/setup-mac.sh` on a new machine. It detects the chip and RAM, installs the matching extras and pulls a matching LLM.
+
+## Model licensing (the app may be shared later)
+- **Use (Apache 2.0):** Z-Image-Turbo (default image model), FLUX.2-klein-4B, the Qwen3.5 family, Gemma 4.
+- **Avoid:** FLUX.1-dev and FLUX.2-klein-9B. Both are non-commercial.
+- **Open decision:** `research/bouquet-composition.md` instead proposes FLUX 3 Image Klein, whose free commercial use ends at $5M revenue, with Qwen-Image-2.1 as the fallback. Qwen-Image-2.1 is research-only. Settle this in milestone M0 by benchmarking against `research/app-architecture.md`'s picks.
+- Record the licence of any image data used for fine-tuning. iNaturalist photos carry per-photo licences, and CC-BY-NC is common there.
+
+## Repo layout
+- `research/`: agent research reports (markdown). Each records its sources and which links were verified.
+  - `american-books.md`, `british-books.md`, `origins-and-continental.md`, `ephemera-periodicals-and-bibliographies.md`: catalogue inputs.
+  - `image-data-sources.md`, `bouquet-composition.md`, `app-architecture.md`: app design research.
+  - `manual-link-check-prompt.md`: a prompt for Claude Desktop (browser) to verify links on sites that block scripts.
+- `tools/check_links.py`: verifies every URL in the given markdown files. Run it with `uv run python tools/check_links.py research/*.md`.
+  - Internet Archive and HathiTrust are checked through their official metadata APIs.
+  - The Biodiversity Heritage Library (BHL) is Cloudflare-blocked, so its links are reported as `NEEDS_BROWSER`.
+- `app/`, `kb/`: planned. See the repo layout and milestones (M0–M6) in `research/app-architecture.md`.
+
+## Conventions
+- **Catalogue merging:** translations and adaptations are separate entries, linked to their original (e.g. Shoberl's English *Language of Flowers* ↔ Charlotte de la Tour's *Le Langage des fleurs*). Merge only true duplicates (the same edition found by different agents). Every entry records its language.
+- **Meanings data:** flower meanings vary between sources, eras and languages. Store every meaning with its citation (work, edition, year, language), and never collapse them into one "true" meaning. The LLM may only select from knowledge-base ids, so every citation shown to users is real.
+- **Link status:** mark links that haven't been checked as *unverified*. Don't work around bot protection (Cloudflare challenges, CAPTCHAs). Hand those links to a human or a browser session instead.
+- **Python:** managed with `uv`, Python 3.12 (see `.python-version`). Run scripts that read downloaded or untrusted files with `python -I`.
+- **Downloaded scans and OCR text** go in `data/` (gitignored). Model weights stay in the Hugging Face and Ollama caches, never in the repo.
+
+## Status (2026-12-11)
+- Research agents produced the `research/*.md` files. Next steps:
+  1. Merge the four catalogue files into a single `research/catalogue.md` (or YAML/CSV for the knowledge base), following the convention above.
+  2. Re-run `tools/check_links.py` on all of them.
+  3. Refresh `manual-link-check-prompt.md` with every `NEEDS_BROWSER` URL.
+- No app code yet. Start at milestone M0/M1 in `research/app-architecture.md`.

@@ -1,0 +1,38 @@
+[project]
+name = "language-of-flowers"
+version = "0.1.0"
+description = "Translate messages into bouquets using the historical language of flowers"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    # Web app + knowledge base (runs on any Mac, Intel included)
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.30",
+    "jinja2>=3.1",
+    "httpx>=0.27",
+    "pydantic>=2.7",
+    "pyyaml>=6.0",
+    "ollama>=0.6",
+    "sqlite-vec>=0.1.6",
+]
+
+[project.optional-dependencies]
+# Apple Silicon only: native MLX image generation and LLM inference.
+# Platform markers keep `uv sync --extra apple` harmless on Intel.
+apple = [
+    "mlx>=0.30; sys_platform == 'darwin' and platform_machine == 'arm64'",
+    "mlx-lm>=0.30; sys_platform == 'darwin' and platform_machine == 'arm64'",
+    "mflux>=0.24; sys_platform == 'darwin' and platform_machine == 'arm64'",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "ruff>=0.6",
+]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 100
