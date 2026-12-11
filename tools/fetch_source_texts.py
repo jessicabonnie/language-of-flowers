@@ -151,31 +151,44 @@ def main():
     for source, items in copies.items():
         for c in items:
             dest = OUT / str(c["id"])
-            if c.get("layout") == "columns" and not (dest / "rows.txt").exists() and (dest / "text.txt").exists():
-                texts, index, text = djvu_rows(c["id"]), [], ""
-                for t in texts:
-                    index.append({"n": len(index), "start": len(text), "end": len(text) + len(t), "page": None})
-                    text += t
-                pages = json.loads((dest / "pages.json").read_text())
-                for i, e in enumerate(index):  # carry printed page numbers over
-                    e["page"] = pages[i]["page"] if i < len(pages) else None
-                (dest / "rows.txt").write_text(text, encoding="utf-8")
-                (dest / "rows_pages.json").write_text(json.dumps(index))
-                print(f"rows {source:24} {c['id']}", file=sys.stderr)
-            if (dest / "text.txt").exists():
+            if c["kind"] == "pdf" and not (ROOT / c["path"]).exists():
+                print(f"MISSING {source:21} {c['path']}: download it by hand from {c['url']} (see DATA.md)",
+                      file=sys.stderr)
                 continue
-            dest.mkdir(parents=True, exist_ok=True)
-            try:
-                if c["kind"] == "wayback":
-                    fetch_wayback(c, dest)
-                elif c["kind"] == "pdf":
-                    fetch_pdf(c, dest)
-                else:
-                    (fetch_ia if c["kind"] == "ia" else fetch_gutenberg)(c["id"], dest)
-                size = (dest / "text.txt").stat().st_size
-                print(f"ok   {source:24} {c['id']} ({size // 1024} KB)", file=sys.stderr)
-            except Exception as e:
-                print(f"FAIL {source:24} {c['id']}: {e}", file=sys.stderr)
+            if not (dest / "text.txt").exists():
+                fetch_one(source, c, dest)
+            if (c.get("layout") == "columns" and (dest / "text.txt").exists()
+                    and not (dest / "rows.txt").exists()):
+                build_rows(source, c, dest)
+
+
+def build_rows(source, c, dest):
+    """Rows rebuilt from word coordinates, for copies set in columns (layout: columns)."""
+    texts, index, text = djvu_rows(c["id"]), [], ""
+    for t in texts:
+        index.append({"n": len(index), "start": len(text), "end": len(text) + len(t), "page": None})
+        text += t
+    pages = json.loads((dest / "pages.json").read_text())
+    for i, e in enumerate(index):  # carry printed page numbers over
+        e["page"] = pages[i]["page"] if i < len(pages) else None
+    (dest / "rows.txt").write_text(text, encoding="utf-8")
+    (dest / "rows_pages.json").write_text(json.dumps(index))
+    print(f"rows {source:24} {c['id']}", file=sys.stderr)
+
+
+def fetch_one(source, c, dest):
+    dest.mkdir(parents=True, exist_ok=True)
+    try:
+        if c["kind"] == "wayback":
+            fetch_wayback(c, dest)
+        elif c["kind"] == "pdf":
+            fetch_pdf(c, dest)
+        else:
+            (fetch_ia if c["kind"] == "ia" else fetch_gutenberg)(c["id"], dest)
+        size = (dest / "text.txt").stat().st_size
+        print(f"ok   {source:24} {c['id']} ({size // 1024} KB)", file=sys.stderr)
+    except Exception as e:
+        print(f"FAIL {source:24} {c['id']}: {e}", file=sys.stderr)
 
 
 if __name__ == "__main__":

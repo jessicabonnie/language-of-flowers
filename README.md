@@ -17,10 +17,12 @@ The script detects Apple Silicon vs. Intel and the amount of RAM:
 - **Apple Silicon** (recommended): installs the MLX extras (`mlx`, `mlx-lm`, `mflux`) and pulls an Ollama MLX build of a Qwen3.5 model sized to the RAM.
 - **Intel**: installs everything except image generation.
 
-## Useful commands
+## Data
 
 ```sh
-uv run python tools/check_links.py research/*.md > research/link-check.tsv   # verify catalogue links
+scripts/rebuild-data.sh       # rebuild the local data/ folder and the meanings knowledge base
 ```
+
+`DATA.md` explains what is committed and what stays local (in-copyright material), the one file that needs a manual download, and the open data work.
 
 See `CLAUDE.md` for project conventions and `research/app-architecture.md` for the app plan.

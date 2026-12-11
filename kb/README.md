@@ -79,8 +79,7 @@ Two uses:
 - **Image check:** `Reading.render_requirements()` lists what the image must show, because the grammar is visual. Leaves must stay on stems, or the meaning is negated. Heads must be upright, because reversed means "contradicted". Arranged members go in their positions. Particles and the ribbon knot must be visible.
 
 ## Not done yet
-- **Remaining claims:**
-  - **Probable and not-found claims:** check the rest by hand. `data/derived/verification.csv` has a scan link for each.
+- **Remaining claims:** 580 probable or not-found claims. Check them with Claude Desktop review batches; the workflow is in `DATA.md`.
 - **Plant identifications:** the committed data has none yet, because Elliott's are his work. Identify plants independently, e.g. via Wikidata or POWO by name.
 - **Synonyms:** Elliott's cross-references ("Achillea, see Milfoil") are extracted locally, for matching only.
 - Emblem parsing (colour, part, state) is heuristic (`parse = 'auto'`) and needs review.
