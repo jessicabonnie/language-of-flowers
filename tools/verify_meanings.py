@@ -28,6 +28,7 @@ from rapidfuzz import fuzz
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "tools"))
 from kb.build import slug, split_qualifiers  # noqa: E402
 
 VERIFIED, PROBABLE = 90, 75
@@ -109,6 +110,16 @@ def parse_claims(text):
     return claims
 
 
+def load_common_names():
+    """Common names by taxon and language from Wikidata (tools/fetch_wikidata_names.py)."""
+    path = ROOT / "data/derived/wikidata_names.csv"
+    names = defaultdict(lambda: defaultdict(set))
+    if path.exists():
+        for r in csv.DictReader(open(path, encoding="utf-8")):
+            names[r["taxon"]][r["lang"]].add(r["name"])
+    return names
+
+
 def load_synonyms(rows):
     """Names that refer to the same plant: Elliott's cross-references, plus headwords
     that share his Latin identification."""
@@ -145,11 +156,11 @@ def name_in(tok, window):
 
 
 class Copy:
-    def __init__(self, meta):
+    def __init__(self, meta, variant="text"):
         self.meta = meta
         d = ROOT / "data/source-texts" / str(meta["id"])
-        raw = (d / "text.txt").read_text(encoding="utf-8")
-        self.pages = json.loads((d / "pages.json").read_text())
+        raw = (d / f"{variant}.txt").read_text(encoding="utf-8")
+        self.pages = json.loads((d / ("pages.json" if variant == "text" else "rows_pages.json")).read_text())
         self.text, self.idx = normalise(raw)
         self.raw = raw
         self.word_pos = defaultdict(list)
@@ -229,11 +240,20 @@ class Copy:
 def main():
     copies_meta = yaml.safe_load((ROOT / "kb/seed/source_copies.yaml").read_text())
     sources = {s["short_name"]: s["id"] for s in yaml.safe_load((ROOT / "kb/seed/sources.yaml").read_text())}
-    copies = {sid: [Copy(m) for m in metas if (ROOT / "data/source-texts" / str(m["id"]) / "text.txt").exists()]
-              for sid, metas in copies_meta.items()}
+    copies = {}
+    for sid, metas in copies_meta.items():
+        for m in metas:
+            d = ROOT / "data/source-texts" / str(m["id"])
+            if (d / "text.txt").exists():
+                copies.setdefault(sid, []).append(Copy(m))
+            if (d / "rows.txt").exists():  # column pages rebuilt as rows
+                copies.setdefault(sid, []).append(Copy(m, "rows"))
 
     rows = list(csv.DictReader(open(ROOT / "data/derived/elliott_table2.csv", encoding="utf-8")))
     synonyms = load_synonyms(rows)
+    common = load_common_names()
+    from fetch_wikidata_names import taxa  # noqa: E402
+    lang_of = {s["id"]: s["language"] for s in yaml.safe_load((ROOT / "kb/seed/sources.yaml").read_text())}
     report, verified = [], []
     for r in rows:
         sid = sources[r["source"]]
@@ -242,7 +262,13 @@ def main():
         genus = [g for g in norm_phrase(r["elliott_identification"]).split()[:1] if len(g) > 3]
         for alias, claim in parse_claims(text):
             claim_n = norm_phrase(claim)
-            names = [alias] if alias else cell_aliases + [r["headword"]] + sorted(synonyms[slug(r["headword"])])
+            vernacular = set()
+            for taxon in taxa(r["elliott_identification"]):
+                for nm in common[taxon][lang_of[sid]]:
+                    vernacular.add(nm)
+                    vernacular.add(nm.split()[0])  # 'Aigremoine eupatoire' is printed 'Aigremoine'
+            names = [alias] if alias else (cell_aliases + [r["headword"]] + sorted(synonyms[slug(r["headword"])])
+                                           + sorted(vernacular))
             name_toks = [t for t in (tokens(n) for n in names) if t]
             best, method = {"score": 0}, ""
             for cp in copies.get(sid, []):

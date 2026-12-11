@@ -4,13 +4,13 @@
 # Copies are tried in order; a meaning counts as verified if any copy attests it.
 
 delachenaye-1811:
-  - {kind: ia, id: abeyceydairedef00dela, edition: "1811, Paris: P. Didot l'aîné", same_edition: true}
+  - {kind: ia, id: abeyceydairedef00dela, edition: "1811, Paris: P. Didot l'aîné", same_edition: true, layout: columns}
 
 latour-1819:
-  - {kind: ia, id: langagedesfleur00lato, edition: "[1819?], Paris (printed by Fain)", same_edition: true,
+  - {kind: ia, id: langagedesfleur00lato, edition: "[1819?], Paris (printed by Fain)", same_edition: true, layout: columns,
      note: "Possibly the first edition; not confirmed."}
   - {kind: ia, id: lelangagedesfle00latogoog, edition: "1830, Paris: Audot", same_edition: false}
-  - {kind: ia, id: lelangagedesfleu00cort, edition: "9th ed., Paris: Garnier frères (IA: 1850)", same_edition: false}
+  - {kind: ia, id: lelangagedesfleu00cort, edition: "9th ed., Paris: Garnier frères (IA: 1850)", same_edition: false, layout: columns}
 
 phillips-1825:
   - {kind: ia, id: floralemblems00phil, edition: "1825, London: Saunders and Otley (NYBG copy)", same_edition: true}
@@ -52,7 +52,7 @@ milner-1852:
      note: "Elliott quotes the rules from a c.1865 edition."}
 
 bourne-1833:
-  - {kind: ia, id: florespoetici00bour, edition: "1833, Boston: Munroe and Francis (Chicago Botanic Garden copy)", same_edition: true}
+  - {kind: ia, id: florespoetici00bour, edition: "1833, Boston: Munroe and Francis (Chicago Botanic Garden copy)", same_edition: true, layout: columns}
 
 catholic-1861:
   - kind: wayback

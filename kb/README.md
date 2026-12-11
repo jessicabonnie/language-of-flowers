@@ -36,23 +36,25 @@ How `verify_meanings.py` works:
 
 A hand check of a random sample of 40 verified claims found no clear errors, after requiring that short meanings sit within 40 characters of the name.
 
-Status (2026-12-11): 3,494 of 4,871 claims are verified.
+Status (2026-12-11): 3,830 of 4,871 claims are verified (87% of the claims that have an online copy). Pages set in two columns (La Tour, Delachénaye, Bourne) are rebuilt as rows from the OCR word coordinates. French and older English plant names come from Wikidata common names, looked up by Elliott's Latin identifications (`tools/fetch_wikidata_names.py`, local).
 
 | Source | Verified / claims | Notes |
 |---|---|---|
-| Phillips 1825 | 297 / 306 | |
-| Miller 1847 | 96 / 103 | 1855 printing |
-| Tyas 1853 | 300 / 334 | 1869 and 1841 printings |
+| Phillips 1825 | 302 / 306 | |
+| Miller 1847 | 97 / 103 | 1855 printing |
+| Tyas 1853 | 303 / 334 | 1869 and 1841 printings |
 | Tyas 1869 | 78 / 82 | |
-| Greenaway 1884 | 692 / 739 | Gutenberg text |
-| Ward Lock c.1877 | 511 / 556 | |
-| New York *Language and Poetry of Flowers* | 658 / 765 | 1878 and 1884 Hurst issues |
-| Ingram 1869 | 499 / 760 | essay format; many meanings sit in prose |
-| Catholic 1861 | 248 / 259 | third-party transcription (Wayback Machine); no scan found |
-| Bourne 1833 | 28 / 72 | index table OCR is poor |
-| La Tour [1819] | 80 / 250 | two-column dictionary read out of order by OCR |
-| Delachénaye 1811 | 7 / 184 | long-s text; dictionary format not yet handled |
+| Greenaway 1884 | 696 / 739 | Gutenberg text |
+| Ward Lock c.1877 | 517 / 556 | |
+| New York *Language and Poetry of Flowers* | 667 / 765 | 1878 and 1884 Hurst issues |
+| Ingram 1869 | 527 / 760 | essay format; many meanings sit in prose |
+| Catholic 1861 | 250 / 259 | third-party transcription (Wayback Machine); no scan found |
+| Delachénaye 1811 | 152 / 184 | |
+| La Tour [1819] | 201 / 250 | |
+| Bourne 1833 | 40 / 72 | index table OCR is poor |
 | Hooper 1844 | 0 / 461 | scans exist (Google Books, NDL 1849 reissue) but no fetchable OCR |
+
+Two random samples were checked by hand: 40 English and 30 French verified claims. Neither showed a clear error, and only one French claim looked doubtful.
 
 ## Model
 - **`source`:** a historical work. **Profiles** are sets of sources (e.g. Victorian English, French, Catholic). Meanings are only read within a profile, because sources disagree.
@@ -76,8 +78,6 @@ Two uses:
 
 ## Not done yet
 - **Remaining claims:**
-  - **La Tour:** pair the two columns of its dictionary using the word positions on the page (hOCR bounding boxes).
-  - **Delachénaye:** work out the layout of its dictionary.
   - **Hooper:** get the text by hand, or OCR the scans.
   - **Probable and not-found claims:** check the rest by hand. `data/derived/verification.csv` has a scan link for each.
 - **Plant identifications:** the committed data has none yet, because Elliott's are his work. Identify plants independently, e.g. via Wikidata or POWO by name.

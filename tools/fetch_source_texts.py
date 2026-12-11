@@ -56,6 +56,35 @@ def djvu_pages(ident):
     return texts
 
 
+def djvu_rows(ident):
+    """Rebuild printed rows from word coordinates, for pages set in columns (e.g. La Tour's
+    dictionary: sentiment | flower). Lines whose vertical centres align are joined left to
+    right, so each meaning sits beside its flower in the text."""
+    root = ET.fromstring(get(f"https://archive.org/download/{ident}/{ident}_djvu.xml"))
+    pages = []
+    for obj in root.iter("OBJECT"):
+        lines = []
+        for line in obj.iter("LINE"):
+            words = [w for w in line.iter("WORD") if w.get("coords")]
+            if not words:
+                continue
+            cs = [list(map(int, w.get("coords").split(",")[:4])) for w in words]
+            x0 = min(c[0] for c in cs)
+            y_bottom = max(c[1] for c in cs)
+            y_top = min(c[3] for c in cs)
+            lines.append({"x0": x0, "yc": (y_top + y_bottom) / 2, "h": max(1, y_bottom - y_top),
+                          "text": " ".join(w.text or "" for w in words)})
+        lines.sort(key=lambda l: l["yc"])
+        rows = []
+        for ln in lines:
+            if rows and abs(rows[-1][-1]["yc"] - ln["yc"]) < 0.6 * ln["h"]:
+                rows[-1].append(ln)
+            else:
+                rows.append([ln])
+        pages.append("\n".join(" | ".join(l["text"] for l in sorted(r, key=lambda l: l["x0"])) for r in rows) + "\n")
+    return pages
+
+
 def fetch_ia(ident, dest):
     base = f"https://archive.org/download/{ident}/{ident}"
     try:
@@ -107,6 +136,17 @@ def main():
     for source, items in copies.items():
         for c in items:
             dest = OUT / str(c["id"])
+            if c.get("layout") == "columns" and not (dest / "rows.txt").exists() and (dest / "text.txt").exists():
+                texts, index, text = djvu_rows(c["id"]), [], ""
+                for t in texts:
+                    index.append({"n": len(index), "start": len(text), "end": len(text) + len(t), "page": None})
+                    text += t
+                pages = json.loads((dest / "pages.json").read_text())
+                for i, e in enumerate(index):  # carry printed page numbers over
+                    e["page"] = pages[i]["page"] if i < len(pages) else None
+                (dest / "rows.txt").write_text(text, encoding="utf-8")
+                (dest / "rows_pages.json").write_text(json.dumps(index))
+                print(f"rows {source:24} {c['id']}", file=sys.stderr)
             if (dest / "text.txt").exists():
                 continue
             dest.mkdir(parents=True, exist_ok=True)
