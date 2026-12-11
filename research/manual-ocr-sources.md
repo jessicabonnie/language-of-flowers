@@ -44,3 +44,4 @@ done
 | File | What it is | Where to get it |
 |---|---|---|
 | `1866_zaccone-nouveau-langage-fleurs_prado-mad501.pdf` | Source PDF for the Prado OCR text above (`Mad_501__1073030.pdf`) | https://bibliotecadigital.museodelprado.es/pradobib/es/bib/10453.do (Cloudflare; download by hand) |
+| `1854_torre-pasatiempo-damas-cuba_bne-0000097859.pdf` | José María de la Torre, *Pasatiempo de las damas de la Isla de Cuba* (Havana 1854, 80 p., BNE HA/15604), downloaded by Captain 2026-12-11 | http://bdh-rd.bne.es/viewer.vm?id=0000097859&page=1 or https://bnedigital.bne.es (search "Pasatiempo de las damas"); BNE security check, download by hand |
