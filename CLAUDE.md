@@ -31,17 +31,21 @@ Two strands:
   - The Biodiversity Heritage Library (BHL) is Cloudflare-blocked, so its links are reported as `NEEDS_BROWSER`.
   - Results go in `research/link-check.tsv`.
 - `tools/make_browser_prompt.py`: regenerates `research/manual-link-check-prompt.md` from `link-check.tsv`, listing every unverified link with its context, grouped by site.
-- `app/`, `kb/`: planned. See the repo layout and milestones (M0–M6) in `research/app-architecture.md`.
+- `kb/`: the meanings knowledge base: schema, seeds, `build.py` and `interpret.py`, which reads whole bouquets, including combinations, arrangements and presentation grammar. See `kb/README.md`.
+  - Elliott 2013 Table 2 is extracted by `tools/extract_elliott_table2.py` into `data/derived/` (in copyright, so never commit it).
+- `app/`: planned. See the repo layout and milestones (M0–M6) in `research/app-architecture.md`.
 
 ## Conventions
 - **Catalogue merging:** translations and adaptations are separate entries, linked to their original (e.g. Shoberl's English *Language of Flowers* ↔ Charlotte de la Tour's *Le Langage des fleurs*). Merge only true duplicates (the same edition found by different agents). Every entry records its language.
 - **Meanings data:** flower meanings vary between sources, eras and languages. Store every meaning with its citation (work, edition, year, language), and never collapse them into one "true" meaning. The LLM may only select from knowledge-base ids, so every citation shown to users is real.
 - **Link status:** mark links that haven't been checked as *unverified*. Don't work around bot protection (Cloudflare challenges, CAPTCHAs). Hand those links to a human or a browser session instead.
 - **Python:** managed with `uv`, Python 3.12 (see `.python-version`). Run scripts that read downloaded or untrusted files with `python -I`.
+- **Copyright:** the repo is public on GitHub. Never commit in-copyright material (e.g. Elliott 2013, or extractions from it); keep it in `data/`.
 - **Downloaded scans and OCR text** go in `data/` (gitignored). Model weights stay in the Hugging Face and Ollama caches, never in the repo.
 
 ## Status (2026-12-11)
 - Research agents produced the `research/*.md` files. Next steps:
   1. Merge the four catalogue files into a single `research/catalogue.md` (or YAML/CSV for the knowledge base), following the convention above.
   2. Paste the results of the Claude Desktop browser check back into the catalogue.
+- The meanings knowledge base is started: 4,433 meanings from Elliott's Table 2, 5 combination and arrangement emblems, and 23 grammar rules. Next steps are in `kb/README.md` under "Not done yet".
 - No app code yet. Start at milestone M0/M1 in `research/app-architecture.md`.

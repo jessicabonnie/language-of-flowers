@@ -1,0 +1,57 @@
+# Combination and arrangement emblems: sets of flowers whose meaning is not the sum
+# of their members' meanings. `emblem` is the headword slug of the combination's own
+# row in the meanings data (its meanings come from there); `members` are member
+# emblem slugs. Members that have no row of their own are created as plain emblems.
+#
+# mode: replaces (members are read only as the combination) | adds (members keep
+#       their own meanings as well)
+# role: member | centre | surround | over | under | ground  (arrangement position)
+
+- emblem: marigold-cypress
+  headword: "Marigold & cypress"
+  kind: combination
+  mode: replaces
+  members:
+    - {id: marigold}
+    - {id: cypress}
+  notes: "Marigold alone = grief; cypress = mourning/death; together = Despair (La Tour, Tyas 1853, Ingram, Greenaway, Anon 2)."
+
+- emblem: roses-red-white
+  headword: "Roses, red & white"
+  kind: combination
+  mode: replaces
+  members:
+    - {id: rose-red}
+    - {id: rose-white}
+  notes: "Unity / Warmth of heart / Feu du coeur. Do not confuse with 'Rose, York & Lancaster', a single striped variety."
+
+- emblem: rosebuds-with-full-blown-rose-placed-over
+  headword: "Rosebuds, with full-blown rose placed over"
+  kind: arrangement
+  mode: replaces
+  members:
+    - {id: rosebud, role: under, min_count: 2}
+    - {id: rose-full-blown, role: over}
+  notes: "Secrecy (Phillips 1825). Elliott (p.41) cites this as an early case of placement carrying meaning."
+
+- emblem: violet-surrounded-by-leaves
+  headword: "Violet surrounded by leaves"
+  kind: arrangement
+  mode: replaces
+  members:
+    - {id: violet-or-sweet-violet, role: centre}
+    - {id: violet-leaves, role: surround}
+  notes: "Amour caché (hidden love)."
+
+- emblem: rose-in-a-tuft-of-grass
+  headword: "Rose in a tuft of grass"
+  kind: arrangement
+  mode: replaces
+  members:
+    - {id: rose, role: centre}
+    - {id: grass, role: ground}
+  notes: "La Tour: 'Il y a tout à gagner avec la bonne compagnie' (there is everything to gain from good company). Elliott's narrative (p.41) says rosebud; his Table 2 row says rose."
+
+# Ambiguous cases recorded so they are not mistaken for combinations:
+# - "Rose, York & Lancaster" is a single variety (striped damask rose), not red + white roses.
+# - "Ivy, sprig of, with tendrils" is one emblem in a particular state.

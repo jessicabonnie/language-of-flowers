@@ -1,0 +1,145 @@
+# Historical sources of meanings. The first 13 are the columns of Brent Elliott (2013),
+# "The Victorian Language of Flowers", Table 2; editions are those Elliott used
+# (his Table 1, RHS Lindley Library copies). catalogue_id points at research/catalogue.yaml.
+
+- id: delachenaye-1811
+  short_name: "Delachénaye"
+  author: "B. Delachénaye"
+  title: "Abécédaire de Flore ou langage des fleurs"
+  year: "1811"
+  place: "Paris"
+  publisher: "Imprimerie de P. Didot l'Aîné"
+  language: fr
+  catalogue_id: delachenaye-abecedaire-de-flore
+
+- id: latour-1819
+  short_name: "La Tour"
+  author: "Charlotte de La Tour"
+  title: "Le Langage des fleurs"
+  year: "[1819]"
+  place: "Paris"
+  publisher: "Audot"
+  language: fr
+  catalogue_id: latour-langage-des-fleurs
+  notes: "Elliott's Table 1 also lists the Brussels 1842 and London [1860s] editions; the [1819] Audot edition is assumed for the Table 2 column. Confirm."
+
+- id: phillips-1825
+  short_name: "Phillips"
+  author: "Henry Phillips"
+  title: "Floral Emblems"
+  year: "1825"
+  place: "London"
+  publisher: "Saunders and Otley"
+  language: en
+  catalogue_id: phillips-floral-emblems
+
+- id: bourne-1833
+  short_name: "Bourne"
+  author: "H. Bourne"
+  title: "Flores Poetici"
+  year: "1833"
+  language: en
+  catalogue_id: bourne-flores-poetici
+  notes: "Not found online (see catalogue)."
+
+- id: hooper-1844
+  short_name: "Hooper"
+  author: "Lucy Hooper (ed.)"
+  title: "The Ladies' Hand-book of the Language of Flowers"
+  year: "1844"
+  place: "London"
+  publisher: "H. G. Clarke and Co."
+  language: en
+  catalogue_id: hooper-ladies-handbook-london
+
+- id: miller-1847
+  short_name: "Miller"
+  author: "Thomas Miller"
+  title: "The Poetical Language of Flowers; or the Pilgrimage of Love"
+  year: "1847"
+  place: "London"
+  publisher: "David Bogue"
+  language: en
+  catalogue_id: miller-poetical-language-of-flowers
+
+- id: tyas-1853
+  short_name: "Tyas 1"
+  author: "Robert Tyas"
+  title: "The Sentiment of Flowers: or, Language of Flora (11th ed.)"
+  year: "1853"
+  place: "London"
+  publisher: "Houlston and Stoneman"
+  language: en
+  catalogue_id: tyas-sentiment-of-flowers
+
+- id: catholic-1861
+  short_name: "Catholic"
+  author: "The Young Ladies of Gumley House"
+  title: "The Catholic Language of Flowers"
+  year: "1861"
+  place: "London"
+  publisher: "Burns and Lambert"
+  language: en
+  catalogue_id: gumley-house-catholic-language-of-flowers
+  notes: "Assigns Marian and devotional meanings; treat as a separate tradition when profiling."
+
+- id: tyas-1869
+  short_name: "Tyas 2"
+  author: "Robert Tyas"
+  title: "The Language of Flowers; or, Floral Emblems of Thoughts, Feelings, and Sentiments"
+  year: "1869"
+  place: "London"
+  publisher: "George Routledge and Sons"
+  language: en
+  catalogue_id: tyas-language-of-flowers-1869
+
+- id: ingram-1869
+  short_name: "Ingram"
+  author: "John Ingram"
+  title: "Flora Symbolica; or, the Language and Sentiment of Flowers"
+  year: "1869"
+  place: "London"
+  publisher: "Frederick Warne and Co."
+  language: en
+  catalogue_id: ingram-flora-symbolica
+
+- id: anon-wardlock-1877
+  short_name: "Anon 1"
+  title: "The Language of Flowers; with a Complete Vocabulary, and a New Selection of Quotations from the English Poets"
+  year: "[c.1877]"
+  place: "London"
+  publisher: "Ward, Lock, & Co."
+  language: en
+  catalogue_id: ward-lock-language-of-flowers-1877
+
+- id: greenaway-1884
+  short_name: "Greenaway"
+  author: "Kate Greenaway (illus.)"
+  title: "The Language of Flowers"
+  year: "1884"
+  place: "London"
+  publisher: "George Routledge and Sons"
+  language: en
+  catalogue_id: greenaway-language-of-flowers
+  notes: "Elliott's copy is dated [1899] by the British Library catalogue."
+
+- id: anon-worthington-1880s
+  short_name: "Anon 2"
+  title: "The Language and Poetry of Flowers, and Poetic Handbook of Wedding Anniversary Pieces, Album Verses, and Valentines"
+  year: "[1880s]"
+  place: "New York"
+  publisher: "Worthington Co."
+  language: en
+  catalogue_id: hurst-language-and-poetry-of-flowers
+  notes: "Elliott's copy is a Worthington issue; the catalogue entry is the Hurst & Co. edition (1878, 1884) of the same title."
+
+# Not a Table 2 column: source of the first list of presentation rules.
+- id: milner-1852
+  short_name: "Milner"
+  title: "The Language and Poetry of Flowers"
+  year: "1852"
+  place: "Halifax"
+  publisher: "Milner and Sowerby"
+  language: en
+  catalogue_id: milner-language-and-poetry-of-flowers
+  notes: "Elliott quotes its rules from an edition of c.1865."

@@ -1,0 +1,276 @@
+# Presentation grammar: how the way a stem (or the whole bouquet) is presented changes
+# its reading. Quotes are from the 19th-century sources as quoted by Elliott (2013,
+# pp. 45-46); verified_original stays false until checked against the scans.
+#
+# Two sources, two grammars. They conflict (e.g. which side means "I"), so the
+# interpreter only applies rules from the sources in the active profile.
+#
+# renderable: does the rule change what the bouquet *image* should show?
+
+# --- The Language and Poetry of Flowers (Halifax: Milner, 1852; ed. c.1865) ---------
+
+- id: milner-leaves-affirm
+  source: milner-1852
+  scope: stem
+  kind: foliage
+  condition: {leaves: true}
+  effect: affirm
+  renderable: true
+  quote: "A flower presented with leaves on its stem expresses affirmatively the sentiment of which it is the emblem;"
+  via: "elliott-2013 p.45"
+
+- id: milner-leaves-stripped-negate
+  source: milner-1852
+  scope: stem
+  kind: foliage
+  condition: {leaves: false}
+  effect: negate
+  renderable: true
+  quote: "– stripped of its leaves it has a negative meaning: – if the plant be flowerless, the latter is expressed by cutting the tops off the leaves."
+  via: "elliott-2013 p.45"
+  notes: "For flowerless plants the negation is cut leaf tips: condition {flowerless: true, leaf_tips_cut: true}."
+
+- id: milner-incline-left-i
+  source: milner-1852
+  scope: stem
+  kind: orientation
+  condition: {incline: left}
+  effect: pronoun
+  effect_value: {pronoun: "I"}
+  renderable: true
+  quote: "When a flower is given, the pronoun I is implied by inclining it to the left, and the word thou by inclining it to the right."
+  via: "elliott-2013 p.45"
+
+- id: milner-incline-right-thou
+  source: milner-1852
+  scope: stem
+  kind: orientation
+  condition: {incline: right}
+  effect: pronoun
+  effect_value: {pronoun: "thou"}
+  renderable: true
+  quote: "When a flower is given, the pronoun I is implied by inclining it to the left, and the word thou by inclining it to the right."
+  via: "elliott-2013 p.45"
+
+- id: milner-right-hand-yes
+  source: milner-1852
+  scope: stem
+  kind: gesture
+  condition: {presented_to: right_hand}
+  effect: answer
+  effect_value: {answer: "yes"}
+  renderable: false
+  quote: "If an answer to a question is implied by the gift of a flower, presenting it to the right hand gives an affirmative, and to the left a negative reply."
+  via: "elliott-2013 p.45"
+
+- id: milner-left-hand-no
+  source: milner-1852
+  scope: stem
+  kind: gesture
+  condition: {presented_to: left_hand}
+  effect: answer
+  effect_value: {answer: "no"}
+  renderable: false
+  quote: "If an answer to a question is implied by the gift of a flower, presenting it to the right hand gives an affirmative, and to the left a negative reply."
+  via: "elliott-2013 p.45"
+
+- id: milner-worn-placement
+  source: milner-1852
+  scope: stem
+  kind: placement
+  condition: {worn_on: [head, breast, heart]}
+  effect: replace
+  effect_value: {examples: {head: "Caution", breast: "Remembrance or Friendship", heart: "Love"}}
+  renderable: false
+  quote: "The position in which a flower is worn may alter its meaning – on the head it conveys one sentiment, as Caution; on the breast another, as Remembrance or Friendship; and over the heart a third, as Love."
+  via: "elliott-2013 p.45"
+  notes: "Generic examples, not tied to a particular flower."
+
+- id: milner-ribbon-left-i
+  source: milner-1852
+  scope: bouquet
+  kind: ribbon
+  condition: {ribbon_knot: left}
+  effect: pronoun
+  effect_value: {pronoun: "I"}
+  renderable: true
+  quote: "If the flower be sent, the knot of the ribbon or silk with which it is tied should be on the left as you look at the front of the blossoms, to express I or me; and on the front thee and thou."
+  via: "elliott-2013 p.45"
+
+- id: milner-ribbon-front-thou
+  source: milner-1852
+  scope: bouquet
+  kind: ribbon
+  condition: {ribbon_knot: front}
+  effect: pronoun
+  effect_value: {pronoun: "thou"}
+  renderable: true
+  quote: "If the flower be sent, the knot of the ribbon or silk with which it is tied should be on the left as you look at the front of the blossoms, to express I or me; and on the front thee and thou."
+  via: "elliott-2013 p.45"
+
+# --- The Language and Poetry of Flowers (New York: Worthington, 1880s) --------------
+#     "Modifications of the flower language"
+
+- id: worthington-reversed-invert
+  source: anon-worthington-1880s
+  scope: stem
+  kind: orientation
+  condition: {reversed: true}
+  effect: invert
+  renderable: true
+  quote: "If a flower be given reversed, its original signification is understood to be contradicted, and the opposite meaning to be implied."
+  via: "elliott-2013 p.45"
+
+- id: worthington-rosebud-no-thorns
+  source: anon-worthington-1880s
+  scope: stem
+  kind: foliage
+  applies_to: rosebud
+  condition: {thorns: false, leaves: true}
+  effect: replace
+  effect_value: {text: "I fear no longer; I hope."}
+  renderable: true
+  quote: "A rosebud divested of its thorns, but retaining its leaves, conveys the sentiment, “I fear no longer; I hope.” Thorns signifying fears, and leaves, hopes."
+  via: "elliott-2013 p.45"
+
+- id: worthington-rosebud-stripped
+  source: anon-worthington-1880s
+  scope: stem
+  kind: foliage
+  applies_to: rosebud
+  condition: {thorns: false, leaves: false}
+  effect: replace
+  effect_value: {text: "There is nothing to hope or fear."}
+  renderable: true
+  quote: "Stripped of leaves and thorns, the bud signifies, “There is nothing to hope or fear.”"
+  via: "elliott-2013 p.45"
+
+- id: worthington-marigold-head
+  source: anon-worthington-1880s
+  scope: stem
+  kind: placement
+  applies_to: marigold
+  condition: {worn_on: head}
+  effect: replace
+  effect_value: {text: "Mental anguish"}
+  renderable: false
+  quote: "Place a marigold on the head, and it signifies “Mental anguish;” on the bosom, “Indifference.”"
+  via: "elliott-2013 p.45"
+
+- id: worthington-marigold-bosom
+  source: anon-worthington-1880s
+  scope: stem
+  kind: placement
+  applies_to: marigold
+  condition: {worn_on: breast}
+  effect: replace
+  effect_value: {text: "Indifference"}
+  renderable: false
+  quote: "Place a marigold on the head, and it signifies “Mental anguish;” on the bosom, “Indifference.”"
+  via: "elliott-2013 p.45"
+
+- id: worthington-bend-right-i
+  source: anon-worthington-1880s
+  scope: stem
+  kind: orientation
+  condition: {incline: right}
+  effect: pronoun
+  effect_value: {pronoun: "I"}
+  renderable: true
+  quote: "When a flower is given, the pronoun I is understood by bending it to the right hand; thou, by inclining it to the left."
+  via: "elliott-2013 p.46"
+  notes: "Contradicts milner-incline-left-i. Elliott: it is unclear whether giver's or recipient's side is meant."
+
+- id: worthington-bend-left-thou
+  source: anon-worthington-1880s
+  scope: stem
+  kind: orientation
+  condition: {incline: left}
+  effect: pronoun
+  effect_value: {pronoun: "thou"}
+  renderable: true
+  quote: "When a flower is given, the pronoun I is understood by bending it to the right hand; thou, by inclining it to the left."
+  via: "elliott-2013 p.46"
+
+- id: worthington-lips-yes
+  source: anon-worthington-1880s
+  scope: stem
+  kind: gesture
+  condition: {touched_with_lips: true}
+  effect: answer
+  effect_value: {answer: "yes"}
+  renderable: false
+  quote: "“Yes” is implied by touching the flower given with the lips."
+  via: "elliott-2013 p.46"
+
+- id: worthington-petal-cast-no
+  source: anon-worthington-1880s
+  scope: stem
+  kind: gesture
+  condition: {petal_cast_away: true}
+  effect: answer
+  effect_value: {answer: "no"}
+  renderable: false
+  quote: "“No,” by pinching off a petal, and casting it away."
+  via: "elliott-2013 p.46"
+
+# Particles: leaves or sprigs placed in or around the bouquet that add function words.
+- id: worthington-laurel-leaf-i-am
+  source: anon-worthington-1880s
+  scope: bouquet
+  kind: particle
+  applies_to: laurel-leaf
+  condition: {placement: twisted_round_bouquet}
+  effect: particle
+  effect_value: {text: "I am"}
+  renderable: true
+  quote: "“I am” is expressed by a laurel-leaf twisted round the bouquet."
+  via: "elliott-2013 p.46"
+
+- id: worthington-ivy-leaf-i-have
+  source: anon-worthington-1880s
+  scope: bouquet
+  kind: particle
+  applies_to: ivy-leaf
+  condition: {placement: in_bouquet, folded: true}
+  effect: particle
+  effect_value: {text: "I have"}
+  renderable: true
+  quote: "“I have,” by an ivy-leaf folded together."
+  via: "elliott-2013 p.46"
+
+- id: worthington-virginia-creeper-i-offer
+  source: anon-worthington-1880s
+  scope: bouquet
+  kind: particle
+  applies_to: virginia-creeper-leaf
+  condition: {placement: in_bouquet}
+  effect: particle
+  effect_value: {text: "I offer you"}
+  renderable: true
+  quote: "“I offer you,” by a leaf of the Virginian Creeper."
+  via: "elliott-2013 p.46"
+
+- id: worthington-parsley-to-win
+  source: anon-worthington-1880s
+  scope: bouquet
+  kind: particle
+  applies_to: parsley
+  condition: {placement: in_bouquet}
+  effect: particle
+  effect_value: {text: "To win"}
+  renderable: true
+  quote: "To win – a sprig of parsley in the bouquet."
+  via: "elliott-2013 p.46"
+
+- id: worthington-ivy-tendril-i-desire
+  source: anon-worthington-1880s
+  scope: bouquet
+  kind: particle
+  applies_to: ivy-tendril
+  condition: {placement: round_bouquet}
+  effect: particle
+  effect_value: {text: "May / I desire"}
+  renderable: true
+  quote: "“May,” or “I desire” – an ivy-tendril round the bouquet."
+  via: "elliott-2013 p.46"

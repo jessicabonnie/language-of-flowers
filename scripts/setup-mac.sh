@@ -18,15 +18,23 @@ echo "Machine: $CHIP ($ARCH), ${MEM_GB} GB RAM"
 if ! command -v brew >/dev/null; then
   echo "Homebrew is required: https://brew.sh" >&2; exit 1
 fi
-command -v uv >/dev/null || brew install uv
+if ! command -v uv >/dev/null; then
+  # Homebrew no longer supports Intel Macs; fall back to a private venv for uv.
+  brew install uv 2>/dev/null || {
+    python3 -m venv "$HOME/.local/share/uv-tool"
+    "$HOME/.local/share/uv-tool/bin/pip" install -q uv
+    mkdir -p "$HOME/.local/bin" && ln -sf "$HOME/.local/share/uv-tool/bin/uv" "$HOME/.local/bin/uv"
+    export PATH="$HOME/.local/bin:$PATH"
+  }
+fi
 
 if [[ "$ARCH" == "arm64" ]]; then
   echo "Apple Silicon: installing MLX extras (mlx, mlx-lm, mflux)"
-  uv sync --extra apple
+  uv sync --extra apple --all-groups
 else
   echo "Intel Mac: skipping MLX extras. Image generation is not supported here;"
   echo "use the fake image generator for development."
-  uv sync
+  uv sync --all-groups
 fi
 
 command -v ollama >/dev/null || brew install ollama
