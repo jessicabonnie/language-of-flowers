@@ -7,7 +7,7 @@ from app.providers.llm.base import LLMError, T
 
 class OllamaLLM:
     def __init__(self, model: str, url: str = "http://localhost:11434", temperature: float = 0.2,
-                 num_ctx: int = 8192, keep_alive: str | int = "10m", timeout: float = 600):
+                 num_ctx: int = 4096, keep_alive: str | int = "10m", timeout: float = 600):
         self.model, self.url = model, url.rstrip("/")
         self.model_id = f"ollama:{model}"
         self.options = {"temperature": temperature, "num_ctx": num_ctx}
